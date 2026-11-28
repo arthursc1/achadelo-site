@@ -463,13 +463,13 @@
     },
     {
       "id": "house-organizer-jogo-de-panelas-antiaderente-c",
-      "titulo": "House Organizer Jogo de Panelas Antiaderente com Tampas de Vidro e Utensílios – 10 Peças (Vanilla)",
+      "titulo": "House Organizer Jogo de Panelas Antiaderente com Tampas de Vidro e Utensílios – 10 Peças (Marrom)",
       "categoria": "cozinha",
-      "preco": 180.47,
+      "preco": 178.59,
       "preco_antigo": 399.99,
       "desconto": 55,
-      "produto_url": "https://www.amazon.com.br/dp/B0FP8VT6G7",
-      "link": "https://www.amazon.com.br/dp/B0FP8VT6G7?tag=achadelo-20",
+      "produto_url": "https://www.amazon.com.br/dp/B0FQRMD19D",
+      "link": "https://www.amazon.com.br/dp/B0FQRMD19D?tag=achadelo-20",
       "loja": "Amazon",
       "origem": "busca: jogo de panelas antiaderente",
       "foto": "assets/house-organizer-jogo-de-panelas-antiaderente-c.jpg",
@@ -750,6 +750,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 22/11/2026."
     },
     {
+      "id": "sparta-maleta-de-ferramentas-kit-com-129-pecas",
+      "titulo": "Sparta Maleta de ferramentas kit com 129 peças",
+      "categoria": "ferramentas",
+      "preco": 89.59,
+      "preco_antigo": 140.45,
+      "desconto": 36,
+      "produto_url": "https://www.amazon.com.br/dp/B076N2S8FV",
+      "link": "https://www.amazon.com.br/dp/B076N2S8FV?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: kit de chaves e ferramentas",
+      "foto": "assets/sparta-maleta-de-ferramentas-kit-com-129-pecas.jpg",
+      "visto_em": "2026-11-28",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 28/11/2026."
+    },
+    {
       "id": "vonder-parafusadeira-e-furadeira-12-v",
       "titulo": "Vonder, Parafusadeira e Furadeira 12 V",
       "categoria": "ferramentas",
@@ -764,22 +780,6 @@
       "visto_em": "2026-11-27",
       "destaque": false,
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 27/11/2026."
-    },
-    {
-      "id": "sparta-maleta-de-ferramentas-kit-com-165-pecas",
-      "titulo": "Sparta Maleta de ferramentas kit com 165 peças",
-      "categoria": "ferramentas",
-      "preco": 107.25,
-      "preco_antigo": 165.0,
-      "desconto": 35,
-      "produto_url": "https://www.amazon.com.br/dp/B0BBJPCMQM",
-      "link": "https://www.amazon.com.br/dp/B0BBJPCMQM?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: kit de chaves e ferramentas",
-      "foto": "assets/sparta-maleta-de-ferramentas-kit-com-165-pecas.jpg",
-      "visto_em": "2026-11-28",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 28/11/2026."
     },
     {
       "id": "kit-organizador-de-armario-para-cozinha-7-peca",
