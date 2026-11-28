@@ -558,6 +558,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 27/11/2026."
     },
     {
+      "id": "mtx-jogo-de-chaves-torx-hexagonais-longas-com-",
+      "titulo": "MTX Jogo de Chaves Torx Hexagonais Longas com Acabamento Acetinado, Kit de Chaves Torx de Alta Precisão",
+      "categoria": "ferramentas",
+      "preco": 11.76,
+      "preco_antigo": 23.37,
+      "desconto": 50,
+      "produto_url": "https://www.amazon.com.br/dp/B07F181K6B",
+      "link": "https://www.amazon.com.br/dp/B07F181K6B?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: kit de chaves e ferramentas",
+      "foto": "assets/mtx-jogo-de-chaves-torx-hexagonais-longas-com-.jpg",
+      "visto_em": "2026-11-28",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 28/11/2026."
+    },
+    {
       "id": "fone-de-ouvido-sem-fio-jbl-bluetooth-wave-buds",
       "titulo": "Fone de Ouvido Sem Fio, JBL, Bluetooth, Wave Buds 2, Intra Auricular, Sem Fio, Resistente À Água e Poeira - Preto",
       "categoria": "eletronicos",
@@ -764,22 +780,6 @@
       "visto_em": "2026-11-28",
       "destaque": false,
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 28/11/2026."
-    },
-    {
-      "id": "bosch-parafusadeira-furadeira-impacto-gsb-18v-",
-      "titulo": "Bosch Parafusadeira Furadeira Impacto Gsb 18V-50 18V Brushless Com 2 Baterias 1 Carregador E Maleta",
-      "categoria": "ferramentas",
-      "preco": 849.69,
-      "preco_antigo": 1229.0,
-      "desconto": 31,
-      "produto_url": "https://www.amazon.com.br/dp/B088W1VY9Q",
-      "link": "https://www.amazon.com.br/dp/B088W1VY9Q?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: furadeira sem fio",
-      "foto": "assets/bosch-parafusadeira-furadeira-impacto-gsb-18v-.jpg",
-      "visto_em": "2026-11-26",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 26/11/2026."
     },
     {
       "id": "kit-organizador-de-armario-para-cozinha-7-peca",
