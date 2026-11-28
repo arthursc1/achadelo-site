@@ -462,6 +462,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 28/11/2026."
     },
     {
+      "id": "house-organizer-jogo-de-panelas-antiaderente-c",
+      "titulo": "House Organizer Jogo de Panelas Antiaderente com Tampas de Vidro e Utensílios – 10 Peças (Vanilla)",
+      "categoria": "cozinha",
+      "preco": 180.47,
+      "preco_antigo": 399.99,
+      "desconto": 55,
+      "produto_url": "https://www.amazon.com.br/dp/B0FP8VT6G7",
+      "link": "https://www.amazon.com.br/dp/B0FP8VT6G7?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: jogo de panelas antiaderente",
+      "foto": "assets/house-organizer-jogo-de-panelas-antiaderente-c.jpg",
+      "visto_em": "2026-11-28",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 28/11/2026."
+    },
+    {
       "id": "jogo-de-panelas-rochedo-expert-chocolate-5-pec",
       "titulo": "Jogo de Panelas Rochedo Expert Chocolate 5 peças",
       "categoria": "cozinha",
@@ -526,38 +542,6 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 27/11/2026."
     },
     {
-      "id": "rishon-pote-hermetico-para-marmita-vidro-boros",
-      "titulo": "Rishon Pote Hermético para Marmita Vidro Borossilicato 640ml Kit 10un",
-      "categoria": "cozinha",
-      "preco": 88.81,
-      "preco_antigo": 189.4,
-      "desconto": 53,
-      "produto_url": "https://www.amazon.com.br/dp/B0HFYSMG3W",
-      "link": "https://www.amazon.com.br/dp/B0HFYSMG3W?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: kit potes de vidro",
-      "foto": "assets/rishon-pote-hermetico-para-marmita-vidro-boros.jpg",
-      "visto_em": "2026-11-28",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 28/11/2026."
-    },
-    {
-      "id": "house-organizer-jogo-de-panelas-antiaderente-c",
-      "titulo": "House Organizer Jogo de Panelas Antiaderente com Tampas de Vidro e Utensílios – 10 Peças (Ivory)",
-      "categoria": "cozinha",
-      "preco": 188.09,
-      "preco_antigo": 399.99,
-      "desconto": 53,
-      "produto_url": "https://www.amazon.com.br/dp/B0FZ13M2R2",
-      "link": "https://www.amazon.com.br/dp/B0FZ13M2R2?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: jogo de panelas antiaderente",
-      "foto": "assets/house-organizer-jogo-de-panelas-antiaderente-c.jpg",
-      "visto_em": "2026-11-28",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 28/11/2026."
-    },
-    {
       "id": "soundcore-p30i-da-anker-anc-fone-de-ouvido-blu",
       "titulo": "soundcore P30i da Anker, ANC Fone de Ouvido Bluetooth 5.4 Sem Fio, TWS",
       "categoria": "eletronicos",
@@ -604,6 +588,22 @@
       "visto_em": "2026-11-27",
       "destaque": false,
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 27/11/2026."
+    },
+    {
+      "id": "kit-46-chave-catraca-jogo-de-soquetes-allen-to",
+      "titulo": "Kit 46 Chave Catraca Jogo De Soquetes Allen Torx Ferramentas catraca soquete de 1/4 barra de extensão",
+      "categoria": "ferramentas",
+      "preco": 26.89,
+      "preco_antigo": 52.99,
+      "desconto": 49,
+      "produto_url": "https://www.amazon.com.br/dp/B0CBGGBJJ2",
+      "link": "https://www.amazon.com.br/dp/B0CBGGBJJ2?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: kit de chaves e ferramentas",
+      "foto": "assets/kit-46-chave-catraca-jogo-de-soquetes-allen-to.jpg",
+      "visto_em": "2026-11-28",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 28/11/2026."
     },
     {
       "id": "jbl-tune-530bt-fone-bluetooth-over-ear-sem-fio",
