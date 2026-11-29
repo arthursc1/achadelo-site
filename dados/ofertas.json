@@ -479,6 +479,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 29/11/2026."
     },
     {
+      "id": "jogo-de-panelas-ceramic-life-smart-plus-6-peca",
+      "titulo": "Jogo de Panelas Ceramic Life Smart Plus 6 Peças Vanilla Brinox",
+      "categoria": "cozinha",
+      "preco": 321.9,
+      "preco_antigo": 699.9,
+      "desconto": 54,
+      "produto_url": "https://www.amazon.com.br/dp/B07BMZS1BN",
+      "link": "https://www.amazon.com.br/dp/B07BMZS1BN?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: jogo de panelas antiaderente",
+      "foto": "assets/jogo-de-panelas-ceramic-life-smart-plus-6-peca.jpg",
+      "visto_em": "2026-11-29",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 29/11/2026."
+    },
+    {
       "id": "camiseta-tech-light-insider-masculino",
       "titulo": "Camiseta Tech Light  Insider Masculino",
       "categoria": "casa",
@@ -604,22 +620,6 @@
       "visto_em": "2026-11-28",
       "destaque": false,
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 28/11/2026."
-    },
-    {
-      "id": "philips-walita-fritadeira-airfryer-forno-serie",
-      "titulo": "Philips Walita Fritadeira Airfryer Forno Série 5000, 220V",
-      "categoria": "cozinha",
-      "preco": 538.19,
-      "preco_antigo": 999.9,
-      "desconto": 46,
-      "produto_url": "https://www.amazon.com.br/dp/B0DD1M9WJT",
-      "link": "https://www.amazon.com.br/dp/B0DD1M9WJT?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: air fryer",
-      "foto": "assets/philips-walita-fritadeira-airfryer-forno-serie.jpg",
-      "visto_em": "2026-11-29",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 29/11/2026."
     },
     {
       "id": "organizador-para-armario-grande-branco",
