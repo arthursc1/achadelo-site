@@ -223,22 +223,6 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 29/11/2026."
     },
     {
-      "id": "vonder-parafusadeira-furadeira-com-impacto-a-b",
-      "titulo": "Vonder, Parafusadeira/Furadeira com Impacto a Bateria PFV 238I, 20V, Bivolt, 2 Velocidades, 42 N.m, com Maleta e Acessór",
-      "categoria": "ferramentas",
-      "preco": 205.0,
-      "preco_antigo": 543.78,
-      "desconto": 62,
-      "produto_url": "https://www.amazon.com.br/dp/B0DLXVM1SZ",
-      "link": "https://www.amazon.com.br/dp/B0DLXVM1SZ?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: furadeira sem fio",
-      "foto": "assets/vonder-parafusadeira-furadeira-com-impacto-a-b.jpg",
-      "visto_em": "2026-11-29",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 29/11/2026."
-    },
-    {
       "id": "parafusadeira-e-furadeira-de-impacto-wap-k21-i",
       "titulo": "Parafusadeira e Furadeira de Impacto WAP K21 ID02, 21V, 45 Nm",
       "categoria": "ferramentas",
@@ -253,6 +237,22 @@
       "visto_em": "2026-11-29",
       "destaque": false,
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 29/11/2026."
+    },
+    {
+      "id": "vonder-parafusadeira-furadeira-com-impacto-a-b",
+      "titulo": "Vonder, Parafusadeira/Furadeira com Impacto a Bateria PFV 120I, 12V, Bivolt, 2 Velocidades, com Maleta e Acessórios",
+      "categoria": "ferramentas",
+      "preco": 134.29,
+      "preco_antigo": 325.06,
+      "desconto": 59,
+      "produto_url": "https://www.amazon.com.br/dp/B09VJPP4R4",
+      "link": "https://www.amazon.com.br/dp/B09VJPP4R4?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: furadeira sem fio",
+      "foto": "assets/vonder-parafusadeira-furadeira-com-impacto-a-b.jpg",
+      "visto_em": "2026-11-29",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 29/11/2026."
     },
     {
       "id": "air-fryer-oven-philco-11l-8-funcoes-visor-1800",
@@ -564,14 +564,14 @@
       "preco": 179.55,
       "preco_antigo": 369.0,
       "desconto": 51,
-      "produto_url": "https://www.amazon.com.br/dp/B0CRTR3PMF",
-      "link": "https://www.amazon.com.br/dp/B0CRTR3PMF?tag=achadelo-20",
+      "produto_url": "https://www.amazon.com.br/dp/B0CRTYZG5C",
+      "link": "https://www.amazon.com.br/dp/B0CRTYZG5C?tag=achadelo-20",
       "loja": "Amazon",
       "origem": "busca: fone de ouvido bluetooth",
       "foto": "assets/soundcore-p30i-da-anker-anc-fone-de-ouvido-blu.jpg",
-      "visto_em": "2026-11-27",
+      "visto_em": "2026-11-29",
       "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 27/11/2026."
+      "observacao": "Link de associado do Achadelo. Preço conferido em 29/11/2026."
     },
     {
       "id": "mtx-jogo-de-chaves-torx-hexagonais-longas-com-",
