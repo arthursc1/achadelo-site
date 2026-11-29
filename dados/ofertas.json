@@ -511,6 +511,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 29/11/2026."
     },
     {
+      "id": "fritadeira-air-fryer-family-oven-fry-elgin-12l",
+      "titulo": "Fritadeira Air Fryer Family Oven Fry Elgin 12L 110V 1.900W 10 funções e Painel Digital",
+      "categoria": "cozinha",
+      "preco": 282.69,
+      "preco_antigo": 619.0,
+      "desconto": 54,
+      "produto_url": "https://www.amazon.com.br/dp/B0GYG6ZV1R",
+      "link": "https://www.amazon.com.br/dp/B0GYG6ZV1R?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: air fryer",
+      "foto": "assets/fritadeira-air-fryer-family-oven-fry-elgin-12l.jpg",
+      "visto_em": "2026-11-29",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 29/11/2026."
+    },
+    {
       "id": "camiseta-tech-light-insider-masculino",
       "titulo": "Camiseta Tech Light  Insider Masculino",
       "categoria": "casa",
@@ -524,22 +540,6 @@
       "visto_em": "2026-11-29",
       "destaque": false,
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 29/11/2026."
-    },
-    {
-      "id": "rishon-pote-hermetico-para-marmita-vidro-boros",
-      "titulo": "Rishon Pote Hermético para Marmita Vidro Borossilicato 640ml Kit 10un",
-      "categoria": "cozinha",
-      "preco": 88.81,
-      "preco_antigo": 189.4,
-      "desconto": 53,
-      "produto_url": "https://www.amazon.com.br/dp/B0HFYSMG3W",
-      "link": "https://www.amazon.com.br/dp/B0HFYSMG3W?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: kit potes de vidro",
-      "foto": "assets/rishon-pote-hermetico-para-marmita-vidro-boros.jpg",
-      "visto_em": "2026-11-29",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 29/11/2026."
     },
     {
       "id": "fone-de-ouvido-sem-fio-jbl-bluetooth-wave-buds",

@@ -60,12 +60,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://achadelo.com.br/oferta/rishon-pote-hermetico-para-marmita-vidro-boros/</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://achadelo.com.br/oferta/philips-walita-fritadeira-airfryer-serie-1000-/</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
@@ -127,6 +121,12 @@
   </url>
   <url>
     <loc>https://achadelo.com.br/oferta/fritadeira-oven-fryer-12l-oster-3-em-1-127v/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://achadelo.com.br/oferta/fritadeira-air-fryer-family-oven-fry-elgin-12l/</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
