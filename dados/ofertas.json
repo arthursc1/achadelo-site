@@ -415,6 +415,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 29/11/2026."
     },
     {
+      "id": "philips-walita-fritadeira-airfryer-forno-12-li",
+      "titulo": "Philips Walita Fritadeira Airfryer Forno 12 Litros, Preta, 110V",
+      "categoria": "cozinha",
+      "preco": 449.88,
+      "preco_antigo": 999.9,
+      "desconto": 55,
+      "produto_url": "https://www.amazon.com.br/dp/B0DD1KD5JP",
+      "link": "https://www.amazon.com.br/dp/B0DD1KD5JP?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: air fryer",
+      "foto": "assets/philips-walita-fritadeira-airfryer-forno-12-li.jpg",
+      "visto_em": "2026-11-29",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 29/11/2026."
+    },
+    {
       "id": "jogo-de-panelas-rochedo-expert-chocolate-5-pec",
       "titulo": "Jogo de Panelas Rochedo Expert Chocolate 5 peças",
       "categoria": "cozinha",
@@ -537,22 +553,6 @@
       "loja": "Amazon",
       "origem": "busca: fone de ouvido bluetooth",
       "foto": "assets/fone-de-ouvido-sem-fio-jbl-bluetooth-wave-buds.jpg",
-      "visto_em": "2026-11-29",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 29/11/2026."
-    },
-    {
-      "id": "conjunto-de-panelas-10-pecas-pratic-cook-marmo",
-      "titulo": "Conjunto de Panelas 10 Peças - Pratic Cook - Mármol",
-      "categoria": "cozinha",
-      "preco": 303.07,
-      "preco_antigo": 634.03,
-      "desconto": 52,
-      "produto_url": "https://www.amazon.com.br/dp/B0D8MSBKNR",
-      "link": "https://www.amazon.com.br/dp/B0D8MSBKNR?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: jogo de panelas antiaderente",
-      "foto": "assets/conjunto-de-panelas-10-pecas-pratic-cook-marmo.jpg",
       "visto_em": "2026-11-29",
       "destaque": false,
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 29/11/2026."
