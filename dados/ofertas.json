@@ -303,6 +303,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 25/11/2026."
     },
     {
+      "id": "jogo-de-panelas-rochedo-stone-pro-5-pecas-pret",
+      "titulo": "Jogo de Panelas Rochedo Stone Pro 5 peças, Preto com Efeito Pedra e Antiaderente Minerium, Cabos Ergonômicos, Base de Li",
+      "categoria": "cozinha",
+      "preco": 217.53,
+      "preco_antigo": 499.99,
+      "desconto": 56,
+      "produto_url": "https://www.amazon.com.br/dp/B0DLJFB7F7",
+      "link": "https://www.amazon.com.br/dp/B0DLJFB7F7?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: jogo de panelas antiaderente",
+      "foto": "assets/jogo-de-panelas-rochedo-stone-pro-5-pecas-pret.jpg",
+      "visto_em": "2026-11-29",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 29/11/2026."
+    },
+    {
       "id": "wap-parafusadeira-e-furadeira-de-impacto-k21-i",
       "titulo": "WAP Parafusadeira e Furadeira de Impacto K21-ID03 1/2\" 21V Bivolt",
       "categoria": "ferramentas",
@@ -495,38 +511,6 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 29/11/2026."
     },
     {
-      "id": "jogo-de-panelas-ceramic-life-smart-plus-6-peca",
-      "titulo": "Jogo de Panelas Ceramic Life Smart Plus 6 Peças Vanilla Brinox",
-      "categoria": "cozinha",
-      "preco": 321.9,
-      "preco_antigo": 699.9,
-      "desconto": 54,
-      "produto_url": "https://www.amazon.com.br/dp/B07BMZS1BN",
-      "link": "https://www.amazon.com.br/dp/B07BMZS1BN?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: jogo de panelas antiaderente",
-      "foto": "assets/jogo-de-panelas-ceramic-life-smart-plus-6-peca.jpg",
-      "visto_em": "2026-11-29",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 29/11/2026."
-    },
-    {
-      "id": "fritadeira-air-fryer-family-oven-fry-elgin-12l",
-      "titulo": "Fritadeira Air Fryer Family Oven Fry Elgin 12L 110V 1.900W 10 funções e Painel Digital",
-      "categoria": "cozinha",
-      "preco": 282.69,
-      "preco_antigo": 619.0,
-      "desconto": 54,
-      "produto_url": "https://www.amazon.com.br/dp/B0GYG6ZV1R",
-      "link": "https://www.amazon.com.br/dp/B0GYG6ZV1R?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: air fryer",
-      "foto": "assets/fritadeira-air-fryer-family-oven-fry-elgin-12l.jpg",
-      "visto_em": "2026-11-29",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 29/11/2026."
-    },
-    {
       "id": "camiseta-tech-light-insider-masculino",
       "titulo": "Camiseta Tech Light  Insider Masculino",
       "categoria": "casa",
@@ -668,6 +652,22 @@
       "visto_em": "2026-11-24",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 24/11/2026."
+    },
+    {
+      "id": "fone-bluetooth-redmi-buds-6-play-xiaomi-preto-",
+      "titulo": "Fone Bluetooth Redmi Buds 6 Play Xiaomi, Preto (XM812PRE)",
+      "categoria": "eletronicos",
+      "preco": 89.91,
+      "preco_antigo": 159.99,
+      "desconto": 44,
+      "produto_url": "https://www.amazon.com.br/dp/B0DXS78MFF",
+      "link": "https://www.amazon.com.br/dp/B0DXS78MFF?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: fone de ouvido bluetooth",
+      "foto": "assets/fone-bluetooth-redmi-buds-6-play-xiaomi-preto-.jpg",
+      "visto_em": "2026-11-29",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 29/11/2026."
     },
     {
       "id": "bosch-parafusadeira-furadeira-gsr-1000-smart-1",
