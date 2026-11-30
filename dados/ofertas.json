@@ -319,6 +319,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 30/11/2026."
     },
     {
+      "id": "jogo-lencol-casal-3-pecas-400-fios-100-algodao",
+      "titulo": "Jogo Lençol Casal 3 Peças 400 Fios 100% Algodão Premium (Palha)",
+      "categoria": "casa",
+      "preco": 56.71,
+      "preco_antigo": 129.0,
+      "desconto": 56,
+      "produto_url": "https://www.amazon.com.br/dp/B0C1LLWBVS",
+      "link": "https://www.amazon.com.br/dp/B0C1LLWBVS?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: jogo de lençol casal",
+      "foto": "assets/jogo-lencol-casal-3-pecas-400-fios-100-algodao.jpg",
+      "visto_em": "2026-11-30",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 30/11/2026."
+    },
+    {
       "id": "wap-parafusadeira-e-furadeira-com-impacto-a-ba",
       "titulo": "WAP Parafusadeira e Furadeira com Impacto à Bateria 3/8\" 21V K21-ID01, com Maleta Organizadora, Torque 21 Níveis, Bivolt",
       "categoria": "ferramentas",
@@ -442,6 +458,22 @@
       "loja": "Amazon",
       "origem": "busca: air fryer",
       "foto": "assets/philips-walita-fritadeira-airfryer-serie-1000-.jpg",
+      "visto_em": "2026-11-30",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 30/11/2026."
+    },
+    {
+      "id": "britania-fritadeira-air-fryer-bfr37-revestimen",
+      "titulo": "Britânia Fritadeira Air Fryer BFR37 Revestimento Dura Mais 4,2L 1500W 220V 4 litros",
+      "categoria": "cozinha",
+      "preco": 189.9,
+      "preco_antigo": 405.82,
+      "desconto": 53,
+      "produto_url": "https://www.amazon.com.br/dp/B0CQKKRWMQ",
+      "link": "https://www.amazon.com.br/dp/B0CQKKRWMQ?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: air fryer",
+      "foto": "assets/britania-fritadeira-air-fryer-bfr37-revestimen.jpg",
       "visto_em": "2026-11-30",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 30/11/2026."
@@ -684,6 +716,22 @@
       "visto_em": "2026-11-29",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 29/11/2026."
+    },
+    {
+      "id": "furadeira-parafusadeira-impacto-60v-brushless-",
+      "titulo": "Furadeira Parafusadeira Impacto 60V Brushless Nakasaki Maleta Acessórios",
+      "categoria": "ferramentas",
+      "preco": 174.42,
+      "preco_antigo": 260.0,
+      "desconto": 33,
+      "produto_url": "https://www.amazon.com.br/dp/B0HM27PTRJ",
+      "link": "https://www.amazon.com.br/dp/B0HM27PTRJ?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: furadeira sem fio",
+      "foto": "assets/furadeira-parafusadeira-impacto-60v-brushless-.jpg",
+      "visto_em": "2026-11-30",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 30/11/2026."
     },
     {
       "id": "bosch-parafusadeira-furadeira-gsb-120-li-12v-1",
