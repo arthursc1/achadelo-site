@@ -255,22 +255,6 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 29/11/2026."
     },
     {
-      "id": "acrimet-organizador-modular-de-gavetas-transpa",
-      "titulo": "Acrimet Organizador Modular de Gavetas Transparente, Kit com 10 Potes",
-      "categoria": "casa",
-      "preco": 34.18,
-      "preco_antigo": 82.62,
-      "desconto": 59,
-      "produto_url": "https://www.amazon.com.br/dp/B0CPTD7WH3",
-      "link": "https://www.amazon.com.br/dp/B0CPTD7WH3?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: organizador de armario",
-      "foto": "assets/acrimet-organizador-modular-de-gavetas-transpa.jpg",
-      "visto_em": "2026-11-30",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 30/11/2026."
-    },
-    {
       "id": "jogo-de-panelas-ceramic-life-smart-plus-6-peca",
       "titulo": "Jogo de Panelas Ceramic Life Smart Plus 6 Peças Vanilla Brinox",
       "categoria": "cozinha",
@@ -431,22 +415,6 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 24/11/2026."
     },
     {
-      "id": "house-organizer-jogo-de-panelas-antiaderente-c",
-      "titulo": "House Organizer Jogo de Panelas Antiaderente com Tampas de Vidro e Utensílios – 10 Peças (Vanilla)",
-      "categoria": "cozinha",
-      "preco": 180.47,
-      "preco_antigo": 399.99,
-      "desconto": 55,
-      "produto_url": "https://www.amazon.com.br/dp/B0FP8VT6G7",
-      "link": "https://www.amazon.com.br/dp/B0FP8VT6G7?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: jogo de panelas antiaderente",
-      "foto": "assets/house-organizer-jogo-de-panelas-antiaderente-c.jpg",
-      "visto_em": "2026-11-29",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 29/11/2026."
-    },
-    {
       "id": "philips-walita-fritadeira-airfryer-forno-12-li",
       "titulo": "Philips Walita Fritadeira Airfryer Forno 12 Litros, Preta, 110V",
       "categoria": "cozinha",
@@ -556,6 +524,22 @@
       "visto_em": "2026-11-29",
       "destaque": false,
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 29/11/2026."
+    },
+    {
+      "id": "house-organizer-jogo-de-panelas-antiaderente-c",
+      "titulo": "House Organizer Jogo de Panelas Antiaderente com Tampas de Vidro e Utensílios – 10 Peças (Marrom)",
+      "categoria": "cozinha",
+      "preco": 197.19,
+      "preco_antigo": 399.99,
+      "desconto": 51,
+      "produto_url": "https://www.amazon.com.br/dp/B0FQRMD19D",
+      "link": "https://www.amazon.com.br/dp/B0FQRMD19D?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: jogo de panelas antiaderente",
+      "foto": "assets/house-organizer-jogo-de-panelas-antiaderente-c.jpg",
+      "visto_em": "2026-11-30",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 30/11/2026."
     },
     {
       "id": "soundcore-p30i-da-anker-anc-fone-de-ouvido-blu",
@@ -702,6 +686,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 25/11/2026."
     },
     {
+      "id": "acrimet-organizador-modular-de-gavetas-transpa",
+      "titulo": "Acrimet Organizador Modular de Gavetas Transparente, Kit com 4 Potes",
+      "categoria": "casa",
+      "preco": 26.15,
+      "preco_antigo": 44.99,
+      "desconto": 42,
+      "produto_url": "https://www.amazon.com.br/dp/B0947B49P7",
+      "link": "https://www.amazon.com.br/dp/B0947B49P7?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: organizador de armario",
+      "foto": "assets/acrimet-organizador-modular-de-gavetas-transpa.jpg",
+      "visto_em": "2026-11-30",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 30/11/2026."
+    },
+    {
       "id": "kit-46-chave-catraca-jogo-de-soquetes-allen-to",
       "titulo": "Kit 46 Chave Catraca Jogo De Soquetes Allen Torx Ferramentas catraca soquete de 1/4 barra de extensão",
       "categoria": "ferramentas",
@@ -732,6 +732,22 @@
       "visto_em": "2026-11-26",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 26/11/2026."
+    },
+    {
+      "id": "sparta-maleta-de-ferramentas-kit-com-129-pecas",
+      "titulo": "Sparta Maleta de ferramentas kit com 129 peças",
+      "categoria": "ferramentas",
+      "preco": 89.59,
+      "preco_antigo": 140.45,
+      "desconto": 36,
+      "produto_url": "https://www.amazon.com.br/dp/B076N2S8FV",
+      "link": "https://www.amazon.com.br/dp/B076N2S8FV?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: kit de chaves e ferramentas",
+      "foto": "assets/sparta-maleta-de-ferramentas-kit-com-129-pecas.jpg",
+      "visto_em": "2026-11-30",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 30/11/2026."
     },
     {
       "id": "bosch-parafusadeira-furadeira-gsb-120-li-12v-1",
