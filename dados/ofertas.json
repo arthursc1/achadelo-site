@@ -303,6 +303,22 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 30/11/2026."
     },
     {
+      "id": "kit-com-5-potes-de-vidro-gato-panda-640-ml-ret",
+      "titulo": "Kit com 5 Potes de Vidro Gato Panda, 640 ml, Retangular, com Tampa Hermética, Azul",
+      "categoria": "cozinha",
+      "preco": 42.3,
+      "preco_antigo": 99.0,
+      "desconto": 57,
+      "produto_url": "https://www.amazon.com.br/dp/B08CPW5BR2",
+      "link": "https://www.amazon.com.br/dp/B08CPW5BR2?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: kit potes de vidro",
+      "foto": "assets/kit-com-5-potes-de-vidro-gato-panda-640-ml-ret.jpg",
+      "visto_em": "2026-11-30",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 30/11/2026."
+    },
+    {
       "id": "jogo-de-panelas-rochedo-stone-pro-5-pecas-pret",
       "titulo": "Jogo de Panelas Rochedo Stone Pro 5 peças, Preto com Efeito Pedra e Antiaderente Minerium, Cabos Ergonômicos, Base de Li",
       "categoria": "cozinha",
@@ -508,6 +524,22 @@
       "visto_em": "2026-11-28",
       "destaque": false,
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 28/11/2026."
+    },
+    {
+      "id": "jogo-de-soquete-kit-com-46-pecas-ferramentas-c",
+      "titulo": "Jogo de Soquete Kit com 46 peças Ferramentas Chave Catraca Conjunto de Soquetes Métricos Sextavadas Chave Allen Torx e B",
+      "categoria": "ferramentas",
+      "preco": 26.9,
+      "preco_antigo": 49.9,
+      "desconto": 46,
+      "produto_url": "https://www.amazon.com.br/dp/B0FKKS1PFG",
+      "link": "https://www.amazon.com.br/dp/B0FKKS1PFG?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: kit de chaves e ferramentas",
+      "foto": "assets/jogo-de-soquete-kit-com-46-pecas-ferramentas-c.jpg",
+      "visto_em": "2026-11-30",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 30/11/2026."
     },
     {
       "id": "philips-walita-fritadeira-airfryer-forno-12-li",
