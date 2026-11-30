@@ -319,6 +319,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 30/11/2026."
     },
     {
+      "id": "house-organizer-jogo-de-panelas-antiaderente-c",
+      "titulo": "House Organizer Jogo de Panelas Antiaderente com Tampas de Vidro e Utensílios – 10 Peças (Sahara)",
+      "categoria": "cozinha",
+      "preco": 171.93,
+      "preco_antigo": 399.99,
+      "desconto": 57,
+      "produto_url": "https://www.amazon.com.br/dp/B0H1TJY1SD",
+      "link": "https://www.amazon.com.br/dp/B0H1TJY1SD?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: jogo de panelas antiaderente",
+      "foto": "assets/house-organizer-jogo-de-panelas-antiaderente-c.jpg",
+      "visto_em": "2026-11-30",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 30/11/2026."
+    },
+    {
       "id": "jogo-lencol-casal-3-pecas-400-fios-100-algodao",
       "titulo": "Jogo Lençol Casal 3 Peças 400 Fios 100% Algodão Premium (Palha)",
       "categoria": "casa",
@@ -381,22 +397,6 @@
       "visto_em": "2026-11-30",
       "destaque": false,
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 30/11/2026."
-    },
-    {
-      "id": "house-organizer-jogo-de-panelas-antiaderente-c",
-      "titulo": "House Organizer Jogo de Panelas Antiaderente com Tampas de Vidro e Utensílios – 10 Peças (Vanilla)",
-      "categoria": "cozinha",
-      "preco": 180.47,
-      "preco_antigo": 399.99,
-      "desconto": 55,
-      "produto_url": "https://www.amazon.com.br/dp/B0FP8VT6G7",
-      "link": "https://www.amazon.com.br/dp/B0FP8VT6G7?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: jogo de panelas antiaderente",
-      "foto": "assets/house-organizer-jogo-de-panelas-antiaderente-c.jpg",
-      "visto_em": "2026-11-30",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 30/11/2026."
     },
     {
       "id": "jogo-de-panelas-rochedo-expert-chocolate-5-pec",
@@ -729,6 +729,22 @@
       "loja": "Amazon",
       "origem": "busca: furadeira sem fio",
       "foto": "assets/furadeira-parafusadeira-impacto-60v-brushless-.jpg",
+      "visto_em": "2026-11-30",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 30/11/2026."
+    },
+    {
+      "id": "bosch-parafusadeira-furadeira-impacto-gsb-18v-",
+      "titulo": "Bosch Parafusadeira Furadeira Impacto Gsb 18V-50 18V Brushless Com 2 Baterias 1 Carregador E Maleta",
+      "categoria": "ferramentas",
+      "preco": 849.69,
+      "preco_antigo": 1229.0,
+      "desconto": 31,
+      "produto_url": "https://www.amazon.com.br/dp/B088W1VY9Q",
+      "link": "https://www.amazon.com.br/dp/B088W1VY9Q?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: furadeira sem fio",
+      "foto": "assets/bosch-parafusadeira-furadeira-impacto-gsb-18v-.jpg",
       "visto_em": "2026-11-30",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 30/11/2026."
