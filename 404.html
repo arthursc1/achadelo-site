@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#12100c">
+<meta name="robots" content="noindex, follow">
+<!-- Página de erro servida pelo GitHub Pages para qualquer endereço que não existe.
+     Existe por causa da expiração de 2 dias: a oferta sai da vitrine, a página
+     /oferta/<id>/ deixa de ser gerada e quem chega pela busca caía numa tela padrão
+     do GitHub. Aqui a pessoa vê a vitrine atual, em vez de um erro.
+     Caminhos absolutos de propósito: esta página responde em qualquer profundidade
+     (/oferta/<id>/, /algo/que/nao/existe) e caminho relativo quebraria. -->
+<title>Oferta fora do ar — Achadelo</title>
+<meta name="description" content="Esta oferta saiu da vitrine do Achadelo. Veja as ofertas de casa e cozinha que estão no ar agora, com o preço conferido na data de cada peça.">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="/estilo.css">
+<style>
+  .texto-404 { max-width: 62ch; padding: 26px 0 6px; }
+  .texto-404 h1 { font-family: var(--titulo); font-size: clamp(1.5rem, 5.5vw, 2.1rem); line-height: 1.14; margin: 6px 0 12px; }
+  .texto-404 p { color: #cfc6b2; margin: 0 0 10px; }
+  .texto-404 strong { color: var(--tinta); }
+</style>
+</head>
+<body>
+
+<header class="topo">
+  <div class="container">
+    <a class="marca" href="/" aria-label="Achadelo — página inicial">
+      <img src="/assets/achadelo-simbolo-chip.svg" alt="">
+      <span class="marca-texto">
+        <span class="nome">Achadelo</span> <span class="versao" data-versao>1.1.0</span>
+        <span class="tag">achadinhos de casa e cozinha</span>
+      </span>
+    </a>
+    <nav>
+      <a href="/aviso.html">link de afiliado</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <div class="texto-404">
+    <h1>Esta oferta saiu da vitrine.</h1>
+    <p><strong>Não é erro de digitação, é a regra do site.</strong> O Achadelo tira da
+      vitrine toda oferta cujo preço não é conferido há mais de <strong>2 dias</strong> —
+      preço de marketplace muda rápido e publicar número velho é pior do que não publicar.</p>
+    <p>O produto pode voltar quando for conferido de novo. Enquanto isso, as ofertas que
+      estão valendo agora:</p>
+    <p><a class="botao" href="/">ver todas as ofertas</a></p>
+  </div>
+
+  <div id="atuais" class="grade" aria-live="polite"></div>
+  <p id="sem-ofertas" class="carregando" hidden>Carregando as ofertas atuais…</p>
+</main>
+
+<footer class="rodape">
+  <div class="container">
+    <p><strong>Este site contém links de afiliado.</strong> Se você comprar pelo link, o Achadelo recebe uma comissão da loja — você paga o mesmo preço. <a href="/aviso.html">entenda aqui</a>.</p>
+    <p>Achadelo é uma marca independente: não é loja, não é canal oficial e não tem vínculo com as lojas citadas. Preços e disponibilidade mudam sem aviso. <a href="/privacidade.html">Privacidade e dados</a> · <a href="/termos.html">Termos de uso</a>.</p>
+  </div>
+</footer>
+
+<script src="/versao.js"></script>
+<script>
+// Mostra as ofertas que estão no ar agora. Se o JSON não carregar, a página continua
+// útil: o botão para a vitrine já está no texto acima.
+(function () {
+  const brl = (v) => Number(v).toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
+  const alvo = document.getElementById("atuais");
+  const aviso = document.getElementById("sem-ofertas");
+
+  fetch("/dados/ofertas.json", { cache: "no-store" })
+    .then((r) => (r.ok ? r.json() : Promise.reject(new Error("HTTP " + r.status))))
+    .then((dados) => {
+      const lista = (dados.ofertas || [])
+        .slice()
+        .sort((a, b) => Number(b.destaque) - Number(a.destaque) || b.desconto - a.desconto)
+        .slice(0, 6);
+      aviso.hidden = true;
+      if (!lista.length) {
+        aviso.hidden = false;
+        aviso.textContent = "Nenhuma oferta no ar neste momento.";
+        return;
+      }
+      alvo.replaceChildren(...lista.map((o) => {
+        const a = document.createElement("a");
+        a.className = "card";
+        a.href = "/oferta/" + encodeURIComponent(o.id) + "/";
+        a.innerHTML = `
+          <div class="foto">
+            <img src="/${String(o.foto).replace(/^\.?\//, "")}" alt="${o.titulo}" loading="lazy">
+            <span class="selo">-${o.desconto}%</span>
+          </div>
+          <div class="texto">
+            <span class="tag">${o.loja}</span>
+            <span class="titulo">${o.titulo}</span>
+            <span class="de">${brl(o.preco_antigo)}</span>
+            <span class="preco">${brl(o.preco)}</span>
+          </div>`;
+        return a;
+      }));
+    })
+    .catch(() => {
+      aviso.hidden = false;
+      aviso.textContent = "Não consegui carregar a lista agora — use o botão acima para ver a vitrine.";
+    });
+})();
+</script>
+</body>
+</html>
