@@ -66,12 +66,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://achadelo.com.br/oferta/philips-walita-fritadeira-airfryer-serie-1000-/</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://achadelo.com.br/oferta/philips-walita-fritadeira-airfryer-forno-12-li/</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
@@ -115,6 +109,12 @@
   </url>
   <url>
     <loc>https://achadelo.com.br/oferta/jogo-de-panelas-rochedo-stone-pro-5-pecas-pret/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://achadelo.com.br/oferta/jogo-de-panelas-ceramic-life-smart-plus-6-peca/</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
