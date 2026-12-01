@@ -782,6 +782,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 01/12/2026."
     },
     {
+      "id": "teka-jogo-roupa-de-cama-diamante-casal-100-alg",
+      "titulo": "Teka Jogo Roupa de Cama Diamante Casal 100% Algodão Branco",
+      "categoria": "casa",
+      "preco": 133.44,
+      "preco_antigo": 184.9,
+      "desconto": 28,
+      "produto_url": "https://www.amazon.com.br/dp/B09YS1WQN6",
+      "link": "https://www.amazon.com.br/dp/B09YS1WQN6?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: jogo de lençol casal",
+      "foto": "assets/teka-jogo-roupa-de-cama-diamante-casal-100-alg.jpg",
+      "visto_em": "2026-12-01",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 01/12/2026."
+    },
+    {
       "id": "bosch-parafusadeira-furadeira-gsb-120-li-12v-1",
       "titulo": "Bosch Parafusadeira Furadeira Gsb 120-Li 12V 1 Bateria E Maleta",
       "categoria": "ferramentas",
@@ -796,22 +812,6 @@
       "visto_em": "2026-11-30",
       "destaque": false,
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 30/11/2026."
-    },
-    {
-      "id": "eda-chave-de-fenda-jogo-com-5-pecas-excellent",
-      "titulo": "EDA Chave De Fenda Jogo Com 5 Peças Excellent",
-      "categoria": "ferramentas",
-      "preco": 12.3,
-      "preco_antigo": 16.48,
-      "desconto": 25,
-      "produto_url": "https://www.amazon.com.br/dp/B07QZSKWR4",
-      "link": "https://www.amazon.com.br/dp/B07QZSKWR4?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: kit de chaves e ferramentas",
-      "foto": "assets/eda-chave-de-fenda-jogo-com-5-pecas-excellent.jpg",
-      "visto_em": "2026-12-01",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 01/12/2026."
     }
   ]
 }
