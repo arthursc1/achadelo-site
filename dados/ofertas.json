@@ -272,22 +272,6 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 01/12/2026."
     },
     {
-      "id": "fritadeira-air-fryer-family-oven-fry-elgin-12l",
-      "titulo": "Fritadeira Air Fryer Family Oven Fry Elgin 12L 220V 1.900W 10 funções e Painel Digital",
-      "categoria": "cozinha",
-      "preco": 275.29,
-      "preco_antigo": 619.0,
-      "desconto": 56,
-      "produto_url": "https://www.amazon.com.br/dp/B0GS3TTJ1P",
-      "link": "https://www.amazon.com.br/dp/B0GS3TTJ1P?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: air fryer",
-      "foto": "assets/fritadeira-air-fryer-family-oven-fry-elgin-12l.jpg",
-      "visto_em": "2026-12-01",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 01/12/2026."
-    },
-    {
       "id": "jogo-lencol-casal-3-pecas-400-fios-100-algodao",
       "titulo": "Jogo Lençol Casal 3 Peças 400 Fios 100% Algodão Premium (Palha)",
       "categoria": "casa",
@@ -347,6 +331,22 @@
       "loja": "Amazon",
       "origem": "busca: jogo de panelas antiaderente",
       "foto": "assets/jogo-de-panelas-ceramic-life-smart-plus-6-peca.jpg",
+      "visto_em": "2026-12-01",
+      "destaque": false,
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 01/12/2026."
+    },
+    {
+      "id": "fritadeira-air-fryer-family-oven-fry-elgin-12l",
+      "titulo": "Fritadeira Air Fryer Family Oven Fry Elgin 12L 220V 1.900W 10 funções e Painel Digital",
+      "categoria": "cozinha",
+      "preco": 289.79,
+      "preco_antigo": 619.0,
+      "desconto": 53,
+      "produto_url": "https://www.amazon.com.br/dp/B0GS3TTJ1P",
+      "link": "https://www.amazon.com.br/dp/B0GS3TTJ1P?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: air fryer",
+      "foto": "assets/fritadeira-air-fryer-family-oven-fry-elgin-12l.jpg",
       "visto_em": "2026-12-01",
       "destaque": false,
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 01/12/2026."
