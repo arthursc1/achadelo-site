@@ -304,6 +304,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 30/11/2026."
     },
     {
+      "id": "britania-fritadeira-air-fryer-bfr37-revestimen",
+      "titulo": "Britânia Fritadeira Air Fryer BFR37 Revestimento Dura Mais 4,2L 1500W 220V 4 litros",
+      "categoria": "cozinha",
+      "preco": 183.91,
+      "preco_antigo": 405.82,
+      "desconto": 55,
+      "produto_url": "https://www.amazon.com.br/dp/B0CQKKRWMQ",
+      "link": "https://www.amazon.com.br/dp/B0CQKKRWMQ?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: air fryer",
+      "foto": "assets/britania-fritadeira-air-fryer-bfr37-revestimen.jpg",
+      "visto_em": "2026-12-01",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 01/12/2026."
+    },
+    {
       "id": "wap-parafusadeira-e-furadeira-de-impacto-k21-i",
       "titulo": "WAP Parafusadeira e Furadeira de Impacto K21-ID03 1/2\" 21V Bivolt",
       "categoria": "ferramentas",
@@ -382,22 +398,6 @@
       "visto_em": "2026-11-29",
       "destaque": false,
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 29/11/2026."
-    },
-    {
-      "id": "britania-fritadeira-air-fryer-bfr37-revestimen",
-      "titulo": "Britânia Fritadeira Air Fryer BFR37 Revestimento Dura Mais 4,2L 1500W 127V 4 litros",
-      "categoria": "cozinha",
-      "preco": 199.9,
-      "preco_antigo": 405.82,
-      "desconto": 51,
-      "produto_url": "https://www.amazon.com.br/dp/B0CQKK5V35",
-      "link": "https://www.amazon.com.br/dp/B0CQKK5V35?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: air fryer",
-      "foto": "assets/britania-fritadeira-air-fryer-bfr37-revestimen.jpg",
-      "visto_em": "2026-12-01",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 01/12/2026."
     },
     {
       "id": "oikos-jogo-8-panelas-antiaderente-ceramico-em-",
