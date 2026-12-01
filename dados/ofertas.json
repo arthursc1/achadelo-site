@@ -145,22 +145,6 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 01/12/2026."
     },
     {
-      "id": "vonder-parafusadeira-furadeira-com-impacto-a-b",
-      "titulo": "Vonder, Parafusadeira/Furadeira com Impacto a Bateria PFV 238I, 20V, Bivolt, 2 Velocidades, 42 N.m, com Maleta e Acessór",
-      "categoria": "ferramentas",
-      "preco": 205.0,
-      "preco_antigo": 543.78,
-      "desconto": 62,
-      "produto_url": "https://www.amazon.com.br/dp/B0DLXVM1SZ",
-      "link": "https://www.amazon.com.br/dp/B0DLXVM1SZ?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: furadeira sem fio",
-      "foto": "assets/vonder-parafusadeira-furadeira-com-impacto-a-b.jpg",
-      "visto_em": "2026-12-01",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 01/12/2026."
-    },
-    {
       "id": "fone-de-ouvido-soundcore-by-anker-p20i-gra",
       "titulo": "Fone De Ouvido Soundcore by Anker P20i Graves Poderosos e Impactantes Bluetooth 5.3 30H de Reprodução Resistência à Água 2 Mics IA para Cham",
       "categoria": "eletronicos",
@@ -190,6 +174,22 @@
       "visto_em": "2026-11-30",
       "destaque": false,
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 30/11/2026."
+    },
+    {
+      "id": "vonder-parafusadeira-furadeira-com-impacto-a-b",
+      "titulo": "Vonder, Parafusadeira/Furadeira com Impacto a Bateria PFV 120I, 12V, Bivolt, 2 Velocidades, com Maleta e Acessórios",
+      "categoria": "ferramentas",
+      "preco": 134.29,
+      "preco_antigo": 325.06,
+      "desconto": 59,
+      "produto_url": "https://www.amazon.com.br/dp/B09VJPP4R4",
+      "link": "https://www.amazon.com.br/dp/B09VJPP4R4?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: furadeira sem fio",
+      "foto": "assets/vonder-parafusadeira-furadeira-com-impacto-a-b.jpg",
+      "visto_em": "2026-12-01",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 01/12/2026."
     },
     {
       "id": "samsung-galaxy-watch8-smartwatch-40mm-bt-galax",
@@ -352,22 +352,6 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 01/12/2026."
     },
     {
-      "id": "britania-fritadeira-air-fryer-bfr37-revestimen",
-      "titulo": "Britânia Fritadeira Air Fryer BFR37 Revestimento Dura Mais 4,2L 1500W 220V 4 litros",
-      "categoria": "cozinha",
-      "preco": 189.9,
-      "preco_antigo": 405.82,
-      "desconto": 53,
-      "produto_url": "https://www.amazon.com.br/dp/B0CQKKRWMQ",
-      "link": "https://www.amazon.com.br/dp/B0CQKKRWMQ?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: air fryer",
-      "foto": "assets/britania-fritadeira-air-fryer-bfr37-revestimen.jpg",
-      "visto_em": "2026-11-30",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 30/11/2026."
-    },
-    {
       "id": "fone-de-ouvido-sem-fio-jbl-bluetooth-wave-buds",
       "titulo": "Fone de Ouvido Sem Fio, JBL, Bluetooth, Wave Buds 2, Intra Auricular, Sem Fio, Resistente À Água e Poeira - Preto",
       "categoria": "eletronicos",
@@ -382,6 +366,22 @@
       "visto_em": "2026-11-29",
       "destaque": false,
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 29/11/2026."
+    },
+    {
+      "id": "britania-fritadeira-air-fryer-bfr37-revestimen",
+      "titulo": "Britânia Fritadeira Air Fryer BFR37 Revestimento Dura Mais 4,2L 1500W 127V 4 litros",
+      "categoria": "cozinha",
+      "preco": 199.9,
+      "preco_antigo": 405.82,
+      "desconto": 51,
+      "produto_url": "https://www.amazon.com.br/dp/B0CQKK5V35",
+      "link": "https://www.amazon.com.br/dp/B0CQKK5V35?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: air fryer",
+      "foto": "assets/britania-fritadeira-air-fryer-bfr37-revestimen.jpg",
+      "visto_em": "2026-12-01",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 01/12/2026."
     },
     {
       "id": "oikos-jogo-8-panelas-antiaderente-ceramico-em-",
@@ -768,22 +768,6 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 01/12/2026."
     },
     {
-      "id": "eda-chave-de-fenda-jogo-com-5-pecas-excellent",
-      "titulo": "EDA Chave De Fenda Jogo Com 5 Peças Excellent",
-      "categoria": "ferramentas",
-      "preco": 12.3,
-      "preco_antigo": 16.48,
-      "desconto": 25,
-      "produto_url": "https://www.amazon.com.br/dp/B07QZSKWR4",
-      "link": "https://www.amazon.com.br/dp/B07QZSKWR4?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: kit de chaves e ferramentas",
-      "foto": "assets/eda-chave-de-fenda-jogo-com-5-pecas-excellent.jpg",
-      "visto_em": "2026-12-01",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 01/12/2026."
-    },
-    {
       "id": "organizador-para-armario-grande-branco",
       "titulo": "ORGANIZADOR PARA ARMARIO GRANDE BRANCO",
       "categoria": "casa",
@@ -795,6 +779,22 @@
       "loja": "Amazon",
       "origem": "busca: organizador de armario",
       "foto": "assets/organizador-para-armario-grande-branco.jpg",
+      "visto_em": "2026-12-01",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 01/12/2026."
+    },
+    {
+      "id": "colmeia-organizadora-de-gaveta-com-24-divisori",
+      "titulo": "Colméia Organizadora de Gaveta com 24 Divisórias Kit 2 Unidades – Organizador de Roupa Íntima, Meias e Cuecas para Guard",
+      "categoria": "casa",
+      "preco": 30.9,
+      "preco_antigo": 39.9,
+      "desconto": 23,
+      "produto_url": "https://www.amazon.com.br/dp/B0GQCDJLWL",
+      "link": "https://www.amazon.com.br/dp/B0GQCDJLWL?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: organizador de armario",
+      "foto": "assets/colmeia-organizadora-de-gaveta-com-24-divisori.jpg",
       "visto_em": "2026-12-01",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 01/12/2026."
