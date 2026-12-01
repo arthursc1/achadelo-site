@@ -766,6 +766,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 30/11/2026."
     },
     {
+      "id": "kit-2-organizadores-de-armario-cozinha-pequeno",
+      "titulo": "Kit 2 Organizadores de Armário Cozinha Pequeno Aramado 22 cm Branco - Prateleira Empilhável para Pratos, Copos e Louça -",
+      "categoria": "casa",
+      "preco": 36.76,
+      "preco_antigo": 51.9,
+      "desconto": 29,
+      "produto_url": "https://www.amazon.com.br/dp/B0HP3JJZG8",
+      "link": "https://www.amazon.com.br/dp/B0HP3JJZG8?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: organizador de armario",
+      "foto": "assets/kit-2-organizadores-de-armario-cozinha-pequeno.jpg",
+      "visto_em": "2026-12-01",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 01/12/2026."
+    },
+    {
       "id": "bosch-parafusadeira-furadeira-gsb-120-li-12v-1",
       "titulo": "Bosch Parafusadeira Furadeira Gsb 120-Li 12V 1 Bateria E Maleta",
       "categoria": "ferramentas",
