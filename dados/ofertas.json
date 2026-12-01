@@ -256,6 +256,22 @@
       "preco_cupom": 2478.0
     },
     {
+      "id": "samsung-galaxy-buds-core-fone-de-ouvido-sem-fi",
+      "titulo": "Samsung Galaxy Buds Core, Fone de Ouvido, sem fio, cancelamento de ruído, interprete inteligente",
+      "categoria": "eletronicos",
+      "preco": 173.41,
+      "preco_antigo": 399.0,
+      "desconto": 57,
+      "produto_url": "https://www.amazon.com.br/dp/B0FP8T2RDC",
+      "link": "https://www.amazon.com.br/dp/B0FP8T2RDC?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: fone de ouvido bluetooth",
+      "foto": "assets/samsung-galaxy-buds-core-fone-de-ouvido-sem-fi.jpg",
+      "visto_em": "2026-12-01",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 01/12/2026."
+    },
+    {
       "id": "wap-parafusadeira-e-furadeira-a-bateria-12v-bp",
       "titulo": "WAP Parafusadeira e Furadeira à Bateria 12V BPF-12K3, Kit de 13 Acessórios e Maleta, Empunhadura Emborrachada, Bivolt",
       "categoria": "ferramentas",
@@ -464,22 +480,6 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 01/12/2026."
     },
     {
-      "id": "acrimet-organizador-modular-de-gavetas-transpa",
-      "titulo": "Acrimet Organizador Modular de Gavetas Transparente, Kit com 10 Potes",
-      "categoria": "casa",
-      "preco": 44.9,
-      "preco_antigo": 82.62,
-      "desconto": 46,
-      "produto_url": "https://www.amazon.com.br/dp/B0CPTD7WH3",
-      "link": "https://www.amazon.com.br/dp/B0CPTD7WH3?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: organizador de armario",
-      "foto": "assets/acrimet-organizador-modular-de-gavetas-transpa.jpg",
-      "visto_em": "2026-12-01",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 01/12/2026."
-    },
-    {
       "id": "philips-walita-fritadeira-airfryer-forno-12-li",
       "titulo": "Philips Walita Fritadeira Airfryer Forno 12 Litros, Preta, 110V",
       "categoria": "cozinha",
@@ -606,6 +606,22 @@
       "visto_em": "2026-11-30",
       "destaque": false,
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 30/11/2026."
+    },
+    {
+      "id": "acrimet-organizador-modular-de-gavetas-transpa",
+      "titulo": "Acrimet Organizador Modular de Gavetas Transparente, Kit com 4 Potes",
+      "categoria": "casa",
+      "preco": 29.0,
+      "preco_antigo": 44.99,
+      "desconto": 36,
+      "produto_url": "https://www.amazon.com.br/dp/B0947B49P7",
+      "link": "https://www.amazon.com.br/dp/B0947B49P7?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: organizador de armario",
+      "foto": "assets/acrimet-organizador-modular-de-gavetas-transpa.jpg",
+      "visto_em": "2026-12-01",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 01/12/2026."
     },
     {
       "id": "sparta-maleta-de-ferramentas-kit-com-129-pecas",
@@ -750,22 +766,6 @@
       "visto_em": "2026-11-30",
       "destaque": false,
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 30/11/2026."
-    },
-    {
-      "id": "mtx-jogo-de-chaves-torx-hexagonais-longas-com-",
-      "titulo": "MTX Jogo de Chaves Torx Hexagonais Longas com Acabamento Acetinado, Kit de Chaves Torx de Alta Precisão",
-      "categoria": "ferramentas",
-      "preco": 17.1,
-      "preco_antigo": 23.37,
-      "desconto": 27,
-      "produto_url": "https://www.amazon.com.br/dp/B07F181K6B",
-      "link": "https://www.amazon.com.br/dp/B07F181K6B?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: kit de chaves e ferramentas",
-      "foto": "assets/mtx-jogo-de-chaves-torx-hexagonais-longas-com-.jpg",
-      "visto_em": "2026-12-01",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 01/12/2026."
     },
     {
       "id": "organizador-para-armario-grande-branco",
