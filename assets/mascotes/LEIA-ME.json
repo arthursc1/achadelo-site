@@ -16,15 +16,15 @@
   },
   "eletronicos": {
    "arquivo": "assets/mascotes/eletronicos.png",
-   "nome": "Capivara",
-   "frase": "Capivara é quem procura eletrônico — celular na mão.",
-   "origem": "01-capivara.png"
+   "nome": "Celular",
+   "frase": "Celular garimpa eletrônico e confere o preço na tela.",
+   "origem": "objetos/celular.png"
   },
   "ferramentas": {
    "arquivo": "assets/mascotes/ferramentas.png",
-   "nome": "Formiga",
-   "frase": "Formiga carrega ferramenta e acha o que resolve.",
-   "origem": "07-formiga.png"
+   "nome": "Furadeira",
+   "frase": "Furadeira garimpa ferramenta que resolve.",
+   "origem": "objetos/furadeira.png"
   }
  },
  "elenco": {
