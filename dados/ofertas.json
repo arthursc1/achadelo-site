@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-11-30",
+  "atualizado": "2026-12-01",
   "aviso": "Cada oferta precisa de: título, categoria, preço, preço antigo, desconto, foto, loja, link de afiliado real e a data em que o preço foi conferido. A categoria precisa estar na lista permitida pelo programa do Mercado Livre (ver docs/programas/mercadolivre.md).",
   "categorias": [
     {
@@ -96,22 +96,6 @@
       "visto_em": "2026-11-30",
       "destaque": false,
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 30/11/2026."
-    },
-    {
-      "id": "philco-fritadeira-air-fryer-12l-pt-pfr2200p-22",
-      "titulo": "Philco Fritadeira Air Fryer 12L Pt PFR2200P 220V",
-      "categoria": "cozinha",
-      "preco": 377.0,
-      "preco_antigo": 1199.9,
-      "desconto": 69,
-      "produto_url": "https://www.amazon.com.br/dp/B08R91NTHY",
-      "link": "https://www.amazon.com.br/dp/B08R91NTHY?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: air fryer",
-      "foto": "assets/philco-fritadeira-air-fryer-12l-pt-pfr2200p-22.jpg",
-      "visto_em": "2026-11-28",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 28/11/2026."
     },
     {
       "id": "fritadeira-oven-fryer-12l-oster-3-em-1-127v",
@@ -574,22 +558,6 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 30/11/2026."
     },
     {
-      "id": "jbl-tune-530bt-fone-bluetooth-over-ear-sem-fio",
-      "titulo": "JBL Tune 530BT Fone Bluetooth Over-Ear Sem Fio Preto",
-      "categoria": "eletronicos",
-      "preco": 158.64,
-      "preco_antigo": 299.0,
-      "desconto": 47,
-      "produto_url": "https://www.amazon.com.br/dp/B0GM1LSHQF",
-      "link": "https://www.amazon.com.br/dp/B0GM1LSHQF?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: fone de ouvido bluetooth",
-      "foto": "assets/jbl-tune-530bt-fone-bluetooth-over-ear-sem-fio.jpg",
-      "visto_em": "2026-11-28",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 28/11/2026."
-    },
-    {
       "id": "jogo-de-soquete-kit-com-46-pecas-ferramentas-c",
       "titulo": "Jogo de Soquete Kit com 46 peças Ferramentas Chave Catraca Conjunto de Soquetes Métricos Sextavadas Chave Allen Torx e B",
       "categoria": "ferramentas",
@@ -620,22 +588,6 @@
       "visto_em": "2026-11-30",
       "destaque": false,
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 30/11/2026."
-    },
-    {
-      "id": "organizador-para-armario-grande-branco",
-      "titulo": "ORGANIZADOR PARA ARMARIO GRANDE BRANCO",
-      "categoria": "casa",
-      "preco": 26.98,
-      "preco_antigo": 49.9,
-      "desconto": 46,
-      "produto_url": "https://www.amazon.com.br/dp/B07F49DR35",
-      "link": "https://www.amazon.com.br/dp/B07F49DR35?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: organizador de armario",
-      "foto": "assets/organizador-para-armario-grande-branco.jpg",
-      "visto_em": "2026-11-28",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 28/11/2026."
     },
     {
       "id": "bosch-parafusadeira-furadeira-gsr-1000-smart-1",
@@ -796,21 +748,6 @@
       "visto_em": "2026-11-30",
       "destaque": false,
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 30/11/2026."
-    },
-    {
-      "id": "filamento-impressora-masterprint-petg-3d-preto",
-      "titulo": "Filamento Impressora, Masterprint, PETG, 3D, Preto, 1,75 mm, Rolo de 1 kg",
-      "categoria": "insumos-3d",
-      "preco": 59.49,
-      "preco_antigo": 74.99,
-      "desconto": 21,
-      "foto": "assets/filamento-impressora-masterprint-petg-3d-preto.jpg",
-      "loja": "Amazon",
-      "link": "https://www.amazon.com.br/dp/B09WY3MSXN?th=1&tag=achadelo-20",
-      "produto_url": "https://www.amazon.com.br/dp/B09WY3MSXN",
-      "visto_em": "2026-11-28",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 28/11/2026."
     }
   ]
 }
