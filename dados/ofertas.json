@@ -208,6 +208,22 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 01/12/2026."
     },
     {
+      "id": "smartwatch-samsung-galaxy-fit3-display-1-6-ros",
+      "titulo": "Smartwatch Samsung Galaxy Fit3 Display 1.6\" Rosé",
+      "categoria": "eletronicos",
+      "preco": 229.0,
+      "preco_antigo": 549.0,
+      "desconto": 58,
+      "produto_url": "https://www.amazon.com.br/dp/B0CVCF2J9Q",
+      "link": "https://www.amazon.com.br/dp/B0CVCF2J9Q?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: smartwatch",
+      "foto": "assets/smartwatch-samsung-galaxy-fit3-display-1-6-ros.jpg",
+      "visto_em": "2026-12-01",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 01/12/2026."
+    },
+    {
       "id": "vonder-parafusadeira-furadeira-a-bateria-pfv-1",
       "titulo": "Vonder, Parafusadeira/Furadeira a Bateria PFV 120, 12V, Bivolt, 650 RPM, Amarelo, com Maleta e Acessórios",
       "categoria": "ferramentas",
@@ -752,6 +768,22 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 01/12/2026."
     },
     {
+      "id": "eda-chave-de-fenda-jogo-com-5-pecas-excellent",
+      "titulo": "EDA Chave De Fenda Jogo Com 5 Peças Excellent",
+      "categoria": "ferramentas",
+      "preco": 12.3,
+      "preco_antigo": 16.48,
+      "desconto": 25,
+      "produto_url": "https://www.amazon.com.br/dp/B07QZSKWR4",
+      "link": "https://www.amazon.com.br/dp/B07QZSKWR4?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: kit de chaves e ferramentas",
+      "foto": "assets/eda-chave-de-fenda-jogo-com-5-pecas-excellent.jpg",
+      "visto_em": "2026-12-01",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 01/12/2026."
+    },
+    {
       "id": "mtx-jogo-de-chave-allen-longa-1-510-mm-com-9-p",
       "titulo": "MTX Jogo de Chave Allen Longa 1,5–10 mm com 9 Peças – Aço Cromo-Vanádio e Acabamento Fosfatizado",
       "categoria": "ferramentas",
@@ -763,22 +795,6 @@
       "loja": "Amazon",
       "origem": "busca: kit de chaves e ferramentas",
       "foto": "assets/mtx-jogo-de-chave-allen-longa-1-510-mm-com-9-p.jpg",
-      "visto_em": "2026-12-01",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 01/12/2026."
-    },
-    {
-      "id": "bosch-parafusadeira-furadeira-gsr-1000-smart-1",
-      "titulo": "Bosch Parafusadeira Furadeira Gsr 1000 Smart 12V Com 1 Bateria 1 Carregador E Maleta",
-      "categoria": "ferramentas",
-      "preco": 324.0,
-      "preco_antigo": 399.0,
-      "desconto": 19,
-      "produto_url": "https://www.amazon.com.br/dp/B08XQWLDKP",
-      "link": "https://www.amazon.com.br/dp/B08XQWLDKP?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: furadeira sem fio",
-      "foto": "assets/bosch-parafusadeira-furadeira-gsr-1000-smart-1.jpg",
       "visto_em": "2026-12-01",
       "destaque": false,
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 01/12/2026."
