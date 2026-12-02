@@ -128,7 +128,9 @@ function montarVitrine(dados, mascotes) {
     vazio.hidden = lista.length > 0;
     if (lista.length) return;
 
-    const info = mascoteDaCategoria(mascotes, categoria) ?? mascotes?.geral ?? null;
+    // só o mascote da categoria (que é sempre um objeto: celular, furadeira, panela,
+    // abajur). O "geral"/Cão caramelo saiu do site — a vitrine vazia fala por texto.
+    const info = mascoteDaCategoria(mascotes, categoria);
     const mascote = info
       ? `<div class="vazio-mascote">${imagemMascote(info, "")}<p><strong>${info.nome}</strong> — ${info.frase}</p></div>`
       : "";
