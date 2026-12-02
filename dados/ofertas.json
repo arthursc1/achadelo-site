@@ -449,6 +449,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 02/12/2026."
     },
     {
+      "id": "philips-walita-fritadeira-airfryer-serie-2000-",
+      "titulo": "Philips Walita Fritadeira Airfryer Série 2000 6,2L, Painel Touch, 220V",
+      "categoria": "cozinha",
+      "preco": 379.0,
+      "preco_antigo": 699.9,
+      "desconto": 46,
+      "produto_url": "https://www.amazon.com.br/dp/B0D98WR6YM",
+      "link": "https://www.amazon.com.br/dp/B0D98WR6YM?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: air fryer",
+      "foto": "assets/philips-walita-fritadeira-airfryer-serie-2000-.jpg",
+      "visto_em": "2026-12-02",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 02/12/2026."
+    },
+    {
       "id": "jogo-de-panelas-rochedo-expert-chocolate-5-pec",
       "titulo": "Jogo de Panelas Rochedo Expert Chocolate 5 peças",
       "categoria": "cozinha",
@@ -721,6 +737,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 01/12/2026."
     },
     {
+      "id": "mtx-jogo-de-chaves-torx-hexagonais-longas-com-",
+      "titulo": "MTX Jogo de Chaves Torx Hexagonais Longas com Acabamento Acetinado, Kit de Chaves Torx de Alta Precisão",
+      "categoria": "ferramentas",
+      "preco": 17.1,
+      "preco_antigo": 23.37,
+      "desconto": 27,
+      "produto_url": "https://www.amazon.com.br/dp/B07F181K6B",
+      "link": "https://www.amazon.com.br/dp/B07F181K6B?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: kit de chaves e ferramentas",
+      "foto": "assets/mtx-jogo-de-chaves-torx-hexagonais-longas-com-.jpg",
+      "visto_em": "2026-12-02",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 02/12/2026."
+    },
+    {
       "id": "organizador-para-armario-grande-elegance-preto",
       "titulo": "ORGANIZADOR PARA ARMARIO GRANDE ELEGANCE PRETO, DiCarlo",
       "categoria": "casa",
@@ -751,22 +783,6 @@
       "visto_em": "2026-12-01",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 01/12/2026."
-    },
-    {
-      "id": "bosch-parafusadeira-furadeira-gsr-1000-smart-1",
-      "titulo": "Bosch Parafusadeira Furadeira Gsr 1000 Smart 12V Com 1 Bateria 1 Carregador E Maleta",
-      "categoria": "ferramentas",
-      "preco": 330.29,
-      "preco_antigo": 399.0,
-      "desconto": 17,
-      "produto_url": "https://www.amazon.com.br/dp/B08XQWLDKP",
-      "link": "https://www.amazon.com.br/dp/B08XQWLDKP?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: furadeira sem fio",
-      "foto": "assets/bosch-parafusadeira-furadeira-gsr-1000-smart-1.jpg",
-      "visto_em": "2026-12-02",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 02/12/2026."
     },
     {
       "id": "camera-de-seguranca-wi-fi-icsee-yoosee-a28",
