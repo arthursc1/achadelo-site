@@ -577,6 +577,22 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 02/12/2026."
     },
     {
+      "id": "jbl-tune-530bt-fone-bluetooth-over-ear-sem-fio",
+      "titulo": "JBL Tune 530BT Fone Bluetooth Over-Ear Sem Fio Preto",
+      "categoria": "eletronicos",
+      "preco": 179.08,
+      "preco_antigo": 299.0,
+      "desconto": 40,
+      "produto_url": "https://www.amazon.com.br/dp/B0GM1LSHQF",
+      "link": "https://www.amazon.com.br/dp/B0GM1LSHQF?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: fone de ouvido bluetooth",
+      "foto": "assets/jbl-tune-530bt-fone-bluetooth-over-ear-sem-fio.jpg",
+      "visto_em": "2026-12-02",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 02/12/2026."
+    },
+    {
       "id": "kit-46-chave-catraca-jogo-de-soquetes-allen-to",
       "titulo": "Kit 46 Chave Catraca Jogo De Soquetes Allen Torx Ferramentas catraca soquete de 1/4 barra de extensão",
       "categoria": "ferramentas",
@@ -657,6 +673,22 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 02/12/2026."
     },
     {
+      "id": "vonder-parafusadeira-e-furadeira-12-v",
+      "titulo": "Vonder, Parafusadeira e Furadeira 12 V",
+      "categoria": "ferramentas",
+      "preco": 155.44,
+      "preco_antigo": 242.08,
+      "desconto": 36,
+      "produto_url": "https://www.amazon.com.br/dp/B07B2XB9D4",
+      "link": "https://www.amazon.com.br/dp/B07B2XB9D4?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: furadeira sem fio",
+      "foto": "assets/vonder-parafusadeira-e-furadeira-12-v.jpg",
+      "visto_em": "2026-12-02",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 02/12/2026."
+    },
+    {
       "id": "fritadeira-air-fryer-family-oven-fry-elgin-12l",
       "titulo": "Fritadeira Air Fryer Family Oven Fry Elgin 12L 220V 1.900W 10 funções e Painel Digital",
       "categoria": "cozinha",
@@ -721,22 +753,6 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 01/12/2026."
     },
     {
-      "id": "sparta-maleta-de-ferramentas-kit-com-129-pecas",
-      "titulo": "Sparta Maleta de ferramentas kit com 129 peças",
-      "categoria": "ferramentas",
-      "preco": 99.89,
-      "preco_antigo": 140.45,
-      "desconto": 29,
-      "produto_url": "https://www.amazon.com.br/dp/B076N2S8FV",
-      "link": "https://www.amazon.com.br/dp/B076N2S8FV?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: kit de chaves e ferramentas",
-      "foto": "assets/sparta-maleta-de-ferramentas-kit-com-129-pecas.jpg",
-      "visto_em": "2026-12-02",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 02/12/2026."
-    },
-    {
       "id": "teka-jogo-roupa-de-cama-diamante-casal-100-alg",
       "titulo": "Teka Jogo Roupa de Cama Diamante Casal 100% Algodão Branco",
       "categoria": "casa",
@@ -783,21 +799,6 @@
       "visto_em": "2026-12-01",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 01/12/2026."
-    },
-    {
-      "id": "camera-de-seguranca-wi-fi-icsee-yoosee-a28",
-      "titulo": "Câmera de Segurança Wi-Fi iCSee/Yoosee A28B 4K Dupla Lente Visão Noturna Colorida Full Hd Externa Prova D'água Ip66 Sensor Movimento Woosh",
-      "categoria": "eletronicos",
-      "preco": 107.12,
-      "preco_antigo": 119.02,
-      "desconto": 10,
-      "foto": "assets/camera-de-seguranca-wi-fi-icsee-yoosee-a28.jpg",
-      "loja": "Mercado Livre",
-      "link": "https://meli.la/2UrsjNw",
-      "produto_url": "https://www.mercadolivre.com.br/camera-de-seguranca-wi-fi-icseeyoosee-a28b-4k-dupla-lente-visao-noturna-colorida-full-hd-externa-prova-dagua-ip66-sensor-movimento-woosh/p/MLB60074213",
-      "visto_em": "2026-12-02",
-      "destaque": true,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 02/12/2026."
     },
     {
       "id": "kit-2-organizadores-de-armario-cozinha-pequeno",
