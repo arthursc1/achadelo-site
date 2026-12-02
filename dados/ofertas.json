@@ -688,6 +688,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 01/12/2026."
     },
     {
+      "id": "bosch-parafusadeira-furadeira-gsr-1000-smart-1",
+      "titulo": "Bosch Parafusadeira Furadeira Gsr 1000 Smart 12V Com 1 Bateria 1 Carregador E Maleta",
+      "categoria": "ferramentas",
+      "preco": 278.91,
+      "preco_antigo": 399.0,
+      "desconto": 30,
+      "produto_url": "https://www.amazon.com.br/dp/B08XQWLDKP",
+      "link": "https://www.amazon.com.br/dp/B08XQWLDKP?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: furadeira sem fio",
+      "foto": "assets/bosch-parafusadeira-furadeira-gsr-1000-smart-1.jpg",
+      "visto_em": "2026-12-02",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 02/12/2026."
+    },
+    {
       "id": "kit-2-organizadores-de-armario-cozinha-pequeno",
       "titulo": "Kit 2 Organizadores de Armário Cozinha Pequeno Aramado 22 cm Branco - Prateleira Empilhável para Pratos, Copos e Louça -",
       "categoria": "casa",
@@ -734,22 +750,6 @@
       "visto_em": "2026-12-01",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 01/12/2026."
-    },
-    {
-      "id": "mtx-jogo-de-chave-combinada-fosco-6-x-22-mm-12",
-      "titulo": "MTX Jogo De Chave Combinada Fosco 6 X 22 Mm 12 Peças Aço Vanádio Revestimento Níquel-Cromo Alta Durabilidade Precisão Pr",
-      "categoria": "ferramentas",
-      "preco": 67.99,
-      "preco_antigo": 94.6,
-      "desconto": 28,
-      "produto_url": "https://www.amazon.com.br/dp/B0777NRVS9",
-      "link": "https://www.amazon.com.br/dp/B0777NRVS9?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: kit de chaves e ferramentas",
-      "foto": "assets/mtx-jogo-de-chave-combinada-fosco-6-x-22-mm-12.jpg",
-      "visto_em": "2026-12-01",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 01/12/2026."
     },
     {
       "id": "organizador-para-armario-grande-branco",
