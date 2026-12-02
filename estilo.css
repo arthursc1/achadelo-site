@@ -149,7 +149,44 @@ body.tem-anuncios .anuncio-topo ins { margin: 0 auto; }
   background: rgb(255 90 60 / .1); border-radius: var(--raio); padding: 12px 14px; font-size: .95rem;
 }
 
-/* ---------- rodapé ---------- */
+/* ---------- guia de compra ---------- */
+.conteudo h1 {
+  font-family: var(--titulo); font-size: clamp(1.8rem, 6vw, 2.6rem); line-height: 1.15;
+  margin: 0 0 10px;
+}
+.conteudo h2 {
+  font-family: var(--titulo); font-size: 1.35rem; line-height: 1.2; margin: 24px 0 8px;
+}
+.conteudo h3 {
+  font-family: var(--texto); font-size: 1.1rem; font-weight: 600; margin: 20px 0 6px;
+}
+.conteudo p { margin: 0 0 12px; }
+.resumo {
+  font-size: 1.05rem; color: #b6ab94; max-width: 64ch; margin: 6px 0 18px;
+}
+.atualizado {
+  font-size: .9rem; color: #c4b9a5; border-top: 1px solid var(--linha);
+  padding-top: 10px; margin-top: 18px;
+}
+.atualizado a { color: var(--tinta); text-decoration: underline; text-decoration-thickness: 1px; }
+.antes-de-comprar {
+  margin: 14px 0 0; padding: 12px 14px; border: 1px solid var(--linha);
+  border-radius: var(--raio); background: var(--apoio); font-size: .98rem;
+}
+.antes-de-comprar a { color: var(--acento); text-decoration: underline; text-decoration-thickness: 1px; }
+table.tabela {
+  width: 100%; border-collapse: collapse; margin: 14px 0;
+  font-size: .95rem;
+}
+table.tabela th, table.tabela td {
+  border: 1px solid var(--linha); padding: 8px 10px; text-align: left;
+}
+table.tabela th { background: var(--apoio); color: var(--tinta); }
+table.tabela tr:nth-child(even) td { background: #1b170f; }
+/* listagem de guias: mesmo visual dos cards de oferta */
+.guias .card { grid-column: span 1; }
+@media (max-width: 560px) { .guias .card { grid-column: span 1; } }
+
 .rodape { border-top: 1px solid var(--linha); margin-top: 20px; padding: 22px 0 40px; font-size: .95rem; color: #c4b9a5; }
 .rodape a { color: var(--tinta); }
 .rodape p { margin: 0 0 8px; max-width: 70ch; }

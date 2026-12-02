@@ -24,6 +24,11 @@
     <priority>0.3</priority>
   </url>
   <url>
+    <loc>https://achadelo.com.br/guias/index.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
     <loc>https://achadelo.com.br/oferta/wap-parafusadeira-e-furadeira-com-impacto-a-ba/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
