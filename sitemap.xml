@@ -311,16 +311,4 @@
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
-  <url>
-    <loc>https://achadelo.com.br/oferta/soundcore-p30i-da-anker-anc-fone-de-ouvido-blu/</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://achadelo.com.br/oferta/fone-de-ouvido-sem-fio-jbl-bluetooth-wave-buds/</loc>
-    <lastmod>2026-11-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
 </urlset>

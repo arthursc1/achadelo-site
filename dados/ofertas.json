@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-01",
+  "atualizado": "2026-12-02",
   "aviso": "Cada oferta precisa de: título, categoria, preço, preço antigo, desconto, foto, loja, link de afiliado real e a data em que o preço foi conferido. A categoria precisa estar na lista permitida pelo programa do Mercado Livre (ver docs/programas/mercadolivre.md).",
   "categorias": [
     {
@@ -384,22 +384,6 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 01/12/2026."
     },
     {
-      "id": "fone-de-ouvido-sem-fio-jbl-bluetooth-wave-buds",
-      "titulo": "Fone de Ouvido Sem Fio, JBL, Bluetooth, Wave Buds 2, Intra Auricular, Sem Fio, Resistente À Água e Poeira - Preto",
-      "categoria": "eletronicos",
-      "preco": 224.1,
-      "preco_antigo": 466.66,
-      "desconto": 52,
-      "produto_url": "https://www.amazon.com.br/dp/B0DHL63KWK",
-      "link": "https://www.amazon.com.br/dp/B0DHL63KWK?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: fone de ouvido bluetooth",
-      "foto": "assets/fone-de-ouvido-sem-fio-jbl-bluetooth-wave-buds.jpg",
-      "visto_em": "2026-11-29",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 29/11/2026."
-    },
-    {
       "id": "oikos-jogo-8-panelas-antiaderente-ceramico-em-",
       "titulo": "Oikos - Jogo 8 Panelas Antiaderente Cerâmico em Alumínio Bege Terrara",
       "categoria": "cozinha",
@@ -430,22 +414,6 @@
       "visto_em": "2026-12-01",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 01/12/2026."
-    },
-    {
-      "id": "soundcore-p30i-da-anker-anc-fone-de-ouvido-blu",
-      "titulo": "soundcore P30i da Anker, ANC Fone de Ouvido Bluetooth 5.4 Sem Fio, TWS",
-      "categoria": "eletronicos",
-      "preco": 179.55,
-      "preco_antigo": 369.0,
-      "desconto": 51,
-      "produto_url": "https://www.amazon.com.br/dp/B0CRTYZG5C",
-      "link": "https://www.amazon.com.br/dp/B0CRTYZG5C?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: fone de ouvido bluetooth",
-      "foto": "assets/soundcore-p30i-da-anker-anc-fone-de-ouvido-blu.jpg",
-      "visto_em": "2026-11-29",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 29/11/2026."
     },
     {
       "id": "kit-46-chave-catraca-jogo-de-soquetes-allen-to",
