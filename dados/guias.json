@@ -24,5 +24,33 @@
     ],
     "tipos": [],
     "atualizado": "2026-12-02"
+  },
+  {
+    "slug": "panela-antiaderente",
+    "titulo": "Panela antiaderente: cerâmica, teflon ou inox?",
+    "resumo": "O que cada revestimento dura de verdade, o que não pode ir na máquina de lavar, como evitar que o alimento grude e quais peças merecem investir mais.",
+    "categorias": [
+      "cozinha"
+    ],
+    "tipos": [
+      "panela",
+      "frigideira",
+      "antiaderente"
+    ],
+    "atualizado": "2026-12-02"
+  },
+  {
+    "slug": "parafusadeira-voltagem",
+    "titulo": "Parafusadeira 12 V, 18 V ou 21 V? O que cada voltagem faz na prática",
+    "resumo": "A diferença entre 12 V, 18 V e 21 V não é só potência — é peso, bateria, o que consegue furar e se você vai usar ou deixar guardada.",
+    "categorias": [
+      "ferramentas"
+    ],
+    "tipos": [
+      "parafusadeira",
+      "furadeira",
+      "furadeira-de-impacto"
+    ],
+    "atualizado": "2026-12-02"
   }
 ]
