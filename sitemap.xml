@@ -341,6 +341,12 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://achadelo.com.br/guia/pla-x-petg/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://achadelo.com.br/guia/panela-antiaderente/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
@@ -348,6 +354,12 @@
   </url>
   <url>
     <loc>https://achadelo.com.br/guia/parafusadeira-voltagem/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://achadelo.com.br/guia/potes-hermeticos/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>

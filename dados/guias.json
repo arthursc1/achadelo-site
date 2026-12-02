@@ -52,5 +52,36 @@
       "furadeira-de-impacto"
     ],
     "atualizado": "2026-12-02"
+  },
+  {
+    "slug": "pla-x-petg",
+    "titulo": "PLA x PETG para quem está começando em impressão 3D",
+    "resumo": "Diferença entre PLA e PETG, temperatura de impressão, cama quente, o que cada um aguenta e para qual projeto cada filamento serve.",
+    "categorias": [
+      "eletronnicos"
+    ],
+    "tipos": [
+      "filamento",
+      "pla",
+      "petg",
+      "impressao-3d"
+    ],
+    "atualizado": "2026-12-02"
+  },
+  {
+    "slug": "potes-hermeticos",
+    "titulo": "Potes herméticos: vedação, freezer e tampa — o que escolher",
+    "resumo": "O que diferencia um pote que conserva de um que deixa entrar ar, quais materiais vão ao freezer e micro-ondas, e como testar se a tampa realmente sela.",
+    "categorias": [
+      "casa",
+      "cozinha"
+    ],
+    "tipos": [
+      "pote",
+      "hermético",
+      "armazenamento",
+      "marmita"
+    ],
+    "atualizado": "2026-12-02"
   }
 ]
