@@ -449,6 +449,22 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 02/12/2026."
     },
     {
+      "id": "wap-airfryer-ovenwaod4-11-litros-touch-fritade",
+      "titulo": "WAP Airfryer OvenWAOD4 11 Litros Touch Fritadeira Forno 10 Receitas",
+      "categoria": "cozinha",
+      "preco": 299.19,
+      "preco_antigo": 549.9,
+      "desconto": 46,
+      "produto_url": "https://www.amazon.com.br/dp/B0H911DZFL",
+      "link": "https://www.amazon.com.br/dp/B0H911DZFL?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: air fryer",
+      "foto": "assets/wap-airfryer-ovenwaod4-11-litros-touch-fritade.jpg",
+      "visto_em": "2026-12-03",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 03/12/2026."
+    },
+    {
       "id": "philips-walita-fritadeira-airfryer-serie-2000-",
       "titulo": "Philips Walita Fritadeira Airfryer Série 2000 6,2L, Painel Touch, 220V",
       "categoria": "cozinha",
@@ -673,22 +689,6 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 02/12/2026."
     },
     {
-      "id": "fone-de-ouvido-intra-auricular-jbl-wave-beam-2",
-      "titulo": "Fone de Ouvido Intra-Auricular JBL Wave Beam 2, Bluetooth, Branco",
-      "categoria": "eletronicos",
-      "preco": 247.89,
-      "preco_antigo": 369.0,
-      "desconto": 33,
-      "produto_url": "https://www.amazon.com.br/dp/B0DHL5V4QT",
-      "link": "https://www.amazon.com.br/dp/B0DHL5V4QT?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: fone de ouvido bluetooth",
-      "foto": "assets/fone-de-ouvido-intra-auricular-jbl-wave-beam-2.jpg",
-      "visto_em": "2026-12-03",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 03/12/2026."
-    },
-    {
       "id": "furadeira-parafusadeira-impacto-60v-brushless-",
       "titulo": "Furadeira Parafusadeira Impacto 60V Brushless Nakasaki Maleta Acessórios",
       "categoria": "ferramentas",
@@ -735,6 +735,22 @@
       "visto_em": "2026-12-01",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 01/12/2026."
+    },
+    {
+      "id": "sparta-maleta-de-ferramentas-kit-com-129-pecas",
+      "titulo": "Sparta Maleta de ferramentas kit com 129 peças",
+      "categoria": "ferramentas",
+      "preco": 99.89,
+      "preco_antigo": 140.45,
+      "desconto": 29,
+      "produto_url": "https://www.amazon.com.br/dp/B076N2S8FV",
+      "link": "https://www.amazon.com.br/dp/B076N2S8FV?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: kit de chaves e ferramentas",
+      "foto": "assets/sparta-maleta-de-ferramentas-kit-com-129-pecas.jpg",
+      "visto_em": "2026-12-03",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 03/12/2026."
     },
     {
       "id": "teka-jogo-roupa-de-cama-diamante-casal-100-alg",
