@@ -673,6 +673,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 02/12/2026."
     },
     {
+      "id": "mtx-jogo-de-chaves-torx-hexagonais-longas-com-",
+      "titulo": "MTX Jogo de Chaves Torx Hexagonais Longas com Acabamento Acetinado, Kit de Chaves Torx de Alta Precisão",
+      "categoria": "ferramentas",
+      "preco": 15.44,
+      "preco_antigo": 23.37,
+      "desconto": 34,
+      "produto_url": "https://www.amazon.com.br/dp/B07F181K6B",
+      "link": "https://www.amazon.com.br/dp/B07F181K6B?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: kit de chaves e ferramentas",
+      "foto": "assets/mtx-jogo-de-chaves-torx-hexagonais-longas-com-.jpg",
+      "visto_em": "2026-12-03",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 03/12/2026."
+    },
+    {
       "id": "fritadeira-air-fryer-family-oven-fry-elgin-12l",
       "titulo": "Fritadeira Air Fryer Family Oven Fry Elgin 12L 220V 1.900W 10 funções e Painel Digital",
       "categoria": "cozinha",
@@ -719,22 +735,6 @@
       "visto_em": "2026-12-01",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 01/12/2026."
-    },
-    {
-      "id": "sparta-maleta-de-ferramentas-kit-com-129-pecas",
-      "titulo": "Sparta Maleta de ferramentas kit com 129 peças",
-      "categoria": "ferramentas",
-      "preco": 99.89,
-      "preco_antigo": 140.45,
-      "desconto": 29,
-      "produto_url": "https://www.amazon.com.br/dp/B076N2S8FV",
-      "link": "https://www.amazon.com.br/dp/B076N2S8FV?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: kit de chaves e ferramentas",
-      "foto": "assets/sparta-maleta-de-ferramentas-kit-com-129-pecas.jpg",
-      "visto_em": "2026-12-03",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 03/12/2026."
     },
     {
       "id": "jogo-de-panelas-rochedo-stone-pro-5-pecas-pret",
