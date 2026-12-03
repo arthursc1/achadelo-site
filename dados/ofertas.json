@@ -273,6 +273,38 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 01/12/2026."
     },
     {
+      "id": "jogo-lencol-casal-3-pecas-400-fios-100-algodao",
+      "titulo": "Jogo Lençol Casal 3 Peças 400 Fios 100% Algodão Premium (Palha)",
+      "categoria": "casa",
+      "preco": 56.71,
+      "preco_antigo": 129.0,
+      "desconto": 56,
+      "produto_url": "https://www.amazon.com.br/dp/B0C1LLWBVS",
+      "link": "https://www.amazon.com.br/dp/B0C1LLWBVS?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: jogo de lençol casal",
+      "foto": "assets/jogo-lencol-casal-3-pecas-400-fios-100-algodao.jpg",
+      "visto_em": "2026-12-03",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 03/12/2026."
+    },
+    {
+      "id": "wap-parafusadeira-e-furadeira-de-impacto-k21-i",
+      "titulo": "WAP Parafusadeira e Furadeira de Impacto K21-ID03 1/2\" 21V Bivolt",
+      "categoria": "ferramentas",
+      "preco": 277.52,
+      "preco_antigo": 629.9,
+      "desconto": 56,
+      "produto_url": "https://www.amazon.com.br/dp/B0CLF2H6P7",
+      "link": "https://www.amazon.com.br/dp/B0CLF2H6P7?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: furadeira sem fio",
+      "foto": "assets/wap-parafusadeira-e-furadeira-de-impacto-k21-i.jpg",
+      "visto_em": "2026-12-03",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 03/12/2026."
+    },
+    {
       "id": "britania-fritadeira-air-fryer-bfr37-revestimen",
       "titulo": "Britânia Fritadeira Air Fryer BFR37 Revestimento Dura Mais 4,2L 1500W 220V 4 litros",
       "categoria": "cozinha",
@@ -337,22 +369,6 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 02/12/2026."
     },
     {
-      "id": "house-organizer-jogo-de-panelas-antiaderente-c",
-      "titulo": "House Organizer Jogo de Panelas Antiaderente com Tampas de Vidro e Utensílios – 10 Peças (Marrom)",
-      "categoria": "cozinha",
-      "preco": 197.19,
-      "preco_antigo": 399.99,
-      "desconto": 51,
-      "produto_url": "https://www.amazon.com.br/dp/B0FQRMD19D",
-      "link": "https://www.amazon.com.br/dp/B0FQRMD19D?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: jogo de panelas antiaderente",
-      "foto": "assets/house-organizer-jogo-de-panelas-antiaderente-c.jpg",
-      "visto_em": "2026-12-02",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 02/12/2026."
-    },
-    {
       "id": "soundcore-p30i-da-anker-anc-fone-de-ouvido-blu",
       "titulo": "soundcore P30i da Anker, ANC Fone de Ouvido Bluetooth 5.4 Sem Fio, TWS",
       "categoria": "eletronicos",
@@ -367,6 +383,22 @@
       "visto_em": "2026-12-02",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 02/12/2026."
+    },
+    {
+      "id": "house-organizer-jogo-de-panelas-antiaderente-c",
+      "titulo": "House Organizer Jogo de Panelas Antiaderente com Tampas de Vidro e Utensílios – 10 Peças (Vanilla)",
+      "categoria": "cozinha",
+      "preco": 199.49,
+      "preco_antigo": 399.99,
+      "desconto": 50,
+      "produto_url": "https://www.amazon.com.br/dp/B0FP8VT6G7",
+      "link": "https://www.amazon.com.br/dp/B0FP8VT6G7?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: jogo de panelas antiaderente",
+      "foto": "assets/house-organizer-jogo-de-panelas-antiaderente-c.jpg",
+      "visto_em": "2026-12-03",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 03/12/2026."
     },
     {
       "id": "vonder-parafusadeira-furadeira-a-bateria-pfv-1",
@@ -639,6 +671,22 @@
       "visto_em": "2026-12-02",
       "destaque": false,
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 02/12/2026."
+    },
+    {
+      "id": "fone-de-ouvido-intra-auricular-jbl-wave-beam-2",
+      "titulo": "Fone de Ouvido Intra-Auricular JBL Wave Beam 2, Bluetooth, Branco",
+      "categoria": "eletronicos",
+      "preco": 247.89,
+      "preco_antigo": 369.0,
+      "desconto": 33,
+      "produto_url": "https://www.amazon.com.br/dp/B0DHL5V4QT",
+      "link": "https://www.amazon.com.br/dp/B0DHL5V4QT?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: fone de ouvido bluetooth",
+      "foto": "assets/fone-de-ouvido-intra-auricular-jbl-wave-beam-2.jpg",
+      "visto_em": "2026-12-03",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 03/12/2026."
     },
     {
       "id": "jogo-de-panelas-rochedo-stone-pro-5-pecas-pret",
