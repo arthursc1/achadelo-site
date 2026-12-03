@@ -193,22 +193,6 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 02/12/2026."
     },
     {
-      "id": "vonder-parafusadeira-furadeira-com-impacto-a-b",
-      "titulo": "Vonder, Parafusadeira/Furadeira com Impacto a Bateria PFV 120I, 12V, Bivolt, 2 Velocidades, com Maleta e Acessórios",
-      "categoria": "ferramentas",
-      "preco": 136.23,
-      "preco_antigo": 325.06,
-      "desconto": 58,
-      "produto_url": "https://www.amazon.com.br/dp/B09VJPP4R4",
-      "link": "https://www.amazon.com.br/dp/B09VJPP4R4?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: furadeira sem fio",
-      "foto": "assets/vonder-parafusadeira-furadeira-com-impacto-a-b.jpg",
-      "visto_em": "2026-12-02",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 02/12/2026."
-    },
-    {
       "id": "colchao-casal-luuna-original-espuma-24cm-c",
       "titulo": "Colchão Casal Luuna Original, Espuma 24cm com Bloqueio de Movimento, 10 Anos de Garantia",
       "categoria": "casa",
@@ -327,14 +311,30 @@
       "preco": 114.0,
       "preco_antigo": 249.0,
       "desconto": 54,
-      "produto_url": "https://www.amazon.com.br/dp/B0D5HSP346",
-      "link": "https://www.amazon.com.br/dp/B0D5HSP346?tag=achadelo-20",
+      "produto_url": "https://www.amazon.com.br/dp/B0BTYCRJSS",
+      "link": "https://www.amazon.com.br/dp/B0BTYCRJSS?tag=achadelo-20",
       "loja": "Amazon",
       "origem": "busca: fone de ouvido bluetooth",
       "foto": "assets/soundcore-p20i-da-anker-fone-de-ouvido-bluetoo.jpg",
-      "visto_em": "2026-12-02",
+      "visto_em": "2026-12-03",
       "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 02/12/2026."
+      "observacao": "Link de associado do Achadelo. Preço conferido em 03/12/2026."
+    },
+    {
+      "id": "vonder-parafusadeira-furadeira-com-impacto-a-b",
+      "titulo": "Vonder, Parafusadeira/Furadeira com Impacto a Bateria PFV 238I, 20V, Bivolt, 2 Velocidades, 42 N.m, com Maleta e Acessór",
+      "categoria": "ferramentas",
+      "preco": 252.0,
+      "preco_antigo": 543.78,
+      "desconto": 54,
+      "produto_url": "https://www.amazon.com.br/dp/B0DLXVM1SZ",
+      "link": "https://www.amazon.com.br/dp/B0DLXVM1SZ?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: furadeira sem fio",
+      "foto": "assets/vonder-parafusadeira-furadeira-com-impacto-a-b.jpg",
+      "visto_em": "2026-12-03",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 03/12/2026."
     },
     {
       "id": "jogo-de-panelas-ceramic-life-smart-plus-6-peca",
@@ -369,6 +369,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 02/12/2026."
     },
     {
+      "id": "house-organizer-jogo-de-panelas-antiaderente-c",
+      "titulo": "House Organizer Jogo de Panelas Antiaderente com Tampas de Vidro e Utensílios – 10 Peças (Marrom)",
+      "categoria": "cozinha",
+      "preco": 197.19,
+      "preco_antigo": 399.99,
+      "desconto": 51,
+      "produto_url": "https://www.amazon.com.br/dp/B0FQRMD19D",
+      "link": "https://www.amazon.com.br/dp/B0FQRMD19D?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: jogo de panelas antiaderente",
+      "foto": "assets/house-organizer-jogo-de-panelas-antiaderente-c.jpg",
+      "visto_em": "2026-12-03",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 03/12/2026."
+    },
+    {
       "id": "soundcore-p30i-da-anker-anc-fone-de-ouvido-blu",
       "titulo": "soundcore P30i da Anker, ANC Fone de Ouvido Bluetooth 5.4 Sem Fio, TWS",
       "categoria": "eletronicos",
@@ -383,22 +399,6 @@
       "visto_em": "2026-12-02",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 02/12/2026."
-    },
-    {
-      "id": "house-organizer-jogo-de-panelas-antiaderente-c",
-      "titulo": "House Organizer Jogo de Panelas Antiaderente com Tampas de Vidro e Utensílios – 10 Peças (Vanilla)",
-      "categoria": "cozinha",
-      "preco": 199.49,
-      "preco_antigo": 399.99,
-      "desconto": 50,
-      "produto_url": "https://www.amazon.com.br/dp/B0FP8VT6G7",
-      "link": "https://www.amazon.com.br/dp/B0FP8VT6G7?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: jogo de panelas antiaderente",
-      "foto": "assets/house-organizer-jogo-de-panelas-antiaderente-c.jpg",
-      "visto_em": "2026-12-03",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 03/12/2026."
     },
     {
       "id": "vonder-parafusadeira-furadeira-a-bateria-pfv-1",
@@ -447,6 +447,22 @@
       "visto_em": "2026-12-02",
       "destaque": false,
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 02/12/2026."
+    },
+    {
+      "id": "acrimet-organizador-modular-de-gavetas-transpa",
+      "titulo": "Acrimet Organizador Modular de Gavetas Transparente, Kit com 10 Potes",
+      "categoria": "casa",
+      "preco": 44.9,
+      "preco_antigo": 82.62,
+      "desconto": 46,
+      "produto_url": "https://www.amazon.com.br/dp/B0CPTD7WH3",
+      "link": "https://www.amazon.com.br/dp/B0CPTD7WH3?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: organizador de armario",
+      "foto": "assets/acrimet-organizador-modular-de-gavetas-transpa.jpg",
+      "visto_em": "2026-12-03",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 03/12/2026."
     },
     {
       "id": "philips-walita-fritadeira-airfryer-serie-2000-",
@@ -607,22 +623,6 @@
       "visto_em": "2026-12-01",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 01/12/2026."
-    },
-    {
-      "id": "acrimet-organizador-modular-de-gavetas-transpa",
-      "titulo": "Acrimet Organizador Modular de Gavetas Transparente, Kit com 4 Potes",
-      "categoria": "casa",
-      "preco": 29.0,
-      "preco_antigo": 44.99,
-      "desconto": 36,
-      "produto_url": "https://www.amazon.com.br/dp/B0947B49P7",
-      "link": "https://www.amazon.com.br/dp/B0947B49P7?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: organizador de armario",
-      "foto": "assets/acrimet-organizador-modular-de-gavetas-transpa.jpg",
-      "visto_em": "2026-12-02",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 02/12/2026."
     },
     {
       "id": "organizador-para-armario-grande-branco",
