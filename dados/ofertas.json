@@ -305,6 +305,22 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 03/12/2026."
     },
     {
+      "id": "fritadeira-air-fryer-britania-5-5l-1500w-gold-",
+      "titulo": "Fritadeira Air Fryer Britânia 5,5L 1500W Gold BFR51 220V",
+      "categoria": "cozinha",
+      "preco": 229.91,
+      "preco_antigo": 501.49,
+      "desconto": 54,
+      "produto_url": "https://www.amazon.com.br/dp/B0CWLMCJDM",
+      "link": "https://www.amazon.com.br/dp/B0CWLMCJDM?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: air fryer",
+      "foto": "assets/fritadeira-air-fryer-britania-5-5l-1500w-gold-.jpg",
+      "visto_em": "2026-12-03",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 03/12/2026."
+    },
+    {
       "id": "soundcore-p20i-da-anker-fone-de-ouvido-bluetoo",
       "titulo": "soundcore P20i da Anker, Fone de Ouvido Bluetooth 5.3 Sem Fio, 2 Mics IA",
       "categoria": "eletronicos",
@@ -316,22 +332,6 @@
       "loja": "Amazon",
       "origem": "busca: fone de ouvido bluetooth",
       "foto": "assets/soundcore-p20i-da-anker-fone-de-ouvido-bluetoo.jpg",
-      "visto_em": "2026-12-03",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 03/12/2026."
-    },
-    {
-      "id": "vonder-parafusadeira-furadeira-com-impacto-a-b",
-      "titulo": "Vonder, Parafusadeira/Furadeira com Impacto a Bateria PFV 238I, 20V, Bivolt, 2 Velocidades, 42 N.m, com Maleta e Acessór",
-      "categoria": "ferramentas",
-      "preco": 252.0,
-      "preco_antigo": 543.78,
-      "desconto": 54,
-      "produto_url": "https://www.amazon.com.br/dp/B0DLXVM1SZ",
-      "link": "https://www.amazon.com.br/dp/B0DLXVM1SZ?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: furadeira sem fio",
-      "foto": "assets/vonder-parafusadeira-furadeira-com-impacto-a-b.jpg",
       "visto_em": "2026-12-03",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 03/12/2026."
@@ -364,6 +364,22 @@
       "loja": "Amazon",
       "origem": "busca: jogo de panelas antiaderente",
       "foto": "assets/house-organizer-jogo-de-panelas-antiaderente-c.jpg",
+      "visto_em": "2026-12-03",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 03/12/2026."
+    },
+    {
+      "id": "vonder-parafusadeira-furadeira-com-impacto-a-b",
+      "titulo": "Vonder, Parafusadeira/Furadeira com Impacto a Bateria PFV 120I, 12V, Bivolt, 2 Velocidades, com Maleta e Acessórios",
+      "categoria": "ferramentas",
+      "preco": 159.9,
+      "preco_antigo": 325.06,
+      "desconto": 51,
+      "produto_url": "https://www.amazon.com.br/dp/B09VJPP4R4",
+      "link": "https://www.amazon.com.br/dp/B09VJPP4R4?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: furadeira sem fio",
+      "foto": "assets/vonder-parafusadeira-furadeira-com-impacto-a-b.jpg",
       "visto_em": "2026-12-03",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 03/12/2026."
@@ -735,22 +751,6 @@
       "visto_em": "2026-12-01",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 01/12/2026."
-    },
-    {
-      "id": "jogo-de-panelas-rochedo-stone-pro-5-pecas-pret",
-      "titulo": "Jogo de Panelas Rochedo Stone Pro 5 peças, Preto com Efeito Pedra e Antiaderente Minerium, Cabos Ergonômicos, Base de Li",
-      "categoria": "cozinha",
-      "preco": 359.0,
-      "preco_antigo": 499.99,
-      "desconto": 28,
-      "produto_url": "https://www.amazon.com.br/dp/B0DLJFB7F7",
-      "link": "https://www.amazon.com.br/dp/B0DLJFB7F7?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: jogo de panelas antiaderente",
-      "foto": "assets/jogo-de-panelas-rochedo-stone-pro-5-pecas-pret.jpg",
-      "visto_em": "2026-12-03",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 03/12/2026."
     },
     {
       "id": "teka-jogo-roupa-de-cama-diamante-casal-100-alg",
