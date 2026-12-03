@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-02",
+  "atualizado": "2026-12-03",
   "aviso": "Cada oferta precisa de: título, categoria, preço, preço antigo, desconto, foto, loja, link de afiliado real e a data em que o preço foi conferido. A categoria precisa estar na lista permitida pelo programa do Mercado Livre (ver docs/programas/mercadolivre.md).",
   "categorias": [
     {
@@ -161,22 +161,6 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 02/12/2026."
     },
     {
-      "id": "parafusadeira-e-furadeira-de-impacto-wap-k21-i",
-      "titulo": "Parafusadeira e Furadeira de Impacto WAP K21 ID02, 21V, 45 Nm",
-      "categoria": "ferramentas",
-      "preco": 179.55,
-      "preco_antigo": 449.9,
-      "desconto": 60,
-      "produto_url": "https://www.amazon.com.br/dp/B0DQLSG6YK",
-      "link": "https://www.amazon.com.br/dp/B0DQLSG6YK?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: furadeira sem fio",
-      "foto": "assets/parafusadeira-e-furadeira-de-impacto-wap-k21-i.jpg",
-      "visto_em": "2026-11-30",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 30/11/2026."
-    },
-    {
       "id": "wap-parafusadeira-e-furadeira-a-bateria-12v-bp",
       "titulo": "WAP Parafusadeira e Furadeira à Bateria 12V BPF-12K3, Kit de 13 Acessórios e Maleta, Empunhadura Emborrachada, Bivolt",
       "categoria": "ferramentas",
@@ -289,22 +273,6 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 01/12/2026."
     },
     {
-      "id": "jogo-lencol-casal-3-pecas-400-fios-100-algodao",
-      "titulo": "Jogo Lençol Casal 3 Peças 400 Fios 100% Algodão Premium (Palha)",
-      "categoria": "casa",
-      "preco": 56.71,
-      "preco_antigo": 129.0,
-      "desconto": 56,
-      "produto_url": "https://www.amazon.com.br/dp/B0C1LLWBVS",
-      "link": "https://www.amazon.com.br/dp/B0C1LLWBVS?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: jogo de lençol casal",
-      "foto": "assets/jogo-lencol-casal-3-pecas-400-fios-100-algodao.jpg",
-      "visto_em": "2026-11-30",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 30/11/2026."
-    },
-    {
       "id": "britania-fritadeira-air-fryer-bfr37-revestimen",
       "titulo": "Britânia Fritadeira Air Fryer BFR37 Revestimento Dura Mais 4,2L 1500W 220V 4 litros",
       "categoria": "cozinha",
@@ -319,22 +287,6 @@
       "visto_em": "2026-12-01",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 01/12/2026."
-    },
-    {
-      "id": "wap-parafusadeira-e-furadeira-de-impacto-k21-i",
-      "titulo": "WAP Parafusadeira e Furadeira de Impacto K21-ID03 1/2\" 21V Bivolt",
-      "categoria": "ferramentas",
-      "preco": 282.33,
-      "preco_antigo": 629.9,
-      "desconto": 55,
-      "produto_url": "https://www.amazon.com.br/dp/B0CLF2H6P7",
-      "link": "https://www.amazon.com.br/dp/B0CLF2H6P7?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: furadeira sem fio",
-      "foto": "assets/wap-parafusadeira-e-furadeira-de-impacto-k21-i.jpg",
-      "visto_em": "2026-11-30",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 30/11/2026."
     },
     {
       "id": "soundcore-p20i-da-anker-fone-de-ouvido-bluetoo",
@@ -625,22 +577,6 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 01/12/2026."
     },
     {
-      "id": "organizador-modular-de-gavetas-acrimet-pack-co",
-      "titulo": "Organizador Modular de Gavetas Acrimet, Pack com 2 Unidades",
-      "categoria": "casa",
-      "preco": 23.99,
-      "preco_antigo": 37.8,
-      "desconto": 37,
-      "produto_url": "https://www.amazon.com.br/dp/B0CPTCKQLL",
-      "link": "https://www.amazon.com.br/dp/B0CPTCKQLL?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: organizador de armario",
-      "foto": "assets/organizador-modular-de-gavetas-acrimet-pack-co.jpg",
-      "visto_em": "2026-11-30",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 30/11/2026."
-    },
-    {
       "id": "acrimet-organizador-modular-de-gavetas-transpa",
       "titulo": "Acrimet Organizador Modular de Gavetas Transparente, Kit com 4 Potes",
       "categoria": "casa",
@@ -719,22 +655,6 @@
       "visto_em": "2026-12-02",
       "destaque": false,
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 02/12/2026."
-    },
-    {
-      "id": "furadeira-parafusadeira-impacto-60v-brushless-",
-      "titulo": "Furadeira Parafusadeira Impacto 60V Brushless Nakasaki Maleta Acessórios",
-      "categoria": "ferramentas",
-      "preco": 174.42,
-      "preco_antigo": 260.0,
-      "desconto": 33,
-      "produto_url": "https://www.amazon.com.br/dp/B0HM27PTRJ",
-      "link": "https://www.amazon.com.br/dp/B0HM27PTRJ?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: furadeira sem fio",
-      "foto": "assets/furadeira-parafusadeira-impacto-60v-brushless-.jpg",
-      "visto_em": "2026-11-30",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 30/11/2026."
     },
     {
       "id": "jogo-de-cama-casal-padrao-percal-400-fios-pont",
