@@ -225,6 +225,22 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 03/12/2026."
     },
     {
+      "id": "britania-fritadeira-air-fryer-bfr37-revestimen",
+      "titulo": "Britânia Fritadeira Air Fryer BFR37 Revestimento Dura Mais 4,2L 1500W 220V 4 litros",
+      "categoria": "cozinha",
+      "preco": 175.91,
+      "preco_antigo": 405.82,
+      "desconto": 57,
+      "produto_url": "https://www.amazon.com.br/dp/B0CQKKRWMQ",
+      "link": "https://www.amazon.com.br/dp/B0CQKKRWMQ?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: air fryer",
+      "foto": "assets/britania-fritadeira-air-fryer-bfr37-revestimen.jpg",
+      "visto_em": "2026-12-04",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 04/12/2026."
+    },
+    {
       "id": "jogo-lencol-casal-3-pecas-400-fios-100-algodao",
       "titulo": "Jogo Lençol Casal 3 Peças 400 Fios 100% Algodão Premium (Palha)",
       "categoria": "casa",
@@ -239,22 +255,6 @@
       "visto_em": "2026-12-03",
       "destaque": false,
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 03/12/2026."
-    },
-    {
-      "id": "britania-fritadeira-air-fryer-bfr37-revestimen",
-      "titulo": "Britânia Fritadeira Air Fryer BFR37 Revestimento Dura Mais 4,2L 1500W 127V 4 litros",
-      "categoria": "cozinha",
-      "preco": 175.91,
-      "preco_antigo": 405.82,
-      "desconto": 57,
-      "produto_url": "https://www.amazon.com.br/dp/B0CQKK5V35",
-      "link": "https://www.amazon.com.br/dp/B0CQKK5V35?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: air fryer",
-      "foto": "assets/britania-fritadeira-air-fryer-bfr37-revestimen.jpg",
-      "visto_em": "2026-12-03",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 03/12/2026."
     },
     {
       "id": "wap-parafusadeira-e-furadeira-de-impacto-k21-i",
@@ -735,6 +735,38 @@
       "visto_em": "2026-12-03",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 03/12/2026."
+    },
+    {
+      "id": "jogo-de-cama-casal-padrao-percal-400-fios-pont",
+      "titulo": "Jogo de Cama Casal Padrão Percal 400 Fios Ponto Palito 04 Peças, Antiácaro, Não faz bolinha Toque Extra Macio – Branco -",
+      "categoria": "casa",
+      "preco": 74.95,
+      "preco_antigo": 108.99,
+      "desconto": 31,
+      "produto_url": "https://www.amazon.com.br/dp/B0CL7VDNRG",
+      "link": "https://www.amazon.com.br/dp/B0CL7VDNRG?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: jogo de lençol casal",
+      "foto": "assets/jogo-de-cama-casal-padrao-percal-400-fios-pont.jpg",
+      "visto_em": "2026-12-04",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 04/12/2026."
+    },
+    {
+      "id": "sparta-maleta-de-ferramentas-kit-com-129-pecas",
+      "titulo": "Sparta Maleta de ferramentas kit com 129 peças",
+      "categoria": "ferramentas",
+      "preco": 99.89,
+      "preco_antigo": 140.45,
+      "desconto": 29,
+      "produto_url": "https://www.amazon.com.br/dp/B076N2S8FV",
+      "link": "https://www.amazon.com.br/dp/B076N2S8FV?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: kit de chaves e ferramentas",
+      "foto": "assets/sparta-maleta-de-ferramentas-kit-com-129-pecas.jpg",
+      "visto_em": "2026-12-04",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 04/12/2026."
     },
     {
       "id": "organizador-para-armario-grande-elegance-preto",
