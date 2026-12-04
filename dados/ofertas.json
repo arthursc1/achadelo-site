@@ -385,6 +385,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 02/12/2026."
     },
     {
+      "id": "house-organizer-jogo-de-panelas-antiaderente-c",
+      "titulo": "House Organizer Jogo de Panelas Antiaderente com Tampas de Vidro e Utensílios – 10 Peças (Marrom)",
+      "categoria": "cozinha",
+      "preco": 197.19,
+      "preco_antigo": 399.99,
+      "desconto": 51,
+      "produto_url": "https://www.amazon.com.br/dp/B0FQRMD19D",
+      "link": "https://www.amazon.com.br/dp/B0FQRMD19D?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: jogo de panelas antiaderente",
+      "foto": "assets/house-organizer-jogo-de-panelas-antiaderente-c.jpg",
+      "visto_em": "2026-12-04",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 04/12/2026."
+    },
+    {
       "id": "soundcore-p30i-da-anker-anc-fone-de-ouvido-blu",
       "titulo": "soundcore P30i da Anker, ANC Fone de Ouvido Bluetooth 5.4 Sem Fio, TWS",
       "categoria": "eletronicos",
@@ -399,22 +415,6 @@
       "visto_em": "2026-12-02",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 02/12/2026."
-    },
-    {
-      "id": "house-organizer-jogo-de-panelas-antiaderente-c",
-      "titulo": "House Organizer Jogo de Panelas Antiaderente com Tampas de Vidro e Utensílios – 10 Peças (Vanilla)",
-      "categoria": "cozinha",
-      "preco": 199.49,
-      "preco_antigo": 399.99,
-      "desconto": 50,
-      "produto_url": "https://www.amazon.com.br/dp/B0FP8VT6G7",
-      "link": "https://www.amazon.com.br/dp/B0FP8VT6G7?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: jogo de panelas antiaderente",
-      "foto": "assets/house-organizer-jogo-de-panelas-antiaderente-c.jpg",
-      "visto_em": "2026-12-04",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 04/12/2026."
     },
     {
       "id": "wap-parafusadeira-e-furadeira-com-impacto-a-ba",
@@ -753,22 +753,6 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 04/12/2026."
     },
     {
-      "id": "sparta-maleta-de-ferramentas-kit-com-129-pecas",
-      "titulo": "Sparta Maleta de ferramentas kit com 129 peças",
-      "categoria": "ferramentas",
-      "preco": 99.89,
-      "preco_antigo": 140.45,
-      "desconto": 29,
-      "produto_url": "https://www.amazon.com.br/dp/B076N2S8FV",
-      "link": "https://www.amazon.com.br/dp/B076N2S8FV?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: kit de chaves e ferramentas",
-      "foto": "assets/sparta-maleta-de-ferramentas-kit-com-129-pecas.jpg",
-      "visto_em": "2026-12-04",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 04/12/2026."
-    },
-    {
       "id": "teka-jogo-roupa-de-cama-diamante-casal-100-alg",
       "titulo": "Teka Jogo Roupa de Cama Diamante Casal 100% Algodão Branco",
       "categoria": "casa",
@@ -799,6 +783,22 @@
       "visto_em": "2026-12-02",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 02/12/2026."
+    },
+    {
+      "id": "colmeia-organizadora-de-gaveta-com-24-divisori",
+      "titulo": "Colméia Organizadora de Gaveta com 24 Divisórias Kit 2 Unidades – Organizador de Roupa Íntima, Meias e Cuecas para Guard",
+      "categoria": "casa",
+      "preco": 31.9,
+      "preco_antigo": 39.9,
+      "desconto": 20,
+      "produto_url": "https://www.amazon.com.br/dp/B0GQCDJLWL",
+      "link": "https://www.amazon.com.br/dp/B0GQCDJLWL?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: organizador de armario",
+      "foto": "assets/colmeia-organizadora-de-gaveta-com-24-divisori.jpg",
+      "visto_em": "2026-12-04",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 04/12/2026."
     },
     {
       "id": "kit-2-organizadores-de-armario-cozinha-pequeno",
