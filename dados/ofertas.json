@@ -149,6 +149,22 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 07/12/2026."
     },
     {
+      "id": "britania-fritadeira-air-fryer-bfr37-revestimen",
+      "titulo": "Britânia Fritadeira Air Fryer BFR37 Revestimento Dura Mais 4,2L 1500W 127V 4 litros",
+      "categoria": "cozinha",
+      "preco": 165.91,
+      "preco_antigo": 405.82,
+      "desconto": 59,
+      "produto_url": "https://www.amazon.com.br/dp/B0CQKK5V35",
+      "link": "https://www.amazon.com.br/dp/B0CQKK5V35?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: air fryer",
+      "foto": "assets/britania-fritadeira-air-fryer-bfr37-revestimen.jpg",
+      "visto_em": "2026-12-07",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 07/12/2026."
+    },
+    {
       "id": "wap-parafusadeira-e-furadeira-a-bateria-12v-bp",
       "titulo": "WAP Parafusadeira e Furadeira à Bateria 12V BPF-12K3, Kit de 13 Acessórios e Maleta, Empunhadura Emborrachada, Bivolt",
       "categoria": "ferramentas",
