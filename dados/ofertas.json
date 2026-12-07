@@ -373,22 +373,6 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 07/12/2026."
     },
     {
-      "id": "acrimet-organizador-modular-de-gavetas-transpa",
-      "titulo": "Acrimet Organizador Modular de Gavetas Transparente, Kit com 10 Potes",
-      "categoria": "casa",
-      "preco": 44.9,
-      "preco_antigo": 82.62,
-      "desconto": 46,
-      "produto_url": "https://www.amazon.com.br/dp/B0CPTD7WH3",
-      "link": "https://www.amazon.com.br/dp/B0CPTD7WH3?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: organizador de armario",
-      "foto": "assets/acrimet-organizador-modular-de-gavetas-transpa.jpg",
-      "visto_em": "2026-12-07",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 07/12/2026."
-    },
-    {
       "id": "philips-walita-fritadeira-airfryer-serie-1000-",
       "titulo": "Philips Walita Fritadeira Airfryer Série 1000 4,2L, Preta, 110V",
       "categoria": "cozinha",
@@ -432,6 +416,22 @@
       "loja": "Amazon",
       "origem": "busca: furadeira sem fio",
       "foto": "assets/vonder-parafusadeira-e-furadeira-12-v.jpg",
+      "visto_em": "2026-12-07",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 07/12/2026."
+    },
+    {
+      "id": "acrimet-organizador-modular-de-gavetas-transpa",
+      "titulo": "Acrimet Organizador Modular de Gavetas Transparente, Kit com 4 Potes",
+      "categoria": "casa",
+      "preco": 29.0,
+      "preco_antigo": 44.99,
+      "desconto": 36,
+      "produto_url": "https://www.amazon.com.br/dp/B0947B49P7",
+      "link": "https://www.amazon.com.br/dp/B0947B49P7?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: organizador de armario",
+      "foto": "assets/acrimet-organizador-modular-de-gavetas-transpa.jpg",
       "visto_em": "2026-12-07",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 07/12/2026."
