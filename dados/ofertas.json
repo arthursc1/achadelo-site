@@ -213,6 +213,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 08/12/2026."
     },
     {
+      "id": "soundcore-p20i-da-anker-fone-de-ouvido-bluetoo",
+      "titulo": "soundcore P20i da Anker, Fone de Ouvido Bluetooth 5.3 Sem Fio, 2 Mics IA",
+      "categoria": "eletronicos",
+      "preco": 112.0,
+      "preco_antigo": 249.0,
+      "desconto": 55,
+      "produto_url": "https://www.amazon.com.br/dp/B0BTYCRJSS",
+      "link": "https://www.amazon.com.br/dp/B0BTYCRJSS?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: fone de ouvido bluetooth",
+      "foto": "assets/soundcore-p20i-da-anker-fone-de-ouvido-bluetoo.jpg",
+      "visto_em": "2026-12-08",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 08/12/2026."
+    },
+    {
       "id": "kit-6-potes-de-vidro-hermetico-retangular-370m",
       "titulo": "Kit 6 Potes de Vidro Hermético Retangular 370ml com Tampa",
       "categoria": "cozinha",
@@ -227,22 +243,6 @@
       "visto_em": "2026-12-07",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 07/12/2026."
-    },
-    {
-      "id": "soundcore-p20i-da-anker-fone-de-ouvido-bluetoo",
-      "titulo": "soundcore P20i da Anker, Fone de Ouvido Bluetooth 5.3 Sem Fio, 2 Mics IA",
-      "categoria": "eletronicos",
-      "preco": 114.0,
-      "preco_antigo": 249.0,
-      "desconto": 54,
-      "produto_url": "https://www.amazon.com.br/dp/B0D5HSP346",
-      "link": "https://www.amazon.com.br/dp/B0D5HSP346?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: fone de ouvido bluetooth",
-      "foto": "assets/soundcore-p20i-da-anker-fone-de-ouvido-bluetoo.jpg",
-      "visto_em": "2026-12-08",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 08/12/2026."
     },
     {
       "id": "oikos-jogo-8-panelas-antiaderente-ceramico-em-",
