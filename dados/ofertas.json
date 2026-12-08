@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-07",
+  "atualizado": "2026-12-08",
   "aviso": "Cada oferta precisa de: título, categoria, preço, preço antigo, desconto, foto, loja, link de afiliado real e a data em que o preço foi conferido. A categoria precisa estar na lista permitida pelo programa do Mercado Livre (ver docs/programas/mercadolivre.md).",
   "categorias": [
     {
@@ -229,6 +229,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 07/12/2026."
     },
     {
+      "id": "soundcore-p20i-da-anker-fone-de-ouvido-bluetoo",
+      "titulo": "soundcore P20i da Anker, Fone de Ouvido Bluetooth 5.3 Sem Fio, 2 Mics IA",
+      "categoria": "eletronicos",
+      "preco": 114.0,
+      "preco_antigo": 249.0,
+      "desconto": 54,
+      "produto_url": "https://www.amazon.com.br/dp/B0D5HSP346",
+      "link": "https://www.amazon.com.br/dp/B0D5HSP346?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: fone de ouvido bluetooth",
+      "foto": "assets/soundcore-p20i-da-anker-fone-de-ouvido-bluetoo.jpg",
+      "visto_em": "2026-12-08",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 08/12/2026."
+    },
+    {
       "id": "oikos-jogo-8-panelas-antiaderente-ceramico-em-",
       "titulo": "Oikos - Jogo 8 Panelas Antiaderente Cerâmico em Alumínio Bege Terrara",
       "categoria": "cozinha",
@@ -240,22 +256,6 @@
       "loja": "Amazon",
       "origem": "busca: jogo de panelas antiaderente",
       "foto": "assets/oikos-jogo-8-panelas-antiaderente-ceramico-em-.jpg",
-      "visto_em": "2026-12-07",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 07/12/2026."
-    },
-    {
-      "id": "soundcore-p20i-da-anker-fone-de-ouvido-bluetoo",
-      "titulo": "soundcore P20i da Anker, Fone de Ouvido Bluetooth 5.3 Sem Fio, 2 Mics IA",
-      "categoria": "eletronicos",
-      "preco": 114.0,
-      "preco_antigo": 249.0,
-      "desconto": 54,
-      "produto_url": "https://www.amazon.com.br/dp/B0BTYDLTM3",
-      "link": "https://www.amazon.com.br/dp/B0BTYDLTM3?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: fone de ouvido bluetooth",
-      "foto": "assets/soundcore-p20i-da-anker-fone-de-ouvido-bluetoo.jpg",
       "visto_em": "2026-12-07",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 07/12/2026."
@@ -277,22 +277,6 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 07/12/2026."
     },
     {
-      "id": "house-organizer-jogo-de-panelas-antiaderente-c",
-      "titulo": "House Organizer Jogo de Panelas Antiaderente com Tampas de Vidro e Utensílios – 10 Peças (Marrom)",
-      "categoria": "cozinha",
-      "preco": 197.19,
-      "preco_antigo": 399.99,
-      "desconto": 51,
-      "produto_url": "https://www.amazon.com.br/dp/B0FQRMD19D",
-      "link": "https://www.amazon.com.br/dp/B0FQRMD19D?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: jogo de panelas antiaderente",
-      "foto": "assets/house-organizer-jogo-de-panelas-antiaderente-c.jpg",
-      "visto_em": "2026-12-07",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 07/12/2026."
-    },
-    {
       "id": "soundcore-p30i-da-anker-anc-fone-de-ouvido-blu",
       "titulo": "soundcore P30i da Anker, ANC Fone de Ouvido Bluetooth 5.4 Sem Fio, TWS",
       "categoria": "eletronicos",
@@ -307,6 +291,22 @@
       "visto_em": "2026-12-07",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 07/12/2026."
+    },
+    {
+      "id": "house-organizer-jogo-de-panelas-antiaderente-c",
+      "titulo": "House Organizer Jogo de Panelas Antiaderente com Tampas de Vidro e Utensílios – 10 Peças (Vanilla)",
+      "categoria": "cozinha",
+      "preco": 199.49,
+      "preco_antigo": 399.99,
+      "desconto": 50,
+      "produto_url": "https://www.amazon.com.br/dp/B0FP8VT6G7",
+      "link": "https://www.amazon.com.br/dp/B0FP8VT6G7?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: jogo de panelas antiaderente",
+      "foto": "assets/house-organizer-jogo-de-panelas-antiaderente-c.jpg",
+      "visto_em": "2026-12-08",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 08/12/2026."
     },
     {
       "id": "samsung-galaxy-watch8-smartwatch-40mm-bt-galax",
@@ -373,6 +373,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 07/12/2026."
     },
     {
+      "id": "acrimet-organizador-modular-de-gavetas-transpa",
+      "titulo": "Acrimet Organizador Modular de Gavetas Transparente, Kit com 10 Potes",
+      "categoria": "casa",
+      "preco": 44.9,
+      "preco_antigo": 82.62,
+      "desconto": 46,
+      "produto_url": "https://www.amazon.com.br/dp/B0CPTD7WH3",
+      "link": "https://www.amazon.com.br/dp/B0CPTD7WH3?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: organizador de armario",
+      "foto": "assets/acrimet-organizador-modular-de-gavetas-transpa.jpg",
+      "visto_em": "2026-12-08",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 08/12/2026."
+    },
+    {
       "id": "fone-de-ouvido-bluetooth-5-4-ipx5-a-prova-d-ag",
       "titulo": "Fone de Ouvido Bluetooth 5.4, IPX5 à Prova D'Água, 45h de Bateria, Com Microfone Embutido. Design Esportivo Ergonômico I",
       "categoria": "eletronicos",
@@ -432,22 +448,6 @@
       "loja": "Amazon",
       "origem": "busca: furadeira sem fio",
       "foto": "assets/vonder-parafusadeira-e-furadeira-12-v.jpg",
-      "visto_em": "2026-12-07",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 07/12/2026."
-    },
-    {
-      "id": "acrimet-organizador-modular-de-gavetas-transpa",
-      "titulo": "Acrimet Organizador Modular de Gavetas Transparente, Kit com 4 Potes",
-      "categoria": "casa",
-      "preco": 29.0,
-      "preco_antigo": 44.99,
-      "desconto": 36,
-      "produto_url": "https://www.amazon.com.br/dp/B0947B49P7",
-      "link": "https://www.amazon.com.br/dp/B0947B49P7?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: organizador de armario",
-      "foto": "assets/acrimet-organizador-modular-de-gavetas-transpa.jpg",
       "visto_em": "2026-12-07",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 07/12/2026."
