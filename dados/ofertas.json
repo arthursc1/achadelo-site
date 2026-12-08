@@ -85,22 +85,6 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 08/12/2026."
     },
     {
-      "id": "vonder-parafusadeira-furadeira-com-impacto-a-b",
-      "titulo": "Vonder, Parafusadeira/Furadeira com Impacto a Bateria PFV 238I, 20V, Bivolt, 2 Velocidades, 42 N.m, com Maleta e Acessór",
-      "categoria": "ferramentas",
-      "preco": 192.0,
-      "preco_antigo": 543.78,
-      "desconto": 65,
-      "produto_url": "https://www.amazon.com.br/dp/B0DLXVM1SZ",
-      "link": "https://www.amazon.com.br/dp/B0DLXVM1SZ?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: furadeira sem fio",
-      "foto": "assets/vonder-parafusadeira-furadeira-com-impacto-a-b.jpg",
-      "visto_em": "2026-12-08",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 08/12/2026."
-    },
-    {
       "id": "smartwatch-samsung-galaxy-fit3-display-1-6-ros",
       "titulo": "Smartwatch Samsung Galaxy Fit3 Display 1.6\" Rosé",
       "categoria": "eletronicos",
@@ -341,6 +325,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 08/12/2026."
     },
     {
+      "id": "vonder-parafusadeira-furadeira-com-impacto-a-b",
+      "titulo": "Vonder, Parafusadeira/Furadeira com Impacto a Bateria PFV 120I, 12V, Bivolt, 2 Velocidades, com Maleta e Acessórios",
+      "categoria": "ferramentas",
+      "preco": 158.9,
+      "preco_antigo": 325.06,
+      "desconto": 51,
+      "produto_url": "https://www.amazon.com.br/dp/B09VJPP4R4",
+      "link": "https://www.amazon.com.br/dp/B09VJPP4R4?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: furadeira sem fio",
+      "foto": "assets/vonder-parafusadeira-furadeira-com-impacto-a-b.jpg",
+      "visto_em": "2026-12-08",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 08/12/2026."
+    },
+    {
       "id": "soundcore-p30i-da-anker-anc-fone-de-ouvido-blu",
       "titulo": "soundcore P30i da Anker, ANC Fone de Ouvido Bluetooth 5.4 Sem Fio, TWS",
       "categoria": "eletronicos",
@@ -419,6 +419,22 @@
       "visto_em": "2026-12-07",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 07/12/2026."
+    },
+    {
+      "id": "jogo-de-panelas-rochedo-expert-chocolate-5-pec",
+      "titulo": "Jogo de Panelas Rochedo Expert Chocolate 5 peças",
+      "categoria": "cozinha",
+      "preco": 343.93,
+      "preco_antigo": 629.99,
+      "desconto": 45,
+      "produto_url": "https://www.amazon.com.br/dp/B0DKG6MCGF",
+      "link": "https://www.amazon.com.br/dp/B0DKG6MCGF?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: jogo de panelas antiaderente",
+      "foto": "assets/jogo-de-panelas-rochedo-expert-chocolate-5-pec.jpg",
+      "visto_em": "2026-12-08",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 08/12/2026."
     },
     {
       "id": "philips-walita-fritadeira-airfryer-serie-1000-",
