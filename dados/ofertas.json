@@ -101,22 +101,6 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 08/12/2026."
     },
     {
-      "id": "smartwatch-samsung-galaxy-fit3-display-1-6-gra",
-      "titulo": "Smartwatch Samsung Galaxy Fit3 Display 1.6\" Grafite",
-      "categoria": "eletronicos",
-      "preco": 197.6,
-      "preco_antigo": 549.0,
-      "desconto": 64,
-      "produto_url": "https://www.amazon.com.br/dp/B0CVCLGV1W",
-      "link": "https://www.amazon.com.br/dp/B0CVCLGV1W?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: smartwatch",
-      "foto": "assets/smartwatch-samsung-galaxy-fit3-display-1-6-gra.jpg",
-      "visto_em": "2026-12-08",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 08/12/2026."
-    },
-    {
       "id": "smartwatch-samsung-galaxy-fit3-display-1-6-ros",
       "titulo": "Smartwatch Samsung Galaxy Fit3 Display 1.6\" Rosé",
       "categoria": "eletronicos",
@@ -147,6 +131,22 @@
       "visto_em": "2026-12-07",
       "destaque": false,
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 07/12/2026."
+    },
+    {
+      "id": "smartwatch-samsung-galaxy-fit3-display-1-6-gra",
+      "titulo": "Smartwatch Samsung Galaxy Fit3 Display 1.6\" Grafite",
+      "categoria": "eletronicos",
+      "preco": 203.3,
+      "preco_antigo": 549.0,
+      "desconto": 63,
+      "produto_url": "https://www.amazon.com.br/dp/B0CVCLGV1W",
+      "link": "https://www.amazon.com.br/dp/B0CVCLGV1W?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: smartwatch",
+      "foto": "assets/smartwatch-samsung-galaxy-fit3-display-1-6-gra.jpg",
+      "visto_em": "2026-12-08",
+      "destaque": false,
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 08/12/2026."
     },
     {
       "id": "vonder-parafusadeira-furadeira-a-bateria-pfv-2",
