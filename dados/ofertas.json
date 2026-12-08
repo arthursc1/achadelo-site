@@ -166,19 +166,19 @@
     },
     {
       "id": "britania-fritadeira-air-fryer-bfr37-revestimen",
-      "titulo": "Britânia Fritadeira Air Fryer BFR37 Revestimento Dura Mais 4,2L 1500W 127V 4 litros",
+      "titulo": "Britânia Fritadeira Air Fryer BFR37 Revestimento Dura Mais 4,2L 1500W 220V 4 litros",
       "categoria": "cozinha",
       "preco": 165.91,
       "preco_antigo": 405.82,
       "desconto": 59,
-      "produto_url": "https://www.amazon.com.br/dp/B0CQKK5V35",
-      "link": "https://www.amazon.com.br/dp/B0CQKK5V35?tag=achadelo-20",
+      "produto_url": "https://www.amazon.com.br/dp/B0CQKKRWMQ",
+      "link": "https://www.amazon.com.br/dp/B0CQKKRWMQ?tag=achadelo-20",
       "loja": "Amazon",
       "origem": "busca: air fryer",
       "foto": "assets/britania-fritadeira-air-fryer-bfr37-revestimen.jpg",
-      "visto_em": "2026-12-07",
+      "visto_em": "2026-12-08",
       "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 07/12/2026."
+      "observacao": "Link de associado do Achadelo. Preço conferido em 08/12/2026."
     },
     {
       "id": "wap-parafusadeira-e-furadeira-a-bateria-12v-bp",
@@ -373,22 +373,6 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 07/12/2026."
     },
     {
-      "id": "acrimet-organizador-modular-de-gavetas-transpa",
-      "titulo": "Acrimet Organizador Modular de Gavetas Transparente, Kit com 10 Potes",
-      "categoria": "casa",
-      "preco": 44.9,
-      "preco_antigo": 82.62,
-      "desconto": 46,
-      "produto_url": "https://www.amazon.com.br/dp/B0CPTD7WH3",
-      "link": "https://www.amazon.com.br/dp/B0CPTD7WH3?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: organizador de armario",
-      "foto": "assets/acrimet-organizador-modular-de-gavetas-transpa.jpg",
-      "visto_em": "2026-12-08",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 08/12/2026."
-    },
-    {
       "id": "fone-de-ouvido-bluetooth-5-4-ipx5-a-prova-d-ag",
       "titulo": "Fone de Ouvido Bluetooth 5.4, IPX5 à Prova D'Água, 45h de Bateria, Com Microfone Embutido. Design Esportivo Ergonômico I",
       "categoria": "eletronicos",
@@ -419,6 +403,22 @@
       "visto_em": "2026-12-07",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 07/12/2026."
+    },
+    {
+      "id": "acrimet-organizador-modular-de-gavetas-transpa",
+      "titulo": "Acrimet Organizador Modular de Gavetas Transparente, Kit com 4 Potes",
+      "categoria": "casa",
+      "preco": 26.15,
+      "preco_antigo": 44.99,
+      "desconto": 42,
+      "produto_url": "https://www.amazon.com.br/dp/B0947B49P7",
+      "link": "https://www.amazon.com.br/dp/B0947B49P7?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: organizador de armario",
+      "foto": "assets/acrimet-organizador-modular-de-gavetas-transpa.jpg",
+      "visto_em": "2026-12-08",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 08/12/2026."
     },
     {
       "id": "jogo-de-soquete-kit-com-46-pecas-ferramentas-c",
