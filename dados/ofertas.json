@@ -181,6 +181,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 08/12/2026."
     },
     {
+      "id": "kit-de-ferramentas-em-maleta-sparta-165-pecas",
+      "titulo": "Kit de Ferramentas em Maleta Sparta, 165 Peças",
+      "categoria": "ferramentas",
+      "preco": 68.99,
+      "preco_antigo": 165.0,
+      "desconto": 58,
+      "produto_url": "https://www.amazon.com.br/dp/B0BBJPCMQM",
+      "link": "https://www.amazon.com.br/dp/B0BBJPCMQM?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: kit de chaves e ferramentas",
+      "foto": "assets/kit-de-ferramentas-em-maleta-sparta-165-pecas.jpg",
+      "visto_em": "2026-12-08",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 08/12/2026."
+    },
+    {
       "id": "wap-parafusadeira-e-furadeira-a-bateria-12v-bp",
       "titulo": "WAP Parafusadeira e Furadeira à Bateria 12V BPF-12K3, Kit de 13 Acessórios e Maleta, Empunhadura Emborrachada, Bivolt",
       "categoria": "ferramentas",
