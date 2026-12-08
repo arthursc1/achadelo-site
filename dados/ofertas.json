@@ -32,9 +32,9 @@
       "loja": "Amazon",
       "origem": "busca: air fryer",
       "foto": "assets/fritadeira-oven-fryer-12l-oster-3-em-1-127v.jpg",
-      "visto_em": "2026-12-07",
+      "visto_em": "2026-12-08",
       "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 07/12/2026."
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 08/12/2026."
     },
     {
       "id": "wap-parafusadeira-e-furadeira-de-impacto-wf-12",
@@ -48,9 +48,9 @@
       "loja": "Amazon",
       "origem": "busca: furadeira sem fio",
       "foto": "assets/wap-parafusadeira-e-furadeira-de-impacto-wf-12.jpg",
-      "visto_em": "2026-12-07",
+      "visto_em": "2026-12-08",
       "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 07/12/2026."
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 08/12/2026."
     },
     {
       "id": "smartwatch-samsung-galaxy-fit3-display-1-6-pra",
@@ -80,9 +80,9 @@
       "loja": "Amazon",
       "origem": "busca: air fryer",
       "foto": "assets/mondial-fritadeira-air-fryer-forno-oven-12l-pr.jpg",
-      "visto_em": "2026-12-07",
+      "visto_em": "2026-12-08",
       "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 07/12/2026."
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 08/12/2026."
     },
     {
       "id": "vonder-parafusadeira-furadeira-com-impacto-a-b",
@@ -96,9 +96,41 @@
       "loja": "Amazon",
       "origem": "busca: furadeira sem fio",
       "foto": "assets/vonder-parafusadeira-furadeira-com-impacto-a-b.jpg",
-      "visto_em": "2026-12-07",
+      "visto_em": "2026-12-08",
       "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 07/12/2026."
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 08/12/2026."
+    },
+    {
+      "id": "smartwatch-samsung-galaxy-fit3-display-1-6-gra",
+      "titulo": "Smartwatch Samsung Galaxy Fit3 Display 1.6\" Grafite",
+      "categoria": "eletronicos",
+      "preco": 197.6,
+      "preco_antigo": 549.0,
+      "desconto": 64,
+      "produto_url": "https://www.amazon.com.br/dp/B0CVCLGV1W",
+      "link": "https://www.amazon.com.br/dp/B0CVCLGV1W?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: smartwatch",
+      "foto": "assets/smartwatch-samsung-galaxy-fit3-display-1-6-gra.jpg",
+      "visto_em": "2026-12-08",
+      "destaque": false,
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 08/12/2026."
+    },
+    {
+      "id": "smartwatch-samsung-galaxy-fit3-display-1-6-ros",
+      "titulo": "Smartwatch Samsung Galaxy Fit3 Display 1.6\" Rosé",
+      "categoria": "eletronicos",
+      "preco": 199.4,
+      "preco_antigo": 549.0,
+      "desconto": 64,
+      "produto_url": "https://www.amazon.com.br/dp/B0CVCF2J9Q",
+      "link": "https://www.amazon.com.br/dp/B0CVCF2J9Q?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: smartwatch",
+      "foto": "assets/smartwatch-samsung-galaxy-fit3-display-1-6-ros.jpg",
+      "visto_em": "2026-12-08",
+      "destaque": false,
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 08/12/2026."
     },
     {
       "id": "fritadeira-eletrica-mallory-turbocook-air-cook",
@@ -117,38 +149,6 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 07/12/2026."
     },
     {
-      "id": "smartwatch-samsung-galaxy-fit3-display-1-6-gra",
-      "titulo": "Smartwatch Samsung Galaxy Fit3 Display 1.6\" Grafite",
-      "categoria": "eletronicos",
-      "preco": 197.6,
-      "preco_antigo": 549.0,
-      "desconto": 64,
-      "produto_url": "https://www.amazon.com.br/dp/B0CVCLGV1W",
-      "link": "https://www.amazon.com.br/dp/B0CVCLGV1W?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: smartwatch",
-      "foto": "assets/smartwatch-samsung-galaxy-fit3-display-1-6-gra.jpg",
-      "visto_em": "2026-12-07",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 07/12/2026."
-    },
-    {
-      "id": "smartwatch-samsung-galaxy-fit3-display-1-6-ros",
-      "titulo": "Smartwatch Samsung Galaxy Fit3 Display 1.6\" Rosé",
-      "categoria": "eletronicos",
-      "preco": 199.4,
-      "preco_antigo": 549.0,
-      "desconto": 64,
-      "produto_url": "https://www.amazon.com.br/dp/B0CVCF2J9Q",
-      "link": "https://www.amazon.com.br/dp/B0CVCF2J9Q?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: smartwatch",
-      "foto": "assets/smartwatch-samsung-galaxy-fit3-display-1-6-ros.jpg",
-      "visto_em": "2026-12-07",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 07/12/2026."
-    },
-    {
       "id": "vonder-parafusadeira-furadeira-a-bateria-pfv-2",
       "titulo": "Vonder, Parafusadeira/Furadeira a Bateria PFV 238, 20V, Bivolt, Velocidade Variável, com Maleta e Acessórios, Amarelo",
       "categoria": "ferramentas",
@@ -160,9 +160,9 @@
       "loja": "Amazon",
       "origem": "busca: furadeira sem fio",
       "foto": "assets/vonder-parafusadeira-furadeira-a-bateria-pfv-2.jpg",
-      "visto_em": "2026-12-07",
+      "visto_em": "2026-12-08",
       "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 07/12/2026."
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 08/12/2026."
     },
     {
       "id": "britania-fritadeira-air-fryer-bfr37-revestimen",
@@ -227,6 +227,22 @@
       "visto_em": "2026-12-08",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 08/12/2026."
+    },
+    {
+      "id": "samsung-galaxy-watch8-smartwatch-40mm-bt-galax",
+      "titulo": "Samsung Galaxy Watch8 Smartwatch 40mm BT, Galaxy AI - Grafite",
+      "categoria": "eletronicos",
+      "preco": 1079.1,
+      "preco_antigo": 2399.0,
+      "desconto": 55,
+      "produto_url": "https://www.amazon.com.br/dp/B0FDX5NC1G",
+      "link": "https://www.amazon.com.br/dp/B0FDX5NC1G?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: smartwatch",
+      "foto": "assets/samsung-galaxy-watch8-smartwatch-40mm-bt-galax.jpg",
+      "visto_em": "2026-12-08",
+      "destaque": false,
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 08/12/2026."
     },
     {
       "id": "kit-6-potes-de-vidro-hermetico-retangular-370m",
@@ -304,22 +320,6 @@
       "loja": "Amazon",
       "origem": "busca: fone de ouvido bluetooth",
       "foto": "assets/soundcore-p30i-da-anker-anc-fone-de-ouvido-blu.jpg",
-      "visto_em": "2026-12-07",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 07/12/2026."
-    },
-    {
-      "id": "samsung-galaxy-watch8-smartwatch-40mm-bt-galax",
-      "titulo": "Samsung Galaxy Watch8 Smartwatch 40mm BT, Galaxy AI - Grafite",
-      "categoria": "eletronicos",
-      "preco": 1199.0,
-      "preco_antigo": 2399.0,
-      "desconto": 50,
-      "produto_url": "https://www.amazon.com.br/dp/B0FDX5NC1G",
-      "link": "https://www.amazon.com.br/dp/B0FDX5NC1G?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: smartwatch",
-      "foto": "assets/samsung-galaxy-watch8-smartwatch-40mm-bt-galax.jpg",
       "visto_em": "2026-12-07",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 07/12/2026."
@@ -405,22 +405,6 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 07/12/2026."
     },
     {
-      "id": "acrimet-organizador-modular-de-gavetas-transpa",
-      "titulo": "Acrimet Organizador Modular de Gavetas Transparente, Kit com 4 Potes",
-      "categoria": "casa",
-      "preco": 26.15,
-      "preco_antigo": 44.99,
-      "desconto": 42,
-      "produto_url": "https://www.amazon.com.br/dp/B0947B49P7",
-      "link": "https://www.amazon.com.br/dp/B0947B49P7?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: organizador de armario",
-      "foto": "assets/acrimet-organizador-modular-de-gavetas-transpa.jpg",
-      "visto_em": "2026-12-08",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 08/12/2026."
-    },
-    {
       "id": "jogo-de-soquete-kit-com-46-pecas-ferramentas-c",
       "titulo": "Jogo de Soquete Kit com 46 peças Ferramentas Chave Catraca Conjunto de Soquetes Métricos Sextavadas Chave Allen Torx e B",
       "categoria": "ferramentas",
@@ -451,6 +435,22 @@
       "visto_em": "2026-12-08",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 08/12/2026."
+    },
+    {
+      "id": "acrimet-organizador-modular-de-gavetas-transpa",
+      "titulo": "Acrimet Organizador Modular de Gavetas Transparente, Kit com 4 Potes",
+      "categoria": "casa",
+      "preco": 29.0,
+      "preco_antigo": 44.99,
+      "desconto": 36,
+      "produto_url": "https://www.amazon.com.br/dp/B0947B49P7",
+      "link": "https://www.amazon.com.br/dp/B0947B49P7?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: organizador de armario",
+      "foto": "assets/acrimet-organizador-modular-de-gavetas-transpa.jpg",
+      "visto_em": "2026-12-08",
+      "destaque": false,
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 08/12/2026."
     },
     {
       "id": "vonder-parafusadeira-e-furadeira-12-v",
