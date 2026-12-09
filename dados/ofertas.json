@@ -453,6 +453,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 09/12/2026."
     },
     {
+      "id": "kit-2-organizadores-de-cozinha-aramado-cromado",
+      "titulo": "Kit 2 Organizadores de Cozinha Aramado Cromado para Armário Prateleira Multiuso 32cm",
+      "categoria": "casa",
+      "preco": 31.82,
+      "preco_antigo": 58.7,
+      "desconto": 46,
+      "produto_url": "https://www.amazon.com.br/dp/B0H4WY9QQN",
+      "link": "https://www.amazon.com.br/dp/B0H4WY9QQN?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: organizador de armario",
+      "foto": "assets/kit-2-organizadores-de-cozinha-aramado-cromado.jpg",
+      "visto_em": "2026-12-09",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 09/12/2026."
+    },
+    {
       "id": "fone-de-ouvido-bluetooth-5-4-ipx5-a-prova-d-ag",
       "titulo": "Fone de Ouvido Bluetooth 5.4, IPX5 à Prova D'Água, 45h de Bateria, Com Microfone Embutido. Design Esportivo Ergonômico I",
       "categoria": "eletronicos",
