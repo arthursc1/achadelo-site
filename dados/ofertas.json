@@ -85,6 +85,22 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 08/12/2026."
     },
     {
+      "id": "philco-fritadeira-air-fryer-12l-pt-pfr2200p-22",
+      "titulo": "Philco Fritadeira Air Fryer 12L Pt PFR2200P 220V",
+      "categoria": "cozinha",
+      "preco": 417.9,
+      "preco_antigo": 1199.9,
+      "desconto": 65,
+      "produto_url": "https://www.amazon.com.br/dp/B08R91NTHY",
+      "link": "https://www.amazon.com.br/dp/B08R91NTHY?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: air fryer",
+      "foto": "assets/philco-fritadeira-air-fryer-12l-pt-pfr2200p-22.jpg",
+      "visto_em": "2026-12-09",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 09/12/2026."
+    },
+    {
       "id": "vonder-parafusadeira-furadeira-com-impacto-a-b",
       "titulo": "Vonder, Parafusadeira/Furadeira com Impacto a Bateria PFV 238I, 20V, Bivolt, 2 Velocidades, 42 N.m, com Maleta e Acessór",
       "categoria": "ferramentas",
@@ -515,6 +531,22 @@
       "visto_em": "2026-12-07",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 07/12/2026."
+    },
+    {
+      "id": "jogo-de-cama-casal-padrao-percal-400-fios-pont",
+      "titulo": "Jogo de Cama Casal Padrão Percal 400 Fios Ponto Palito 04 Peças, Antiácaro, Não faz bolinha Toque Extra Macio – Branco -",
+      "categoria": "casa",
+      "preco": 67.62,
+      "preco_antigo": 108.99,
+      "desconto": 38,
+      "produto_url": "https://www.amazon.com.br/dp/B0CL7VDNRG",
+      "link": "https://www.amazon.com.br/dp/B0CL7VDNRG?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: jogo de lençol casal",
+      "foto": "assets/jogo-de-cama-casal-padrao-percal-400-fios-pont.jpg",
+      "visto_em": "2026-12-09",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 09/12/2026."
     },
     {
       "id": "jogo-lencol-casal-4-pecas-100-algodao-400-fios",
