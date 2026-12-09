@@ -421,6 +421,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 07/12/2026."
     },
     {
+      "id": "acrimet-organizador-modular-de-gavetas-transpa",
+      "titulo": "Acrimet Organizador Modular de Gavetas Transparente, Kit com 10 Potes",
+      "categoria": "casa",
+      "preco": 44.9,
+      "preco_antigo": 82.62,
+      "desconto": 46,
+      "produto_url": "https://www.amazon.com.br/dp/B0CPTD7WH3",
+      "link": "https://www.amazon.com.br/dp/B0CPTD7WH3?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: organizador de armario",
+      "foto": "assets/acrimet-organizador-modular-de-gavetas-transpa.jpg",
+      "visto_em": "2026-12-09",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 09/12/2026."
+    },
+    {
       "id": "fone-de-ouvido-bluetooth-5-4-ipx5-a-prova-d-ag",
       "titulo": "Fone de Ouvido Bluetooth 5.4, IPX5 à Prova D'Água, 45h de Bateria, Com Microfone Embutido. Design Esportivo Ergonômico I",
       "categoria": "eletronicos",
@@ -469,6 +485,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 07/12/2026."
     },
     {
+      "id": "philips-walita-fritadeira-airfryer-forno-serie",
+      "titulo": "Philips Walita Fritadeira Airfryer Forno Série 5000, 220V",
+      "categoria": "cozinha",
+      "preco": 598.41,
+      "preco_antigo": 999.9,
+      "desconto": 40,
+      "produto_url": "https://www.amazon.com.br/dp/B0DD1M9WJT",
+      "link": "https://www.amazon.com.br/dp/B0DD1M9WJT?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: air fryer",
+      "foto": "assets/philips-walita-fritadeira-airfryer-forno-serie.jpg",
+      "visto_em": "2026-12-09",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 09/12/2026."
+    },
+    {
       "id": "jogo-de-soquete-kit-com-46-pecas-ferramentas-c",
       "titulo": "Jogo de Soquete Kit com 46 peças Ferramentas Chave Catraca Conjunto de Soquetes Métricos Sextavadas Chave Allen Torx e B",
       "categoria": "ferramentas",
@@ -499,22 +531,6 @@
       "visto_em": "2026-12-08",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 08/12/2026."
-    },
-    {
-      "id": "acrimet-organizador-modular-de-gavetas-transpa",
-      "titulo": "Acrimet Organizador Modular de Gavetas Transparente, Kit com 4 Potes",
-      "categoria": "casa",
-      "preco": 29.0,
-      "preco_antigo": 44.99,
-      "desconto": 36,
-      "produto_url": "https://www.amazon.com.br/dp/B0947B49P7",
-      "link": "https://www.amazon.com.br/dp/B0947B49P7?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: organizador de armario",
-      "foto": "assets/acrimet-organizador-modular-de-gavetas-transpa.jpg",
-      "visto_em": "2026-12-08",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 08/12/2026."
     },
     {
       "id": "vonder-parafusadeira-e-furadeira-12-v",
