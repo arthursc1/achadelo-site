@@ -629,6 +629,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 09/12/2026."
     },
     {
+      "id": "jogo-roupa-de-cama-duplo-casal-220x250-cm-100-",
+      "titulo": "Jogo Roupa de Cama Duplo Casal 220x250 cm 100% Algodão Teka Diamante",
+      "categoria": "casa",
+      "preco": 130.9,
+      "preco_antigo": 194.9,
+      "desconto": 33,
+      "produto_url": "https://www.amazon.com.br/dp/B0D9PG914K",
+      "link": "https://www.amazon.com.br/dp/B0D9PG914K?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: jogo de lençol casal",
+      "foto": "assets/jogo-roupa-de-cama-duplo-casal-220x250-cm-100-.jpg",
+      "visto_em": "2026-12-09",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 09/12/2026."
+    },
+    {
       "id": "furadeira-parafusadeira-impacto-60v-brushless-",
       "titulo": "Furadeira Parafusadeira Impacto 60V Brushless Nakasaki Maleta Acessórios",
       "categoria": "ferramentas",
