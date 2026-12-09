@@ -373,6 +373,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 07/12/2026."
     },
     {
+      "id": "wap-parafusadeira-e-furadeira-com-impacto-a-ba",
+      "titulo": "WAP Parafusadeira e Furadeira com Impacto à Bateria 3/8\" 21V K21-ID01, com Maleta Organizadora, Torque 21 Níveis, Bivolt",
+      "categoria": "ferramentas",
+      "preco": 227.45,
+      "preco_antigo": 449.9,
+      "desconto": 49,
+      "produto_url": "https://www.amazon.com.br/dp/B0CLF2RGNL",
+      "link": "https://www.amazon.com.br/dp/B0CLF2RGNL?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: furadeira sem fio",
+      "foto": "assets/wap-parafusadeira-e-furadeira-com-impacto-a-ba.jpg",
+      "visto_em": "2026-12-09",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 09/12/2026."
+    },
+    {
       "id": "kit-46-chave-catraca-jogo-de-soquetes-allen-to",
       "titulo": "Kit 46 Chave Catraca Jogo De Soquetes Allen Torx Ferramentas catraca soquete de 1/4 barra de extensão",
       "categoria": "ferramentas",
@@ -435,22 +451,6 @@
       "visto_em": "2026-12-07",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 07/12/2026."
-    },
-    {
-      "id": "acrimet-organizador-modular-de-gavetas-transpa",
-      "titulo": "Acrimet Organizador Modular de Gavetas Transparente, Kit com 10 Potes",
-      "categoria": "casa",
-      "preco": 44.9,
-      "preco_antigo": 82.62,
-      "desconto": 46,
-      "produto_url": "https://www.amazon.com.br/dp/B0CPTD7WH3",
-      "link": "https://www.amazon.com.br/dp/B0CPTD7WH3?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: organizador de armario",
-      "foto": "assets/acrimet-organizador-modular-de-gavetas-transpa.jpg",
-      "visto_em": "2026-12-09",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 09/12/2026."
     },
     {
       "id": "kit-2-organizadores-de-cozinha-aramado-cromado",
@@ -547,6 +547,22 @@
       "visto_em": "2026-12-07",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 07/12/2026."
+    },
+    {
+      "id": "acrimet-organizador-modular-de-gavetas-transpa",
+      "titulo": "Acrimet Organizador Modular de Gavetas Transparente, Kit com 7 Potes",
+      "categoria": "casa",
+      "preco": 28.01,
+      "preco_antigo": 44.99,
+      "desconto": 38,
+      "produto_url": "https://www.amazon.com.br/dp/B07FTKKBM3",
+      "link": "https://www.amazon.com.br/dp/B07FTKKBM3?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: organizador de armario",
+      "foto": "assets/acrimet-organizador-modular-de-gavetas-transpa.jpg",
+      "visto_em": "2026-12-09",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 09/12/2026."
     },
     {
       "id": "jogo-de-cama-casal-padrao-percal-400-fios-pont",
