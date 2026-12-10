@@ -453,6 +453,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 08/12/2026."
     },
     {
+      "id": "vonder-parafusadeira-e-furadeira-12-v",
+      "titulo": "Vonder, Parafusadeira e Furadeira 12 V",
+      "categoria": "ferramentas",
+      "preco": 155.44,
+      "preco_antigo": 242.08,
+      "desconto": 36,
+      "produto_url": "https://www.amazon.com.br/dp/B07B2XB9D4",
+      "link": "https://www.amazon.com.br/dp/B07B2XB9D4?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: furadeira sem fio",
+      "foto": "assets/vonder-parafusadeira-e-furadeira-12-v.jpg",
+      "visto_em": "2026-12-10",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 10/12/2026."
+    },
+    {
       "id": "organizador-para-armario-grande-branco",
       "titulo": "ORGANIZADOR PARA ARMARIO GRANDE BRANCO",
       "categoria": "casa",
@@ -560,6 +576,22 @@
       "loja": "Amazon",
       "origem": "busca: kit de chaves e ferramentas",
       "foto": "assets/eda-chave-de-fenda-jogo-com-5-pecas-excellent.jpg",
+      "visto_em": "2026-12-10",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 10/12/2026."
+    },
+    {
+      "id": "colmeia-organizadora-de-gaveta-com-24-divisori",
+      "titulo": "Colméia Organizadora de Gaveta com 24 Divisórias Kit 2 Unidades – Organizador de Roupa Íntima, Meias e Cuecas para Guard",
+      "categoria": "casa",
+      "preco": 29.9,
+      "preco_antigo": 39.9,
+      "desconto": 25,
+      "produto_url": "https://www.amazon.com.br/dp/B0GQCDJLWL",
+      "link": "https://www.amazon.com.br/dp/B0GQCDJLWL?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: organizador de armario",
+      "foto": "assets/colmeia-organizadora-de-gaveta-com-24-divisori.jpg",
       "visto_em": "2026-12-10",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 10/12/2026."
