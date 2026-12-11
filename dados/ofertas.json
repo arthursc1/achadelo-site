@@ -261,6 +261,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 09/12/2026."
     },
     {
+      "id": "soundcore-p30i-da-anker-anc-fone-de-ouvido-blu",
+      "titulo": "soundcore P30i da Anker, ANC Fone de Ouvido Bluetooth 5.4 Sem Fio, TWS",
+      "categoria": "eletronicos",
+      "preco": 179.55,
+      "preco_antigo": 369.0,
+      "desconto": 51,
+      "produto_url": "https://www.amazon.com.br/dp/B0CRTYZG5C",
+      "link": "https://www.amazon.com.br/dp/B0CRTYZG5C?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: fone de ouvido bluetooth",
+      "foto": "assets/soundcore-p30i-da-anker-anc-fone-de-ouvido-blu.jpg",
+      "visto_em": "2026-12-11",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 11/12/2026."
+    },
+    {
       "id": "house-organizer-jogo-de-panelas-antiaderente-c",
       "titulo": "House Organizer Jogo de Panelas Antiaderente com Tampas de Vidro e Utensílios – 10 Peças (Marrom)",
       "categoria": "cozinha",
@@ -325,6 +341,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 09/12/2026."
     },
     {
+      "id": "acrimet-organizador-modular-de-gavetas-transpa",
+      "titulo": "Acrimet Organizador Modular de Gavetas Transparente, Kit com 10 Potes",
+      "categoria": "casa",
+      "preco": 44.9,
+      "preco_antigo": 82.62,
+      "desconto": 46,
+      "produto_url": "https://www.amazon.com.br/dp/B0CPTD7WH3",
+      "link": "https://www.amazon.com.br/dp/B0CPTD7WH3?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: organizador de armario",
+      "foto": "assets/acrimet-organizador-modular-de-gavetas-transpa.jpg",
+      "visto_em": "2026-12-11",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 11/12/2026."
+    },
+    {
       "id": "kit-2-organizadores-de-cozinha-aramado-cromado",
       "titulo": "Kit 2 Organizadores de Cozinha Aramado Cromado para Armário Prateleira Multiuso 32cm",
       "categoria": "casa",
@@ -387,22 +419,6 @@
       "visto_em": "2026-12-11",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 11/12/2026."
-    },
-    {
-      "id": "acrimet-organizador-modular-de-gavetas-transpa",
-      "titulo": "Acrimet Organizador Modular de Gavetas Transparente, Kit com 7 Potes",
-      "categoria": "casa",
-      "preco": 28.01,
-      "preco_antigo": 44.99,
-      "desconto": 38,
-      "produto_url": "https://www.amazon.com.br/dp/B07FTKKBM3",
-      "link": "https://www.amazon.com.br/dp/B07FTKKBM3?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: organizador de armario",
-      "foto": "assets/acrimet-organizador-modular-de-gavetas-transpa.jpg",
-      "visto_em": "2026-12-10",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 10/12/2026."
     },
     {
       "id": "vonder-parafusadeira-e-furadeira-12-v",
