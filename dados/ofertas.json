@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-10",
+  "atualizado": "2026-12-11",
   "aviso": "Cada oferta precisa de: título, categoria, preço, preço antigo, desconto, foto, loja, link de afiliado real e a data em que o preço foi conferido. A categoria precisa estar na lista permitida pelo programa do Mercado Livre (ver docs/programas/mercadolivre.md).",
   "categorias": [
     {
@@ -67,6 +67,22 @@
       "visto_em": "2026-12-10",
       "destaque": false,
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 10/12/2026."
+    },
+    {
+      "id": "vonder-parafusadeira-furadeira-com-impacto-a-b",
+      "titulo": "Vonder, Parafusadeira/Furadeira com Impacto a Bateria PFV 238I, 20V, Bivolt, 2 Velocidades, 42 N.m, com Maleta e Acessór",
+      "categoria": "ferramentas",
+      "preco": 192.0,
+      "preco_antigo": 543.78,
+      "desconto": 65,
+      "produto_url": "https://www.amazon.com.br/dp/B0DLXVM1SZ",
+      "link": "https://www.amazon.com.br/dp/B0DLXVM1SZ?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: furadeira sem fio",
+      "foto": "assets/vonder-parafusadeira-furadeira-com-impacto-a-b.jpg",
+      "visto_em": "2026-12-11",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 11/12/2026."
     },
     {
       "id": "philco-fritadeira-air-fryer-12l-pt-pfr2200p-22",
@@ -165,36 +181,20 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 10/12/2026."
     },
     {
-      "id": "britania-fritadeira-air-fryer-bfr37-revestimen",
-      "titulo": "Britânia Fritadeira Air Fryer BFR37 Revestimento Dura Mais 4,2L 1500W 220V 4 litros",
-      "categoria": "cozinha",
-      "preco": 165.91,
-      "preco_antigo": 405.82,
-      "desconto": 59,
-      "produto_url": "https://www.amazon.com.br/dp/B0CQKKRWMQ",
-      "link": "https://www.amazon.com.br/dp/B0CQKKRWMQ?tag=achadelo-20",
+      "id": "jogo-lencol-casal-3-pecas-400-fios-100-algodao",
+      "titulo": "Jogo Lençol Casal 3 Peças 400 Fios 100% Algodão Premium (Palha)",
+      "categoria": "casa",
+      "preco": 54.91,
+      "preco_antigo": 129.0,
+      "desconto": 57,
+      "produto_url": "https://www.amazon.com.br/dp/B0C1LLWBVS",
+      "link": "https://www.amazon.com.br/dp/B0C1LLWBVS?tag=achadelo-20",
       "loja": "Amazon",
-      "origem": "busca: air fryer",
-      "foto": "assets/britania-fritadeira-air-fryer-bfr37-revestimen.jpg",
-      "visto_em": "2026-12-08",
+      "origem": "busca: jogo de lençol casal",
+      "foto": "assets/jogo-lencol-casal-3-pecas-400-fios-100-algodao.jpg",
+      "visto_em": "2026-12-11",
       "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 08/12/2026."
-    },
-    {
-      "id": "kit-de-ferramentas-em-maleta-sparta-165-pecas",
-      "titulo": "Kit de Ferramentas em Maleta Sparta, 165 Peças",
-      "categoria": "ferramentas",
-      "preco": 68.99,
-      "preco_antigo": 165.0,
-      "desconto": 58,
-      "produto_url": "https://www.amazon.com.br/dp/B0BBJPCMQM",
-      "link": "https://www.amazon.com.br/dp/B0BBJPCMQM?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: kit de chaves e ferramentas",
-      "foto": "assets/kit-de-ferramentas-em-maleta-sparta-165-pecas.jpg",
-      "visto_em": "2026-12-08",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 08/12/2026."
+      "observacao": "Link de associado do Achadelo. Preço conferido em 11/12/2026."
     },
     {
       "id": "samsung-galaxy-watch8-smartwatch-40mm-bt-galax",
@@ -213,36 +213,20 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 10/12/2026."
     },
     {
-      "id": "jogo-lencol-casal-3-pecas-400-fios-100-algodao",
-      "titulo": "Jogo Lençol Casal 3 Peças 400 Fios 100% Algodão Premium (Bege)",
-      "categoria": "casa",
-      "preco": 55.86,
-      "preco_antigo": 129.0,
-      "desconto": 57,
-      "produto_url": "https://www.amazon.com.br/dp/B0C1LL2LYW",
-      "link": "https://www.amazon.com.br/dp/B0C1LL2LYW?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: jogo de lençol casal",
-      "foto": "assets/jogo-lencol-casal-3-pecas-400-fios-100-algodao.jpg",
-      "visto_em": "2026-12-10",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 10/12/2026."
-    },
-    {
       "id": "soundcore-p20i-da-anker-fone-de-ouvido-bluetoo",
       "titulo": "soundcore P20i da Anker, Fone de Ouvido Bluetooth 5.3 Sem Fio, 2 Mics IA",
       "categoria": "eletronicos",
       "preco": 114.0,
       "preco_antigo": 249.0,
       "desconto": 54,
-      "produto_url": "https://www.amazon.com.br/dp/B0D5HSP346",
-      "link": "https://www.amazon.com.br/dp/B0D5HSP346?tag=achadelo-20",
+      "produto_url": "https://www.amazon.com.br/dp/B0BTYDLTM3",
+      "link": "https://www.amazon.com.br/dp/B0BTYDLTM3?tag=achadelo-20",
       "loja": "Amazon",
       "origem": "busca: fone de ouvido bluetooth",
       "foto": "assets/soundcore-p20i-da-anker-fone-de-ouvido-bluetoo.jpg",
-      "visto_em": "2026-12-10",
+      "visto_em": "2026-12-11",
       "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 10/12/2026."
+      "observacao": "Link de associado do Achadelo. Preço conferido em 11/12/2026."
     },
     {
       "id": "sparta-maleta-de-ferramentas-kit-com-129-pecas",
@@ -259,22 +243,6 @@
       "visto_em": "2026-12-09",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 09/12/2026."
-    },
-    {
-      "id": "vonder-parafusadeira-furadeira-com-impacto-a-b",
-      "titulo": "Vonder, Parafusadeira/Furadeira com Impacto a Bateria PFV 120I, 12V, Bivolt, 2 Velocidades, com Maleta e Acessórios",
-      "categoria": "ferramentas",
-      "preco": 158.9,
-      "preco_antigo": 325.06,
-      "desconto": 51,
-      "produto_url": "https://www.amazon.com.br/dp/B09VJPP4R4",
-      "link": "https://www.amazon.com.br/dp/B09VJPP4R4?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: furadeira sem fio",
-      "foto": "assets/vonder-parafusadeira-furadeira-com-impacto-a-b.jpg",
-      "visto_em": "2026-12-10",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 10/12/2026."
     },
     {
       "id": "house-organizer-jogo-de-panelas-antiaderente-c",
@@ -357,22 +325,6 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 09/12/2026."
     },
     {
-      "id": "jogo-de-panelas-rochedo-expert-chocolate-5-pec",
-      "titulo": "Jogo de Panelas Rochedo Expert Chocolate 5 peças",
-      "categoria": "cozinha",
-      "preco": 343.93,
-      "preco_antigo": 629.99,
-      "desconto": 45,
-      "produto_url": "https://www.amazon.com.br/dp/B0DKG6MCGF",
-      "link": "https://www.amazon.com.br/dp/B0DKG6MCGF?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: jogo de panelas antiaderente",
-      "foto": "assets/jogo-de-panelas-rochedo-expert-chocolate-5-pec.jpg",
-      "visto_em": "2026-12-08",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 08/12/2026."
-    },
-    {
       "id": "jogo-de-soquete-kit-com-46-pecas-ferramentas-c",
       "titulo": "Jogo de Soquete Kit com 46 peças Ferramentas Chave Catraca Conjunto de Soquetes Métricos Sextavadas Chave Allen Torx e B",
       "categoria": "ferramentas",
@@ -451,22 +403,6 @@
       "visto_em": "2026-12-10",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 10/12/2026."
-    },
-    {
-      "id": "jogo-lencol-casal-4-pecas-100-algodao-400-fios",
-      "titulo": "Jogo Lençol Casal 4 Peças 100% Algodão 400 Fios Toque Macio (Bege)",
-      "categoria": "casa",
-      "preco": 129.75,
-      "preco_antigo": 206.0,
-      "desconto": 37,
-      "produto_url": "https://www.amazon.com.br/dp/B0C1LMR49Z",
-      "link": "https://www.amazon.com.br/dp/B0C1LMR49Z?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: jogo de lençol casal",
-      "foto": "assets/jogo-lencol-casal-4-pecas-100-algodao-400-fios.jpg",
-      "visto_em": "2026-12-08",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 08/12/2026."
     },
     {
       "id": "vonder-parafusadeira-e-furadeira-12-v",
