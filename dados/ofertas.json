@@ -85,22 +85,6 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 11/12/2026."
     },
     {
-      "id": "vonder-parafusadeira-furadeira-com-impacto-a-b",
-      "titulo": "Vonder, Parafusadeira/Furadeira com Impacto a Bateria PFV 238I, 20V, Bivolt, 2 Velocidades, 42 N.m, com Maleta e Acessór",
-      "categoria": "ferramentas",
-      "preco": 192.0,
-      "preco_antigo": 543.78,
-      "desconto": 65,
-      "produto_url": "https://www.amazon.com.br/dp/B0DLXVM1SZ",
-      "link": "https://www.amazon.com.br/dp/B0DLXVM1SZ?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: furadeira sem fio",
-      "foto": "assets/vonder-parafusadeira-furadeira-com-impacto-a-b.jpg",
-      "visto_em": "2026-12-11",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 11/12/2026."
-    },
-    {
       "id": "smartwatch-samsung-galaxy-fit3-display-1-6-ros",
       "titulo": "Smartwatch Samsung Galaxy Fit3 Display 1.6\" Rosé",
       "categoria": "eletronicos",
@@ -291,6 +275,22 @@
       "visto_em": "2026-12-09",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 09/12/2026."
+    },
+    {
+      "id": "samsung-galaxy-buds-core-fone-de-ouvido-sem-fi",
+      "titulo": "Samsung Galaxy Buds Core, Fone de Ouvido, sem fio, cancelamento de ruído, interprete inteligente",
+      "categoria": "eletronicos",
+      "preco": 203.39,
+      "preco_antigo": 399.0,
+      "desconto": 49,
+      "produto_url": "https://www.amazon.com.br/dp/B0FP8T2RDC",
+      "link": "https://www.amazon.com.br/dp/B0FP8T2RDC?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: fone de ouvido bluetooth",
+      "foto": "assets/samsung-galaxy-buds-core-fone-de-ouvido-sem-fi.jpg",
+      "visto_em": "2026-12-11",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 11/12/2026."
     },
     {
       "id": "kit-46-chave-catraca-jogo-de-soquetes-allen-to",
@@ -611,6 +611,22 @@
       "visto_em": "2026-12-10",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 10/12/2026."
+    },
+    {
+      "id": "kit-2-organizadores-de-armario-cozinha-medio-a",
+      "titulo": "Kit 2 Organizadores de Armário Cozinha Médio Aramado 32 cm Branco - Prateleira Empilhável para Pratos, Copos e Louça - P",
+      "categoria": "casa",
+      "preco": 43.22,
+      "preco_antigo": 53.9,
+      "desconto": 20,
+      "produto_url": "https://www.amazon.com.br/dp/B0HP428F3V",
+      "link": "https://www.amazon.com.br/dp/B0HP428F3V?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: organizador de armario",
+      "foto": "assets/kit-2-organizadores-de-armario-cozinha-medio-a.jpg",
+      "visto_em": "2026-12-11",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 11/12/2026."
     },
     {
       "id": "jogo-roupa-de-cama-duplo-casal-220x250-cm-100-",
