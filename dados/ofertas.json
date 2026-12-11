@@ -181,6 +181,22 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 10/12/2026."
     },
     {
+      "id": "kit-de-ferramentas-em-maleta-sparta-165-pecas",
+      "titulo": "Kit de Ferramentas em Maleta Sparta, 165 Peças",
+      "categoria": "ferramentas",
+      "preco": 68.99,
+      "preco_antigo": 165.0,
+      "desconto": 58,
+      "produto_url": "https://www.amazon.com.br/dp/B0BBJPCMQM",
+      "link": "https://www.amazon.com.br/dp/B0BBJPCMQM?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: kit de chaves e ferramentas",
+      "foto": "assets/kit-de-ferramentas-em-maleta-sparta-165-pecas.jpg",
+      "visto_em": "2026-12-11",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 11/12/2026."
+    },
+    {
       "id": "jogo-lencol-casal-3-pecas-400-fios-100-algodao",
       "titulo": "Jogo Lençol Casal 3 Peças 400 Fios 100% Algodão Premium (Palha)",
       "categoria": "casa",
@@ -499,6 +515,22 @@
       "visto_em": "2026-12-10",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 10/12/2026."
+    },
+    {
+      "id": "kit-organizador-de-armario-para-cozinha-7-peca",
+      "titulo": "Kit Organizador de Armário para Cozinha - 7 Peças (Preto)",
+      "categoria": "casa",
+      "preco": 69.87,
+      "preco_antigo": 97.49,
+      "desconto": 28,
+      "produto_url": "https://www.amazon.com.br/dp/B086BRZB92",
+      "link": "https://www.amazon.com.br/dp/B086BRZB92?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: organizador de armario",
+      "foto": "assets/kit-organizador-de-armario-para-cozinha-7-peca.jpg",
+      "visto_em": "2026-12-11",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 11/12/2026."
     },
     {
       "id": "jogo-de-lencol-casal-toque-macio-4-pecas-perca",
