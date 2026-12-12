@@ -181,6 +181,22 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 11/12/2026."
     },
     {
+      "id": "kit-6-potes-de-vidro-retangulares-370ml-com-ta",
+      "titulo": "Kit 6 Potes de Vidro Retangulares 370ml com Tampa Hermética, Vedação em Silicone e Travas Laterais, para Marmitas, Alime",
+      "categoria": "cozinha",
+      "preco": 42.13,
+      "preco_antigo": 104.9,
+      "desconto": 60,
+      "produto_url": "https://www.amazon.com.br/dp/B0H5FQW778",
+      "link": "https://www.amazon.com.br/dp/B0H5FQW778?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: kit potes de vidro",
+      "foto": "assets/kit-6-potes-de-vidro-retangulares-370ml-com-ta.jpg",
+      "visto_em": "2026-12-12",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 12/12/2026."
+    },
+    {
       "id": "kit-de-ferramentas-em-maleta-sparta-165-pecas",
       "titulo": "Kit de Ferramentas em Maleta Sparta, 165 Peças",
       "categoria": "ferramentas",
@@ -515,6 +531,22 @@
       "visto_em": "2026-12-10",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 10/12/2026."
+    },
+    {
+      "id": "mtx-jogo-de-chaves-torx-hexagonais-longas-com-",
+      "titulo": "MTX Jogo de Chaves Torx Hexagonais Longas com Acabamento Acetinado, Kit de Chaves Torx de Alta Precisão",
+      "categoria": "ferramentas",
+      "preco": 15.44,
+      "preco_antigo": 23.37,
+      "desconto": 34,
+      "produto_url": "https://www.amazon.com.br/dp/B07F181K6B",
+      "link": "https://www.amazon.com.br/dp/B07F181K6B?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: kit de chaves e ferramentas",
+      "foto": "assets/mtx-jogo-de-chaves-torx-hexagonais-longas-com-.jpg",
+      "visto_em": "2026-12-12",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 12/12/2026."
     },
     {
       "id": "kit-4-organizadores-de-armario-cozinha-medio-a",
