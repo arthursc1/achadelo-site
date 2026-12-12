@@ -437,6 +437,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 11/12/2026."
     },
     {
+      "id": "jogo-lencol-casal-4-pecas-100-algodao-400-fios",
+      "titulo": "Jogo Lençol Casal 4 Peças 100% Algodão 400 Fios Toque Macio (Bege)",
+      "categoria": "casa",
+      "preco": 129.75,
+      "preco_antigo": 206.0,
+      "desconto": 37,
+      "produto_url": "https://www.amazon.com.br/dp/B0C1LMR49Z",
+      "link": "https://www.amazon.com.br/dp/B0C1LMR49Z?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: jogo de lençol casal",
+      "foto": "assets/jogo-lencol-casal-4-pecas-100-algodao-400-fios.jpg",
+      "visto_em": "2026-12-12",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 12/12/2026."
+    },
+    {
       "id": "vonder-parafusadeira-e-furadeira-12-v",
       "titulo": "Vonder, Parafusadeira e Furadeira 12 V",
       "categoria": "ferramentas",
