@@ -21,22 +21,6 @@
   ],
   "ofertas": [
     {
-      "id": "fritadeira-oven-fryer-12l-oster-3-em-1-127v",
-      "titulo": "Fritadeira Oven Fryer 12L Oster 3 em 1-127V",
-      "categoria": "cozinha",
-      "preco": 499.99,
-      "preco_antigo": 1549.0,
-      "desconto": 68,
-      "produto_url": "https://www.amazon.com.br/dp/B0B726S9S3",
-      "link": "https://www.amazon.com.br/dp/B0B726S9S3?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: air fryer",
-      "foto": "assets/fritadeira-oven-fryer-12l-oster-3-em-1-127v.jpg",
-      "visto_em": "2026-12-11",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 11/12/2026."
-    },
-    {
       "id": "wap-parafusadeira-e-furadeira-de-impacto-wf-12",
       "titulo": "WAP Parafusadeira e Furadeira de Impacto WF 12K4.2 3/8\" 12V",
       "categoria": "ferramentas",
@@ -48,25 +32,9 @@
       "loja": "Amazon",
       "origem": "busca: furadeira sem fio",
       "foto": "assets/wap-parafusadeira-e-furadeira-de-impacto-wf-12.jpg",
-      "visto_em": "2026-12-11",
+      "visto_em": "2026-12-12",
       "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 11/12/2026."
-    },
-    {
-      "id": "smartwatch-samsung-galaxy-fit3-display-1-6-pra",
-      "titulo": "Smartwatch Samsung Galaxy Fit3 Display 1.6\" Prata",
-      "categoria": "eletronicos",
-      "preco": 179.1,
-      "preco_antigo": 549.0,
-      "desconto": 67,
-      "produto_url": "https://www.amazon.com.br/dp/B0CVCG6S9C",
-      "link": "https://www.amazon.com.br/dp/B0CVCG6S9C?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: smartwatch",
-      "foto": "assets/smartwatch-samsung-galaxy-fit3-display-1-6-pra.jpg",
-      "visto_em": "2026-12-10",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 10/12/2026."
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 12/12/2026."
     },
     {
       "id": "mondial-fritadeira-air-fryer-forno-oven-12l-pr",
@@ -82,7 +50,23 @@
       "foto": "assets/mondial-fritadeira-air-fryer-forno-oven-12l-pr.jpg",
       "visto_em": "2026-12-12",
       "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 12/12/2026."
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 12/12/2026."
+    },
+    {
+      "id": "smartwatch-samsung-galaxy-fit3-display-1-6-pra",
+      "titulo": "Smartwatch Samsung Galaxy Fit3 Display 1.6\" Prata",
+      "categoria": "eletronicos",
+      "preco": 188.55,
+      "preco_antigo": 549.0,
+      "desconto": 66,
+      "produto_url": "https://www.amazon.com.br/dp/B0CVCG6S9C",
+      "link": "https://www.amazon.com.br/dp/B0CVCG6S9C?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: smartwatch",
+      "foto": "assets/smartwatch-samsung-galaxy-fit3-display-1-6-pra.jpg",
+      "visto_em": "2026-12-12",
+      "destaque": false,
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 12/12/2026."
     },
     {
       "id": "vonder-parafusadeira-furadeira-com-impacto-a-b",
@@ -98,7 +82,7 @@
       "foto": "assets/vonder-parafusadeira-furadeira-com-impacto-a-b.jpg",
       "visto_em": "2026-12-12",
       "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 12/12/2026."
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 12/12/2026."
     },
     {
       "id": "philco-fritadeira-air-fryer-12l-pt-pfr2200p-22",
@@ -128,9 +112,9 @@
       "loja": "Amazon",
       "origem": "busca: smartwatch",
       "foto": "assets/smartwatch-samsung-galaxy-fit3-display-1-6-ros.jpg",
-      "visto_em": "2026-12-11",
+      "visto_em": "2026-12-12",
       "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 11/12/2026."
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 12/12/2026."
     },
     {
       "id": "smartwatch-samsung-galaxy-fit3-display-1-6-gra",
@@ -144,9 +128,9 @@
       "loja": "Amazon",
       "origem": "busca: smartwatch",
       "foto": "assets/smartwatch-samsung-galaxy-fit3-display-1-6-gra.jpg",
-      "visto_em": "2026-12-11",
+      "visto_em": "2026-12-12",
       "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 11/12/2026."
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 12/12/2026."
     },
     {
       "id": "vonder-parafusadeira-furadeira-a-bateria-pfv-2",
@@ -160,9 +144,25 @@
       "loja": "Amazon",
       "origem": "busca: furadeira sem fio",
       "foto": "assets/vonder-parafusadeira-furadeira-a-bateria-pfv-2.jpg",
-      "visto_em": "2026-12-11",
+      "visto_em": "2026-12-12",
       "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 11/12/2026."
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 12/12/2026."
+    },
+    {
+      "id": "wap-parafusadeira-e-furadeira-a-bateria-12v-bp",
+      "titulo": "WAP Parafusadeira e Furadeira à Bateria 12V BPF-12K3, Kit de 13 Acessórios e Maleta, Empunhadura Emborrachada, Bivolt",
+      "categoria": "ferramentas",
+      "preco": 134.51,
+      "preco_antigo": 359.9,
+      "desconto": 63,
+      "produto_url": "https://www.amazon.com.br/dp/B09V1SM8QB",
+      "link": "https://www.amazon.com.br/dp/B09V1SM8QB?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: furadeira sem fio",
+      "foto": "assets/wap-parafusadeira-e-furadeira-a-bateria-12v-bp.jpg",
+      "visto_em": "2026-12-12",
+      "destaque": false,
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 12/12/2026."
     },
     {
       "id": "jogo-de-cama-casal-percal-400-fios-ponto-palit",
@@ -176,9 +176,9 @@
       "loja": "Amazon",
       "origem": "busca: jogo de lençol casal",
       "foto": "assets/jogo-de-cama-casal-percal-400-fios-ponto-palit.jpg",
-      "visto_em": "2026-12-11",
+      "visto_em": "2026-12-12",
       "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 11/12/2026."
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 12/12/2026."
     },
     {
       "id": "kit-6-potes-de-vidro-retangulares-370ml-com-ta",
@@ -194,7 +194,23 @@
       "foto": "assets/kit-6-potes-de-vidro-retangulares-370ml-com-ta.jpg",
       "visto_em": "2026-12-12",
       "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 12/12/2026."
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 12/12/2026."
+    },
+    {
+      "id": "jogo-lencol-casal-3-pecas-400-fios-100-algodao",
+      "titulo": "Jogo Lençol Casal 3 Peças 400 Fios 100% Algodão Premium (Palha)",
+      "categoria": "casa",
+      "preco": 53.96,
+      "preco_antigo": 129.0,
+      "desconto": 58,
+      "produto_url": "https://www.amazon.com.br/dp/B0C1LLWBVS",
+      "link": "https://www.amazon.com.br/dp/B0C1LLWBVS?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: jogo de lençol casal",
+      "foto": "assets/jogo-lencol-casal-3-pecas-400-fios-100-algodao.jpg",
+      "visto_em": "2026-12-12",
+      "destaque": false,
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 12/12/2026."
     },
     {
       "id": "kit-de-ferramentas-em-maleta-sparta-165-pecas",
@@ -213,68 +229,36 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 11/12/2026."
     },
     {
-      "id": "fone-de-ouvido-intra-auricular-sem-fio-jbl-wav",
-      "titulo": "Fone de Ouvido Intra-Auricular Sem Fio JBL Wave Buds 2, Branco",
-      "categoria": "eletronicos",
-      "preco": 199.0,
-      "preco_antigo": 466.66,
-      "desconto": 57,
-      "produto_url": "https://www.amazon.com.br/dp/B0DHLBLFXQ",
-      "link": "https://www.amazon.com.br/dp/B0DHLBLFXQ?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: fone de ouvido bluetooth",
-      "foto": "assets/fone-de-ouvido-intra-auricular-sem-fio-jbl-wav.jpg",
-      "visto_em": "2026-12-11",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 11/12/2026."
-    },
-    {
-      "id": "jogo-lencol-casal-3-pecas-400-fios-100-algodao",
-      "titulo": "Jogo Lençol Casal 3 Peças 400 Fios 100% Algodão Premium (Palha)",
-      "categoria": "casa",
-      "preco": 54.91,
-      "preco_antigo": 129.0,
-      "desconto": 57,
-      "produto_url": "https://www.amazon.com.br/dp/B0C1LLWBVS",
-      "link": "https://www.amazon.com.br/dp/B0C1LLWBVS?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: jogo de lençol casal",
-      "foto": "assets/jogo-lencol-casal-3-pecas-400-fios-100-algodao.jpg",
-      "visto_em": "2026-12-11",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 11/12/2026."
-    },
-    {
-      "id": "wap-parafusadeira-e-furadeira-a-bateria-12v-bp",
-      "titulo": "WAP Parafusadeira e Furadeira à Bateria 12V BPF-12K3, Kit de 13 Acessórios e Maleta, Empunhadura Emborrachada, Bivolt",
-      "categoria": "ferramentas",
-      "preco": 159.0,
-      "preco_antigo": 359.9,
-      "desconto": 56,
-      "produto_url": "https://www.amazon.com.br/dp/B09V1SM8QB",
-      "link": "https://www.amazon.com.br/dp/B09V1SM8QB?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: furadeira sem fio",
-      "foto": "assets/wap-parafusadeira-e-furadeira-a-bateria-12v-bp.jpg",
-      "visto_em": "2026-12-11",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 11/12/2026."
-    },
-    {
       "id": "samsung-galaxy-watch8-smartwatch-40mm-bt-galax",
       "titulo": "Samsung Galaxy Watch8 Smartwatch 40mm BT, Galaxy AI - Grafite",
       "categoria": "eletronicos",
-      "preco": 1079.1,
+      "preco": 1041.2,
       "preco_antigo": 2399.0,
-      "desconto": 55,
+      "desconto": 57,
       "produto_url": "https://www.amazon.com.br/dp/B0FDX5NC1G",
       "link": "https://www.amazon.com.br/dp/B0FDX5NC1G?tag=achadelo-20",
       "loja": "Amazon",
       "origem": "busca: smartwatch",
       "foto": "assets/samsung-galaxy-watch8-smartwatch-40mm-bt-galax.jpg",
-      "visto_em": "2026-12-11",
+      "visto_em": "2026-12-12",
       "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 11/12/2026."
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 12/12/2026."
+    },
+    {
+      "id": "fritadeira-oven-fryer-12l-oster-3-em-1-127v",
+      "titulo": "Fritadeira Oven Fryer 12L Oster 3 em 1-127V",
+      "categoria": "cozinha",
+      "preco": 683.9,
+      "preco_antigo": 1549.0,
+      "desconto": 56,
+      "produto_url": "https://www.amazon.com.br/dp/B0B726S9S3",
+      "link": "https://www.amazon.com.br/dp/B0B726S9S3?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: air fryer",
+      "foto": "assets/fritadeira-oven-fryer-12l-oster-3-em-1-127v.jpg",
+      "visto_em": "2026-12-12",
+      "destaque": false,
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 12/12/2026."
     },
     {
       "id": "soundcore-p20i-da-anker-fone-de-ouvido-bluetoo",
@@ -291,6 +275,22 @@
       "visto_em": "2026-12-12",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 12/12/2026."
+    },
+    {
+      "id": "fone-de-ouvido-intra-auricular-sem-fio-jbl-wav",
+      "titulo": "Fone de Ouvido Intra-Auricular Sem Fio JBL Wave Buds 2, Branco",
+      "categoria": "eletronicos",
+      "preco": 217.55,
+      "preco_antigo": 466.66,
+      "desconto": 53,
+      "produto_url": "https://www.amazon.com.br/dp/B0DHLBLFXQ",
+      "link": "https://www.amazon.com.br/dp/B0DHLBLFXQ?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: fone de ouvido bluetooth",
+      "foto": "assets/fone-de-ouvido-intra-auricular-sem-fio-jbl-wav.jpg",
+      "visto_em": "2026-12-12",
+      "destaque": false,
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 12/12/2026."
     },
     {
       "id": "wap-parafusadeira-e-furadeira-com-impacto-a-ba",
@@ -405,22 +405,6 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 12/12/2026."
     },
     {
-      "id": "acrimet-organizador-modular-de-gavetas-transpa",
-      "titulo": "Acrimet Organizador Modular de Gavetas Transparente, Kit com 10 Potes",
-      "categoria": "casa",
-      "preco": 44.9,
-      "preco_antigo": 82.62,
-      "desconto": 46,
-      "produto_url": "https://www.amazon.com.br/dp/B0CPTD7WH3",
-      "link": "https://www.amazon.com.br/dp/B0CPTD7WH3?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: organizador de armario",
-      "foto": "assets/acrimet-organizador-modular-de-gavetas-transpa.jpg",
-      "visto_em": "2026-12-11",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 11/12/2026."
-    },
-    {
       "id": "fone-bluetooth-redmi-buds-6-play-xiaomi-preto-",
       "titulo": "Fone Bluetooth Redmi Buds 6 Play Xiaomi, Preto (XM812PRE)",
       "categoria": "eletronicos",
@@ -485,22 +469,6 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 12/12/2026."
     },
     {
-      "id": "vonder-parafusadeira-e-furadeira-12-v",
-      "titulo": "Vonder, Parafusadeira e Furadeira 12 V",
-      "categoria": "ferramentas",
-      "preco": 153.65,
-      "preco_antigo": 242.08,
-      "desconto": 37,
-      "produto_url": "https://www.amazon.com.br/dp/B07B2XB9D4",
-      "link": "https://www.amazon.com.br/dp/B07B2XB9D4?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: furadeira sem fio",
-      "foto": "assets/vonder-parafusadeira-e-furadeira-12-v.jpg",
-      "visto_em": "2026-12-11",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 11/12/2026."
-    },
-    {
       "id": "furadeira-parafusadeira-impacto-60v-brushless-",
       "titulo": "Furadeira Parafusadeira Impacto 60V Brushless Nakasaki Maleta Acessórios",
       "categoria": "ferramentas",
@@ -515,6 +483,22 @@
       "visto_em": "2026-12-10",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 10/12/2026."
+    },
+    {
+      "id": "vonder-parafusadeira-e-furadeira-12-v",
+      "titulo": "Vonder, Parafusadeira e Furadeira 12 V",
+      "categoria": "ferramentas",
+      "preco": 155.44,
+      "preco_antigo": 242.08,
+      "desconto": 36,
+      "produto_url": "https://www.amazon.com.br/dp/B07B2XB9D4",
+      "link": "https://www.amazon.com.br/dp/B07B2XB9D4?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: furadeira sem fio",
+      "foto": "assets/vonder-parafusadeira-e-furadeira-12-v.jpg",
+      "visto_em": "2026-12-12",
+      "destaque": false,
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 12/12/2026."
     },
     {
       "id": "organizador-para-armario-grande-branco",
@@ -581,6 +565,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 11/12/2026."
     },
     {
+      "id": "acrimet-organizador-modular-de-gavetas-transpa",
+      "titulo": "Acrimet Organizador Modular de Gavetas Transparente, Kit com 10 Potes",
+      "categoria": "casa",
+      "preco": 59.94,
+      "preco_antigo": 82.62,
+      "desconto": 27,
+      "produto_url": "https://www.amazon.com.br/dp/B0CPTD7WH3",
+      "link": "https://www.amazon.com.br/dp/B0CPTD7WH3?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: organizador de armario",
+      "foto": "assets/acrimet-organizador-modular-de-gavetas-transpa.jpg",
+      "visto_em": "2026-12-12",
+      "destaque": false,
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 12/12/2026."
+    },
+    {
       "id": "jogo-de-lencol-casal-toque-macio-4-pecas-perca",
       "titulo": "Jogo de Lençol Casal Toque Macio 4 Peças Percal 600 Fios Branco",
       "categoria": "casa",
@@ -608,9 +608,9 @@
       "loja": "Amazon",
       "origem": "busca: kit de chaves e ferramentas",
       "foto": "assets/eda-chave-de-fenda-jogo-com-5-pecas-excellent.jpg",
-      "visto_em": "2026-12-11",
+      "visto_em": "2026-12-12",
       "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 11/12/2026."
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 12/12/2026."
     },
     {
       "id": "camesa-jogo-de-cama-casal-neo-sublime-100-algo",
@@ -712,17 +712,17 @@
       "id": "jogo-roupa-de-cama-duplo-casal-220x250-cm-100-",
       "titulo": "Jogo Roupa de Cama Duplo Casal 220x250 cm 100% Algodão Teka Diamante",
       "categoria": "casa",
-      "preco": 163.13,
+      "preco": 175.75,
       "preco_antigo": 194.9,
-      "desconto": 16,
+      "desconto": 10,
       "produto_url": "https://www.amazon.com.br/dp/B0D9PG914K",
       "link": "https://www.amazon.com.br/dp/B0D9PG914K?tag=achadelo-20",
       "loja": "Amazon",
       "origem": "busca: jogo de lençol casal",
       "foto": "assets/jogo-roupa-de-cama-duplo-casal-220x250-cm-100-.jpg",
-      "visto_em": "2026-12-11",
+      "visto_em": "2026-12-12",
       "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 11/12/2026."
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 12/12/2026."
     }
   ]
 }
