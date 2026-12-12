@@ -197,6 +197,22 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 12/12/2026."
     },
     {
+      "id": "fritadeira-eletrica-com-forno-electrolux-eaf90",
+      "titulo": "Fritadeira Elétrica com Forno Electrolux EAF90, 5 em 1, 12L, 220V",
+      "categoria": "cozinha",
+      "preco": 532.52,
+      "preco_antigo": 1299.0,
+      "desconto": 59,
+      "produto_url": "https://www.amazon.com.br/dp/B0BYK2VCP7",
+      "link": "https://www.amazon.com.br/dp/B0BYK2VCP7?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: air fryer",
+      "foto": "assets/fritadeira-eletrica-com-forno-electrolux-eaf90.jpg",
+      "visto_em": "2026-12-12",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 12/12/2026."
+    },
+    {
       "id": "jogo-lencol-casal-3-pecas-400-fios-100-algodao",
       "titulo": "Jogo Lençol Casal 3 Peças 400 Fios 100% Algodão Premium (Palha)",
       "categoria": "casa",
