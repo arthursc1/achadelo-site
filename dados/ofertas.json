@@ -373,6 +373,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 12/12/2026."
     },
     {
+      "id": "house-organizer-jogo-de-panelas-antiaderente-c",
+      "titulo": "House Organizer Jogo de Panelas Antiaderente com Tampas de Vidro e Utensílios – 10 Peças (Marrom)",
+      "categoria": "cozinha",
+      "preco": 197.19,
+      "preco_antigo": 399.99,
+      "desconto": 51,
+      "produto_url": "https://www.amazon.com.br/dp/B0FQRMD19D",
+      "link": "https://www.amazon.com.br/dp/B0FQRMD19D?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: jogo de panelas antiaderente",
+      "foto": "assets/house-organizer-jogo-de-panelas-antiaderente-c.jpg",
+      "visto_em": "2026-12-12",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 12/12/2026."
+    },
+    {
       "id": "soundcore-p30i-da-anker-anc-fone-de-ouvido-blu",
       "titulo": "soundcore P30i da Anker, ANC Fone de Ouvido Bluetooth 5.4 Sem Fio, TWS",
       "categoria": "eletronicos",
@@ -448,6 +464,22 @@
       "loja": "Amazon",
       "origem": "busca: organizador de armario",
       "foto": "assets/ou-organizador-multiuso-para-armarios-branco-l.jpg",
+      "visto_em": "2026-12-12",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 12/12/2026."
+    },
+    {
+      "id": "kit-2-organizadores-de-cozinha-aramado-cromado",
+      "titulo": "Kit 2 Organizadores de Cozinha Aramado Cromado para Armário Prateleira Multiuso 32cm",
+      "categoria": "casa",
+      "preco": 31.82,
+      "preco_antigo": 58.7,
+      "desconto": 46,
+      "produto_url": "https://www.amazon.com.br/dp/B0H4WY9QQN",
+      "link": "https://www.amazon.com.br/dp/B0H4WY9QQN?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: organizador de armario",
+      "foto": "assets/kit-2-organizadores-de-cozinha-aramado-cromado.jpg",
       "visto_em": "2026-12-12",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 12/12/2026."
@@ -691,6 +723,22 @@
       "visto_em": "2026-12-10",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 10/12/2026."
+    },
+    {
+      "id": "bosch-parafusadeira-furadeira-gsr-1000-smart-1",
+      "titulo": "Bosch Parafusadeira Furadeira Gsr 1000 Smart 12V Com 1 Bateria 1 Carregador E Maleta",
+      "categoria": "ferramentas",
+      "preco": 303.0,
+      "preco_antigo": 399.0,
+      "desconto": 24,
+      "produto_url": "https://www.amazon.com.br/dp/B08XQWLDKP",
+      "link": "https://www.amazon.com.br/dp/B08XQWLDKP?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: furadeira sem fio",
+      "foto": "assets/bosch-parafusadeira-furadeira-gsr-1000-smart-1.jpg",
+      "visto_em": "2026-12-12",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 12/12/2026."
     },
     {
       "id": "organizador-multiuso-deslizante-para-armario-e",
