@@ -69,22 +69,6 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 12/12/2026."
     },
     {
-      "id": "vonder-parafusadeira-furadeira-com-impacto-a-b",
-      "titulo": "Vonder, Parafusadeira/Furadeira com Impacto a Bateria PFV 238I, 20V, Bivolt, 2 Velocidades, 42 N.m, com Maleta e Acessór",
-      "categoria": "ferramentas",
-      "preco": 192.0,
-      "preco_antigo": 543.78,
-      "desconto": 65,
-      "produto_url": "https://www.amazon.com.br/dp/B0DLXVM1SZ",
-      "link": "https://www.amazon.com.br/dp/B0DLXVM1SZ?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: furadeira sem fio",
-      "foto": "assets/vonder-parafusadeira-furadeira-com-impacto-a-b.jpg",
-      "visto_em": "2026-12-12",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 12/12/2026."
-    },
-    {
       "id": "philco-fritadeira-air-fryer-12l-pt-pfr2200p-22",
       "titulo": "Philco Fritadeira Air Fryer 12L Pt PFR2200P 220V",
       "categoria": "cozinha",
@@ -368,6 +352,22 @@
       "loja": "Amazon",
       "origem": "busca: jogo de panelas antiaderente",
       "foto": "assets/oikos-jogo-8-panelas-antiaderente-ceramico-em-.jpg",
+      "visto_em": "2026-12-12",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 12/12/2026."
+    },
+    {
+      "id": "vonder-parafusadeira-furadeira-com-impacto-a-b",
+      "titulo": "Vonder, Parafusadeira/Furadeira com Impacto a Bateria PFV 120I, 12V, Bivolt, 2 Velocidades, com Maleta e Acessórios",
+      "categoria": "ferramentas",
+      "preco": 158.9,
+      "preco_antigo": 325.06,
+      "desconto": 51,
+      "produto_url": "https://www.amazon.com.br/dp/B09VJPP4R4",
+      "link": "https://www.amazon.com.br/dp/B09VJPP4R4?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: furadeira sem fio",
+      "foto": "assets/vonder-parafusadeira-furadeira-com-impacto-a-b.jpg",
       "visto_em": "2026-12-12",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 12/12/2026."
@@ -773,6 +773,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 10/12/2026."
     },
     {
+      "id": "kit-2-organizadores-de-armario-cozinha-grande-",
+      "titulo": "Kit 2 Organizadores de Armário Cozinha Grande Aramado 42 cm Branco - Prateleira Empilhável para Pratos, Copos e Louça - ",
+      "categoria": "casa",
+      "preco": 52.06,
+      "preco_antigo": 65.9,
+      "desconto": 21,
+      "produto_url": "https://www.amazon.com.br/dp/B0HP3N4Z62",
+      "link": "https://www.amazon.com.br/dp/B0HP3N4Z62?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: organizador de armario",
+      "foto": "assets/kit-2-organizadores-de-armario-cozinha-grande-.jpg",
+      "visto_em": "2026-12-12",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 12/12/2026."
+    },
+    {
       "id": "decolab-jogo-de-cama-casal-essencial-100-algod",
       "titulo": "Decolab Jogo de Cama Casal Essencial 100% Algodão Macio Azul-Marinho",
       "categoria": "casa",
@@ -787,22 +803,6 @@
       "visto_em": "2026-12-12",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 12/12/2026."
-    },
-    {
-      "id": "kit-2-organizadores-de-armario-cozinha-medio-a",
-      "titulo": "Kit 2 Organizadores de Armário Cozinha Médio Aramado 32 cm Branco - Prateleira Empilhável para Pratos, Copos e Louça - P",
-      "categoria": "casa",
-      "preco": 43.22,
-      "preco_antigo": 53.9,
-      "desconto": 20,
-      "produto_url": "https://www.amazon.com.br/dp/B0HP428F3V",
-      "link": "https://www.amazon.com.br/dp/B0HP428F3V?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: organizador de armario",
-      "foto": "assets/kit-2-organizadores-de-armario-cozinha-medio-a.jpg",
-      "visto_em": "2026-12-11",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 11/12/2026."
     },
     {
       "id": "jogo-roupa-de-cama-duplo-casal-220x250-cm-100-",
