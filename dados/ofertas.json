@@ -69,6 +69,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 10/12/2026."
     },
     {
+      "id": "mondial-fritadeira-air-fryer-forno-oven-12l-pr",
+      "titulo": "MONDIAL Fritadeira Air Fryer Forno Oven 12L, Preto/Inox, 2000W, 220V - AFON-12L-BI",
+      "categoria": "cozinha",
+      "preco": 499.0,
+      "preco_antigo": 1459.9,
+      "desconto": 66,
+      "produto_url": "https://www.amazon.com.br/dp/B0BZJDB39Z",
+      "link": "https://www.amazon.com.br/dp/B0BZJDB39Z?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: air fryer",
+      "foto": "assets/mondial-fritadeira-air-fryer-forno-oven-12l-pr.jpg",
+      "visto_em": "2026-12-12",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 12/12/2026."
+    },
+    {
       "id": "vonder-parafusadeira-furadeira-com-impacto-a-b",
       "titulo": "Vonder, Parafusadeira/Furadeira com Impacto a Bateria PFV 238I, 20V, Bivolt, 2 Velocidades, 42 N.m, com Maleta e Acessór",
       "categoria": "ferramentas",
@@ -251,14 +267,14 @@
       "preco": 114.0,
       "preco_antigo": 249.0,
       "desconto": 54,
-      "produto_url": "https://www.amazon.com.br/dp/B0BTYDLTM3",
-      "link": "https://www.amazon.com.br/dp/B0BTYDLTM3?tag=achadelo-20",
+      "produto_url": "https://www.amazon.com.br/dp/B0D5HSP346",
+      "link": "https://www.amazon.com.br/dp/B0D5HSP346?tag=achadelo-20",
       "loja": "Amazon",
       "origem": "busca: fone de ouvido bluetooth",
       "foto": "assets/soundcore-p20i-da-anker-fone-de-ouvido-bluetoo.jpg",
-      "visto_em": "2026-12-11",
+      "visto_em": "2026-12-12",
       "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 11/12/2026."
+      "observacao": "Link de associado do Achadelo. Preço conferido em 12/12/2026."
     },
     {
       "id": "wap-parafusadeira-e-furadeira-com-impacto-a-ba",
@@ -595,6 +611,22 @@
       "visto_em": "2026-12-10",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 10/12/2026."
+    },
+    {
+      "id": "organizador-multiuso-deslizante-para-armario-e",
+      "titulo": "Organizador Multiuso Deslizante para Armário e Bancada 2 Níveis Armazenamento – Prateleira com Trilho Corrediço, Estrutu",
+      "categoria": "casa",
+      "preco": 61.57,
+      "preco_antigo": 79.8,
+      "desconto": 23,
+      "produto_url": "https://www.amazon.com.br/dp/B0GP6WK57D",
+      "link": "https://www.amazon.com.br/dp/B0GP6WK57D?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: organizador de armario",
+      "foto": "assets/organizador-multiuso-deslizante-para-armario-e.jpg",
+      "visto_em": "2026-12-12",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 12/12/2026."
     },
     {
       "id": "kit-organizador-p-cozinha-e-armario-prateleira",
