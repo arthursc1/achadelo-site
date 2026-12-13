@@ -277,6 +277,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 13/12/2026."
     },
     {
+      "id": "house-organizer-jogo-de-panelas-antiaderente-c",
+      "titulo": "House Organizer Jogo de Panelas Antiaderente com Tampas de Vidro e Utensílios – 10 Peças (Ivory)",
+      "categoria": "cozinha",
+      "preco": 189.98,
+      "preco_antigo": 399.99,
+      "desconto": 53,
+      "produto_url": "https://www.amazon.com.br/dp/B0FZ13M2R2",
+      "link": "https://www.amazon.com.br/dp/B0FZ13M2R2?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: jogo de panelas antiaderente",
+      "foto": "assets/house-organizer-jogo-de-panelas-antiaderente-c.jpg",
+      "visto_em": "2026-12-13",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 13/12/2026."
+    },
+    {
       "id": "philips-walita-fritadeira-airfryer-serie-1000-",
       "titulo": "Philips Walita Fritadeira Airfryer Série 1000 XL 6,2L, Preta, 110V",
       "categoria": "cozinha",
@@ -373,22 +389,6 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 13/12/2026."
     },
     {
-      "id": "house-organizer-jogo-de-panelas-antiaderente-c",
-      "titulo": "House Organizer Jogo de Panelas Antiaderente com Tampas de Vidro e Utensílios – 10 Peças (Marrom)",
-      "categoria": "cozinha",
-      "preco": 197.19,
-      "preco_antigo": 399.99,
-      "desconto": 51,
-      "produto_url": "https://www.amazon.com.br/dp/B0FQRMD19D",
-      "link": "https://www.amazon.com.br/dp/B0FQRMD19D?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: jogo de panelas antiaderente",
-      "foto": "assets/house-organizer-jogo-de-panelas-antiaderente-c.jpg",
-      "visto_em": "2026-12-13",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 13/12/2026."
-    },
-    {
       "id": "soundcore-p30i-da-anker-anc-fone-de-ouvido-blu",
       "titulo": "soundcore P30i da Anker, ANC Fone de Ouvido Bluetooth 5.4 Sem Fio, TWS",
       "categoria": "eletronicos",
@@ -419,6 +419,22 @@
       "visto_em": "2026-12-11",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 11/12/2026."
+    },
+    {
+      "id": "smartwatch-huawei-band-10-caixa-de-polimeros-d",
+      "titulo": "Smartwatch, HUAWEI Band 10, Caixa de Polímeros Duráveis, Análise do Sono em Nível Profissional, Assistente de Bem-estar ",
+      "categoria": "eletronicos",
+      "preco": 188.1,
+      "preco_antigo": 359.0,
+      "desconto": 48,
+      "produto_url": "https://www.amazon.com.br/dp/B0DWFQCY3V",
+      "link": "https://www.amazon.com.br/dp/B0DWFQCY3V?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: smartwatch",
+      "foto": "assets/smartwatch-huawei-band-10-caixa-de-polimeros-d.jpg",
+      "visto_em": "2026-12-13",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 13/12/2026."
     },
     {
       "id": "i2go-headphone-bass-300-bluetooth-microfone-in",
@@ -611,6 +627,22 @@
       "visto_em": "2026-12-12",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 12/12/2026."
+    },
+    {
+      "id": "colmeia-organizadora-de-gaveta-com-24-divisori",
+      "titulo": "Colméia Organizadora de Gaveta com 24 Divisórias Kit 2 Unidades – Organizador de Roupa Íntima, Meias e Cuecas para Guard",
+      "categoria": "casa",
+      "preco": 29.9,
+      "preco_antigo": 39.9,
+      "desconto": 25,
+      "produto_url": "https://www.amazon.com.br/dp/B0GQCDJLWL",
+      "link": "https://www.amazon.com.br/dp/B0GQCDJLWL?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: organizador de armario",
+      "foto": "assets/colmeia-organizadora-de-gaveta-com-24-divisori.jpg",
+      "visto_em": "2026-12-13",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 13/12/2026."
     },
     {
       "id": "eda-chave-de-fenda-jogo-com-5-pecas-excellent",
