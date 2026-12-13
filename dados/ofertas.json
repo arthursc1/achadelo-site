@@ -293,6 +293,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 13/12/2026."
     },
     {
+      "id": "jogo-de-panelas-rochedo-expert-chocolate-5-pec",
+      "titulo": "Jogo de Panelas Rochedo Expert Chocolate 5 peças",
+      "categoria": "cozinha",
+      "preco": 299.0,
+      "preco_antigo": 629.99,
+      "desconto": 53,
+      "produto_url": "https://www.amazon.com.br/dp/B0DKG6MCGF",
+      "link": "https://www.amazon.com.br/dp/B0DKG6MCGF?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: jogo de panelas antiaderente",
+      "foto": "assets/jogo-de-panelas-rochedo-expert-chocolate-5-pec.jpg",
+      "visto_em": "2026-12-13",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 13/12/2026."
+    },
+    {
       "id": "fone-de-ouvido-intra-auricular-sem-fio-jbl-wav",
       "titulo": "Fone de Ouvido Intra-Auricular Sem Fio JBL Wave Buds 2, Branco",
       "categoria": "eletronicos",
