@@ -53,6 +53,22 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 14/12/2026."
     },
     {
+      "id": "vonder-parafusadeira-furadeira-com-impacto-a-b",
+      "titulo": "Vonder, Parafusadeira/Furadeira com Impacto a Bateria PFV 238I, 20V, Bivolt, 2 Velocidades, 42 N.m, com Maleta e Acessór",
+      "categoria": "ferramentas",
+      "preco": 192.0,
+      "preco_antigo": 543.78,
+      "desconto": 65,
+      "produto_url": "https://www.amazon.com.br/dp/B0DLXVM1SZ",
+      "link": "https://www.amazon.com.br/dp/B0DLXVM1SZ?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: furadeira sem fio",
+      "foto": "assets/vonder-parafusadeira-furadeira-com-impacto-a-b.jpg",
+      "visto_em": "2026-12-14",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 14/12/2026."
+    },
+    {
       "id": "philco-fritadeira-air-fryer-12l-pt-pfr2200p-22",
       "titulo": "Philco Fritadeira Air Fryer 12L Pt PFR2200P 220V",
       "categoria": "cozinha",
