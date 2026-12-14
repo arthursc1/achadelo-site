@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-13",
+  "atualizado": "2026-12-14",
   "aviso": "Cada oferta precisa de: título, categoria, preço, preço antigo, desconto, foto, loja, link de afiliado real e a data em que o preço foi conferido. A categoria precisa estar na lista permitida pelo programa do Mercado Livre (ver docs/programas/mercadolivre.md).",
   "categorias": [
     {
@@ -69,6 +69,22 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 13/12/2026."
     },
     {
+      "id": "vonder-parafusadeira-furadeira-com-impacto-a-b",
+      "titulo": "Vonder, Parafusadeira/Furadeira com Impacto a Bateria PFV 238I, 20V, Bivolt, 2 Velocidades, 42 N.m, com Maleta e Acessór",
+      "categoria": "ferramentas",
+      "preco": 192.0,
+      "preco_antigo": 543.78,
+      "desconto": 65,
+      "produto_url": "https://www.amazon.com.br/dp/B0DLXVM1SZ",
+      "link": "https://www.amazon.com.br/dp/B0DLXVM1SZ?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: furadeira sem fio",
+      "foto": "assets/vonder-parafusadeira-furadeira-com-impacto-a-b.jpg",
+      "visto_em": "2026-12-14",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 14/12/2026."
+    },
+    {
       "id": "wap-parafusadeira-e-furadeira-de-impacto-wf-12",
       "titulo": "WAP Parafusadeira e Furadeira de Impacto WF 12K4.2 3/8\" 12V",
       "categoria": "ferramentas",
@@ -83,22 +99,6 @@
       "visto_em": "2026-12-13",
       "destaque": false,
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 13/12/2026."
-    },
-    {
-      "id": "philco-fritadeira-air-fryer-12l-pt-pfr2200p-22",
-      "titulo": "Philco Fritadeira Air Fryer 12L Pt PFR2200P 220V",
-      "categoria": "cozinha",
-      "preco": 417.9,
-      "preco_antigo": 1199.9,
-      "desconto": 65,
-      "produto_url": "https://www.amazon.com.br/dp/B08R91NTHY",
-      "link": "https://www.amazon.com.br/dp/B08R91NTHY?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: air fryer",
-      "foto": "assets/philco-fritadeira-air-fryer-12l-pt-pfr2200p-22.jpg",
-      "visto_em": "2026-12-11",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 11/12/2026."
     },
     {
       "id": "smartwatch-samsung-galaxy-fit3-display-1-6-ros",
@@ -245,22 +245,6 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 12/12/2026."
     },
     {
-      "id": "kit-de-ferramentas-em-maleta-sparta-165-pecas",
-      "titulo": "Kit de Ferramentas em Maleta Sparta, 165 Peças",
-      "categoria": "ferramentas",
-      "preco": 68.99,
-      "preco_antigo": 165.0,
-      "desconto": 58,
-      "produto_url": "https://www.amazon.com.br/dp/B0BBJPCMQM",
-      "link": "https://www.amazon.com.br/dp/B0BBJPCMQM?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: kit de chaves e ferramentas",
-      "foto": "assets/kit-de-ferramentas-em-maleta-sparta-165-pecas.jpg",
-      "visto_em": "2026-12-11",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 11/12/2026."
-    },
-    {
       "id": "fritadeira-oven-fryer-12l-oster-3-em-1-127v",
       "titulo": "Fritadeira Oven Fryer 12L Oster 3 em 1-127V",
       "categoria": "cozinha",
@@ -288,22 +272,6 @@
       "loja": "Amazon",
       "origem": "busca: fone de ouvido bluetooth",
       "foto": "assets/soundcore-p20i-da-anker-fone-de-ouvido-bluetoo.jpg",
-      "visto_em": "2026-12-13",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 13/12/2026."
-    },
-    {
-      "id": "house-organizer-jogo-de-panelas-antiaderente-c",
-      "titulo": "House Organizer Jogo de Panelas Antiaderente com Tampas de Vidro e Utensílios – 10 Peças (Ivory)",
-      "categoria": "cozinha",
-      "preco": 189.98,
-      "preco_antigo": 399.99,
-      "desconto": 53,
-      "produto_url": "https://www.amazon.com.br/dp/B0FZ13M2R2",
-      "link": "https://www.amazon.com.br/dp/B0FZ13M2R2?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: jogo de panelas antiaderente",
-      "foto": "assets/house-organizer-jogo-de-panelas-antiaderente-c.jpg",
       "visto_em": "2026-12-13",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 13/12/2026."
@@ -405,6 +373,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 12/12/2026."
     },
     {
+      "id": "house-organizer-jogo-de-panelas-antiaderente-c",
+      "titulo": "House Organizer Jogo de Panelas Antiaderente com Tampas de Vidro e Utensílios – 10 Peças (Marrom)",
+      "categoria": "cozinha",
+      "preco": 197.19,
+      "preco_antigo": 399.99,
+      "desconto": 51,
+      "produto_url": "https://www.amazon.com.br/dp/B0FQRMD19D",
+      "link": "https://www.amazon.com.br/dp/B0FQRMD19D?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: jogo de panelas antiaderente",
+      "foto": "assets/house-organizer-jogo-de-panelas-antiaderente-c.jpg",
+      "visto_em": "2026-12-14",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 14/12/2026."
+    },
+    {
       "id": "soundcore-p30i-da-anker-anc-fone-de-ouvido-blu",
       "titulo": "soundcore P30i da Anker, ANC Fone de Ouvido Bluetooth 5.4 Sem Fio, TWS",
       "categoria": "eletronicos",
@@ -419,38 +403,6 @@
       "visto_em": "2026-12-13",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 13/12/2026."
-    },
-    {
-      "id": "vonder-parafusadeira-furadeira-com-impacto-a-b",
-      "titulo": "Vonder, Parafusadeira/Furadeira com Impacto a Bateria PFV 120I, 12V, Bivolt, 2 Velocidades, com Maleta e Acessórios",
-      "categoria": "ferramentas",
-      "preco": 158.9,
-      "preco_antigo": 325.06,
-      "desconto": 51,
-      "produto_url": "https://www.amazon.com.br/dp/B09VJPP4R4",
-      "link": "https://www.amazon.com.br/dp/B09VJPP4R4?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: furadeira sem fio",
-      "foto": "assets/vonder-parafusadeira-furadeira-com-impacto-a-b.jpg",
-      "visto_em": "2026-12-13",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 13/12/2026."
-    },
-    {
-      "id": "samsung-galaxy-buds-core-fone-de-ouvido-sem-fi",
-      "titulo": "Samsung Galaxy Buds Core, Fone de Ouvido, sem fio, cancelamento de ruído, interprete inteligente",
-      "categoria": "eletronicos",
-      "preco": 203.39,
-      "preco_antigo": 399.0,
-      "desconto": 49,
-      "produto_url": "https://www.amazon.com.br/dp/B0FP8T2RDC",
-      "link": "https://www.amazon.com.br/dp/B0FP8T2RDC?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: fone de ouvido bluetooth",
-      "foto": "assets/samsung-galaxy-buds-core-fone-de-ouvido-sem-fi.jpg",
-      "visto_em": "2026-12-11",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 11/12/2026."
     },
     {
       "id": "smartwatch-huawei-band-10-caixa-de-polimeros-d",
@@ -549,6 +501,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 12/12/2026."
     },
     {
+      "id": "smartwatch-1-28-hd-bluetooth-com-120-modos-esp",
+      "titulo": "Smartwatch 1,28\" HD Bluetooth com 120+ Modos Esportivos com 2 Pulseiras",
+      "categoria": "eletronicos",
+      "preco": 75.99,
+      "preco_antigo": 128.99,
+      "desconto": 41,
+      "produto_url": "https://www.amazon.com.br/dp/B0H9DGXZJK",
+      "link": "https://www.amazon.com.br/dp/B0H9DGXZJK?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: smartwatch",
+      "foto": "assets/smartwatch-1-28-hd-bluetooth-com-120-modos-esp.jpg",
+      "visto_em": "2026-12-14",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 14/12/2026."
+    },
+    {
       "id": "fone-bluetooth-redmi-buds-6-play-xiaomi-preto-",
       "titulo": "Fone Bluetooth Redmi Buds 6 Play Xiaomi, Preto (XM812PRE)",
       "categoria": "eletronicos",
@@ -563,22 +531,6 @@
       "visto_em": "2026-12-12",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 12/12/2026."
-    },
-    {
-      "id": "jogo-de-cama-casal-padrao-percal-400-fios-pont",
-      "titulo": "Jogo de Cama Casal Padrão Percal 400 Fios Ponto Palito 04 Peças, Antiácaro, Não faz bolinha Toque Extra Macio – Branco -",
-      "categoria": "casa",
-      "preco": 67.62,
-      "preco_antigo": 108.99,
-      "desconto": 38,
-      "produto_url": "https://www.amazon.com.br/dp/B0CL7VDNRG",
-      "link": "https://www.amazon.com.br/dp/B0CL7VDNRG?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: jogo de lençol casal",
-      "foto": "assets/jogo-de-cama-casal-padrao-percal-400-fios-pont.jpg",
-      "visto_em": "2026-12-13",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 13/12/2026."
     },
     {
       "id": "jogo-lencol-casal-4-pecas-100-algodao-400-fios",
@@ -661,20 +613,20 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 13/12/2026."
     },
     {
-      "id": "kit-organizador-de-armario-para-cozinha-7-peca",
-      "titulo": "Kit Organizador de Armário para Cozinha - 7 Peças (Preto)",
+      "id": "jogo-de-cama-casal-padrao-percal-400-fios-pont",
+      "titulo": "Jogo de Cama Casal Padrão Percal 400 Fios Ponto Palito 04 Peças, Antiácaro, Não faz bolinha Toque Extra Macio – Branco",
       "categoria": "casa",
-      "preco": 69.87,
-      "preco_antigo": 97.49,
-      "desconto": 28,
-      "produto_url": "https://www.amazon.com.br/dp/B086BRZB92",
-      "link": "https://www.amazon.com.br/dp/B086BRZB92?tag=achadelo-20",
+      "preco": 80.06,
+      "preco_antigo": 108.99,
+      "desconto": 27,
+      "produto_url": "https://www.amazon.com.br/dp/B0CL8DPD31",
+      "link": "https://www.amazon.com.br/dp/B0CL8DPD31?tag=achadelo-20",
       "loja": "Amazon",
-      "origem": "busca: organizador de armario",
-      "foto": "assets/kit-organizador-de-armario-para-cozinha-7-peca.jpg",
-      "visto_em": "2026-12-11",
+      "origem": "busca: jogo de lençol casal",
+      "foto": "assets/jogo-de-cama-casal-padrao-percal-400-fios-pont.jpg",
+      "visto_em": "2026-12-14",
       "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 11/12/2026."
+      "observacao": "Link de associado do Achadelo. Preço conferido em 14/12/2026."
     },
     {
       "id": "jogo-de-lencol-casal-toque-macio-4-pecas-perca",
