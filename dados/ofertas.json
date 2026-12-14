@@ -267,14 +267,30 @@
       "preco": 114.0,
       "preco_antigo": 249.0,
       "desconto": 54,
-      "produto_url": "https://www.amazon.com.br/dp/B0BTYDLTM3",
-      "link": "https://www.amazon.com.br/dp/B0BTYDLTM3?tag=achadelo-20",
+      "produto_url": "https://www.amazon.com.br/dp/B0D5HSP346",
+      "link": "https://www.amazon.com.br/dp/B0D5HSP346?tag=achadelo-20",
       "loja": "Amazon",
       "origem": "busca: fone de ouvido bluetooth",
       "foto": "assets/soundcore-p20i-da-anker-fone-de-ouvido-bluetoo.jpg",
-      "visto_em": "2026-12-13",
+      "visto_em": "2026-12-14",
       "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 13/12/2026."
+      "observacao": "Link de associado do Achadelo. Preço conferido em 14/12/2026."
+    },
+    {
+      "id": "house-organizer-jogo-de-panelas-antiaderente-c",
+      "titulo": "House Organizer Jogo de Panelas Antiaderente com Tampas de Vidro e Utensílios – 10 Peças (Ivory)",
+      "categoria": "cozinha",
+      "preco": 189.98,
+      "preco_antigo": 399.99,
+      "desconto": 53,
+      "produto_url": "https://www.amazon.com.br/dp/B0FZ13M2R2",
+      "link": "https://www.amazon.com.br/dp/B0FZ13M2R2?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: jogo de panelas antiaderente",
+      "foto": "assets/house-organizer-jogo-de-panelas-antiaderente-c.jpg",
+      "visto_em": "2026-12-14",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 14/12/2026."
     },
     {
       "id": "jogo-de-panelas-rochedo-expert-chocolate-5-pec",
@@ -371,22 +387,6 @@
       "visto_em": "2026-12-12",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 12/12/2026."
-    },
-    {
-      "id": "house-organizer-jogo-de-panelas-antiaderente-c",
-      "titulo": "House Organizer Jogo de Panelas Antiaderente com Tampas de Vidro e Utensílios – 10 Peças (Marrom)",
-      "categoria": "cozinha",
-      "preco": 197.19,
-      "preco_antigo": 399.99,
-      "desconto": 51,
-      "produto_url": "https://www.amazon.com.br/dp/B0FQRMD19D",
-      "link": "https://www.amazon.com.br/dp/B0FQRMD19D?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: jogo de panelas antiaderente",
-      "foto": "assets/house-organizer-jogo-de-panelas-antiaderente-c.jpg",
-      "visto_em": "2026-12-14",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 14/12/2026."
     },
     {
       "id": "vonder-parafusadeira-furadeira-com-impacto-a-b",
@@ -787,6 +787,22 @@
       "visto_em": "2026-12-12",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 12/12/2026."
+    },
+    {
+      "id": "kit-2-organizadores-de-armario-cozinha-grande-",
+      "titulo": "Kit 2 Organizadores de Armário Cozinha Grande Aramado 42 cm Branco - Prateleira Empilhável para Pratos, Copos e Louça - ",
+      "categoria": "casa",
+      "preco": 52.06,
+      "preco_antigo": 65.9,
+      "desconto": 21,
+      "produto_url": "https://www.amazon.com.br/dp/B0HP3N4Z62",
+      "link": "https://www.amazon.com.br/dp/B0HP3N4Z62?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: organizador de armario",
+      "foto": "assets/kit-2-organizadores-de-armario-cozinha-grande-.jpg",
+      "visto_em": "2026-12-14",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 14/12/2026."
     },
     {
       "id": "jogo-roupa-de-cama-duplo-casal-220x250-cm-100-",
