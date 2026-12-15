@@ -437,6 +437,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 13/12/2026."
     },
     {
+      "id": "vonder-parafusadeira-e-furadeira-12-v",
+      "titulo": "Vonder, Parafusadeira e Furadeira 12 V",
+      "categoria": "ferramentas",
+      "preco": 133.22,
+      "preco_antigo": 242.08,
+      "desconto": 45,
+      "produto_url": "https://www.amazon.com.br/dp/B07B2XB9D4",
+      "link": "https://www.amazon.com.br/dp/B07B2XB9D4?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: furadeira sem fio",
+      "foto": "assets/vonder-parafusadeira-e-furadeira-12-v.jpg",
+      "visto_em": "2026-12-15",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 15/12/2026."
+    },
+    {
       "id": "smartwatch-huawei-band-10-caixa-de-polimeros-d",
       "titulo": "Smartwatch, HUAWEI Band 10, Caixa de Polímeros Duráveis, Análise do Sono em Nível Profissional, Assistente de Bem-estar ",
       "categoria": "eletronicos",
@@ -483,6 +499,22 @@
       "visto_em": "2026-12-14",
       "destaque": false,
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 14/12/2026."
+    },
+    {
+      "id": "air-fryer-philco-4l-revestimento-redstone-1500",
+      "titulo": "Air Fryer Philco 4L Revestimento Redstone 1500W PAF40A 220V",
+      "categoria": "cozinha",
+      "preco": 206.1,
+      "preco_antigo": 357.0,
+      "desconto": 42,
+      "produto_url": "https://www.amazon.com.br/dp/B0DY3G3MJW",
+      "link": "https://www.amazon.com.br/dp/B0DY3G3MJW?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: air fryer",
+      "foto": "assets/air-fryer-philco-4l-revestimento-redstone-1500.jpg",
+      "visto_em": "2026-12-15",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 15/12/2026."
     },
     {
       "id": "smartwatch-1-28-hd-bluetooth-com-120-modos-esp",
