@@ -437,6 +437,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 15/12/2026."
     },
     {
+      "id": "ou-organizador-multiuso-para-armarios-branco-l",
+      "titulo": "Ou Organizador Multiuso para Armários Branco Linha Level",
+      "categoria": "casa",
+      "preco": 19.99,
+      "preco_antigo": 37.9,
+      "desconto": 47,
+      "produto_url": "https://www.amazon.com.br/dp/B084RCTKWM",
+      "link": "https://www.amazon.com.br/dp/B084RCTKWM?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: organizador de armario",
+      "foto": "assets/ou-organizador-multiuso-para-armarios-branco-l.jpg",
+      "visto_em": "2026-12-15",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 15/12/2026."
+    },
+    {
       "id": "fone-de-ouvido-sem-fio-jbl-bluetooth-wave-buds",
       "titulo": "Fone de Ouvido Sem Fio, JBL, Bluetooth, Wave Buds 2, Intra Auricular, Sem Fio, Resistente À Água e Poeira - Preto",
       "categoria": "eletronicos",
@@ -800,22 +816,6 @@
       "loja": "Amazon",
       "origem": "busca: jogo de lençol casal",
       "foto": "assets/jogo-de-lencol-casal-toque-macio-4-pecas-perca.jpg",
-      "visto_em": "2026-12-14",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 14/12/2026."
-    },
-    {
-      "id": "organizador-multiuso-deslizante-para-armario-e",
-      "titulo": "Organizador Multiuso Deslizante para Armário e Bancada 2 Níveis Armazenamento – Prateleira com Trilho Corrediço, Estrutu",
-      "categoria": "casa",
-      "preco": 75.81,
-      "preco_antigo": 79.8,
-      "desconto": 5,
-      "produto_url": "https://www.amazon.com.br/dp/B0GP6WK57D",
-      "link": "https://www.amazon.com.br/dp/B0GP6WK57D?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: organizador de armario",
-      "foto": "assets/organizador-multiuso-deslizante-para-armario-e.jpg",
       "visto_em": "2026-12-14",
       "destaque": false,
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 14/12/2026."
