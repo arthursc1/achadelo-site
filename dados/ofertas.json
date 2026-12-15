@@ -363,14 +363,14 @@
       "preco": 179.55,
       "preco_antigo": 369.0,
       "desconto": 51,
-      "produto_url": "https://www.amazon.com.br/dp/B0CRTR3PMF",
-      "link": "https://www.amazon.com.br/dp/B0CRTR3PMF?tag=achadelo-20",
+      "produto_url": "https://www.amazon.com.br/dp/B0CRTYZG5C",
+      "link": "https://www.amazon.com.br/dp/B0CRTYZG5C?tag=achadelo-20",
       "loja": "Amazon",
       "origem": "busca: fone de ouvido bluetooth",
       "foto": "assets/soundcore-p30i-da-anker-anc-fone-de-ouvido-blu.jpg",
-      "visto_em": "2026-12-14",
+      "visto_em": "2026-12-15",
       "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 14/12/2026."
+      "observacao": "Link de associado do Achadelo. Preço conferido em 15/12/2026."
     },
     {
       "id": "wap-parafusadeira-e-furadeira-com-impacto-a-ba",
@@ -387,6 +387,38 @@
       "visto_em": "2026-12-14",
       "destaque": false,
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 14/12/2026."
+    },
+    {
+      "id": "kit-46-chave-catraca-jogo-de-soquetes-allen-to",
+      "titulo": "Kit 46 Chave Catraca Jogo De Soquetes Allen Torx Ferramentas catraca soquete de 1/4 barra de extensão",
+      "categoria": "ferramentas",
+      "preco": 26.89,
+      "preco_antigo": 52.99,
+      "desconto": 49,
+      "produto_url": "https://www.amazon.com.br/dp/B0CBGGBJJ2",
+      "link": "https://www.amazon.com.br/dp/B0CBGGBJJ2?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: kit de chaves e ferramentas",
+      "foto": "assets/kit-46-chave-catraca-jogo-de-soquetes-allen-to.jpg",
+      "visto_em": "2026-12-15",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 15/12/2026."
+    },
+    {
+      "id": "wap-airfryer-ovenwaod4-11-litros-touch-fritade",
+      "titulo": "WAP Airfryer OvenWAOD4 11 Litros Touch Fritadeira Forno 10 Receitas",
+      "categoria": "cozinha",
+      "preco": 284.22,
+      "preco_antigo": 549.9,
+      "desconto": 48,
+      "produto_url": "https://www.amazon.com.br/dp/B0H911DZFL",
+      "link": "https://www.amazon.com.br/dp/B0H911DZFL?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: air fryer",
+      "foto": "assets/wap-airfryer-ovenwaod4-11-litros-touch-fritade.jpg",
+      "visto_em": "2026-12-15",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 15/12/2026."
     },
     {
       "id": "fone-de-ouvido-sem-fio-jbl-bluetooth-wave-buds",
