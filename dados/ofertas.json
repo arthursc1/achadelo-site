@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-14",
+  "atualizado": "2026-12-15",
   "aviso": "Cada oferta precisa de: título, categoria, preço, preço antigo, desconto, foto, loja, link de afiliado real e a data em que o preço foi conferido. A categoria precisa estar na lista permitida pelo programa do Mercado Livre (ver docs/programas/mercadolivre.md).",
   "categorias": [
     {
@@ -51,22 +51,6 @@
       "visto_em": "2026-12-14",
       "destaque": false,
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 14/12/2026."
-    },
-    {
-      "id": "vonder-parafusadeira-furadeira-com-impacto-a-b",
-      "titulo": "Vonder, Parafusadeira/Furadeira com Impacto a Bateria PFV 238I, 20V, Bivolt, 2 Velocidades, 42 N.m, com Maleta e Acessór",
-      "categoria": "ferramentas",
-      "preco": 192.0,
-      "preco_antigo": 543.78,
-      "desconto": 65,
-      "produto_url": "https://www.amazon.com.br/dp/B0DLXVM1SZ",
-      "link": "https://www.amazon.com.br/dp/B0DLXVM1SZ?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: furadeira sem fio",
-      "foto": "assets/vonder-parafusadeira-furadeira-com-impacto-a-b.jpg",
-      "visto_em": "2026-12-14",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 14/12/2026."
     },
     {
       "id": "philco-fritadeira-air-fryer-12l-pt-pfr2200p-22",
@@ -245,22 +229,6 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 14/12/2026."
     },
     {
-      "id": "fritadeira-oven-fryer-12l-oster-3-em-1-127v",
-      "titulo": "Fritadeira Oven Fryer 12L Oster 3 em 1-127V",
-      "categoria": "cozinha",
-      "preco": 683.9,
-      "preco_antigo": 1549.0,
-      "desconto": 56,
-      "produto_url": "https://www.amazon.com.br/dp/B0B726S9S3",
-      "link": "https://www.amazon.com.br/dp/B0B726S9S3?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: air fryer",
-      "foto": "assets/fritadeira-oven-fryer-12l-oster-3-em-1-127v.jpg",
-      "visto_em": "2026-12-12",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 12/12/2026."
-    },
-    {
       "id": "kit-6-potes-de-vidro-retangulares-370ml-com-ta",
       "titulo": "Kit 6 Potes de Vidro Retangulares 370ml com Tampa Hermética, Vedação em Silicone e Travas Laterais, para Marmitas, Alime",
       "categoria": "cozinha",
@@ -283,30 +251,14 @@
       "preco": 114.0,
       "preco_antigo": 249.0,
       "desconto": 54,
-      "produto_url": "https://www.amazon.com.br/dp/B0D5HSP346",
-      "link": "https://www.amazon.com.br/dp/B0D5HSP346?tag=achadelo-20",
+      "produto_url": "https://www.amazon.com.br/dp/B0BTYDLTM3",
+      "link": "https://www.amazon.com.br/dp/B0BTYDLTM3?tag=achadelo-20",
       "loja": "Amazon",
       "origem": "busca: fone de ouvido bluetooth",
       "foto": "assets/soundcore-p20i-da-anker-fone-de-ouvido-bluetoo.jpg",
-      "visto_em": "2026-12-14",
+      "visto_em": "2026-12-15",
       "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 14/12/2026."
-    },
-    {
-      "id": "house-organizer-jogo-de-panelas-antiaderente-c",
-      "titulo": "House Organizer Jogo de Panelas Antiaderente com Tampas de Vidro e Utensílios – 10 Peças (Ivory)",
-      "categoria": "cozinha",
-      "preco": 189.98,
-      "preco_antigo": 399.99,
-      "desconto": 53,
-      "produto_url": "https://www.amazon.com.br/dp/B0FZ13M2R2",
-      "link": "https://www.amazon.com.br/dp/B0FZ13M2R2?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: jogo de panelas antiaderente",
-      "foto": "assets/house-organizer-jogo-de-panelas-antiaderente-c.jpg",
-      "visto_em": "2026-12-14",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 14/12/2026."
+      "observacao": "Link de associado do Achadelo. Preço conferido em 15/12/2026."
     },
     {
       "id": "britania-fritadeira-air-fryer-bfr37-revestimen",
@@ -341,36 +293,20 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 13/12/2026."
     },
     {
-      "id": "sparta-maleta-de-ferramentas-kit-com-129-pecas",
-      "titulo": "Sparta Maleta de ferramentas kit com 129 peças",
-      "categoria": "ferramentas",
-      "preco": 67.15,
-      "preco_antigo": 140.45,
-      "desconto": 52,
-      "produto_url": "https://www.amazon.com.br/dp/B076N2S8FV",
-      "link": "https://www.amazon.com.br/dp/B076N2S8FV?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: kit de chaves e ferramentas",
-      "foto": "assets/sparta-maleta-de-ferramentas-kit-com-129-pecas.jpg",
-      "visto_em": "2026-12-12",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 12/12/2026."
-    },
-    {
-      "id": "oikos-jogo-8-panelas-antiaderente-ceramico-em-",
-      "titulo": "Oikos - Jogo 8 Panelas Antiaderente Cerâmico em Alumínio Bege Terrara",
+      "id": "house-organizer-jogo-de-panelas-antiaderente-c",
+      "titulo": "House Organizer Jogo de Panelas Antiaderente com Tampas de Vidro e Utensílios – 10 Peças (Marrom)",
       "categoria": "cozinha",
-      "preco": 317.92,
-      "preco_antigo": 659.9,
-      "desconto": 52,
-      "produto_url": "https://www.amazon.com.br/dp/B0DLY6SLL2",
-      "link": "https://www.amazon.com.br/dp/B0DLY6SLL2?tag=achadelo-20",
+      "preco": 197.19,
+      "preco_antigo": 399.99,
+      "desconto": 51,
+      "produto_url": "https://www.amazon.com.br/dp/B0FQRMD19D",
+      "link": "https://www.amazon.com.br/dp/B0FQRMD19D?tag=achadelo-20",
       "loja": "Amazon",
       "origem": "busca: jogo de panelas antiaderente",
-      "foto": "assets/oikos-jogo-8-panelas-antiaderente-ceramico-em-.jpg",
-      "visto_em": "2026-12-12",
+      "foto": "assets/house-organizer-jogo-de-panelas-antiaderente-c.jpg",
+      "visto_em": "2026-12-15",
       "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 12/12/2026."
+      "observacao": "Link de associado do Achadelo. Preço conferido em 15/12/2026."
     },
     {
       "id": "soundcore-p30i-da-anker-anc-fone-de-ouvido-blu",
@@ -403,38 +339,6 @@
       "visto_em": "2026-12-14",
       "destaque": false,
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 14/12/2026."
-    },
-    {
-      "id": "i2go-headphone-bass-300-bluetooth-microfone-in",
-      "titulo": "I2GO, Headphone Bass 300, Bluetooth, Microfone Integrado, Controle Multimídia, Até 10h de bateria, Tecnologia Dual Conne",
-      "categoria": "eletronicos",
-      "preco": 79.9,
-      "preco_antigo": 149.9,
-      "desconto": 47,
-      "produto_url": "https://www.amazon.com.br/dp/B0C3DMVVVZ",
-      "link": "https://www.amazon.com.br/dp/B0C3DMVVVZ?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: fone de ouvido bluetooth",
-      "foto": "assets/i2go-headphone-bass-300-bluetooth-microfone-in.jpg",
-      "visto_em": "2026-12-12",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 12/12/2026."
-    },
-    {
-      "id": "ou-organizador-multiuso-para-armarios-branco-l",
-      "titulo": "Ou Organizador Multiuso para Armários Branco Linha Level",
-      "categoria": "casa",
-      "preco": 19.99,
-      "preco_antigo": 37.9,
-      "desconto": 47,
-      "produto_url": "https://www.amazon.com.br/dp/B084RCTKWM",
-      "link": "https://www.amazon.com.br/dp/B084RCTKWM?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: organizador de armario",
-      "foto": "assets/ou-organizador-multiuso-para-armarios-branco-l.jpg",
-      "visto_em": "2026-12-12",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 12/12/2026."
     },
     {
       "id": "fone-de-ouvido-sem-fio-jbl-bluetooth-wave-buds",
@@ -517,38 +421,6 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 14/12/2026."
     },
     {
-      "id": "jogo-lencol-casal-4-pecas-100-algodao-400-fios",
-      "titulo": "Jogo Lençol Casal 4 Peças 100% Algodão 400 Fios Toque Macio (Bege)",
-      "categoria": "casa",
-      "preco": 129.75,
-      "preco_antigo": 206.0,
-      "desconto": 37,
-      "produto_url": "https://www.amazon.com.br/dp/B0C1LMR49Z",
-      "link": "https://www.amazon.com.br/dp/B0C1LMR49Z?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: jogo de lençol casal",
-      "foto": "assets/jogo-lencol-casal-4-pecas-100-algodao-400-fios.jpg",
-      "visto_em": "2026-12-12",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 12/12/2026."
-    },
-    {
-      "id": "vonder-parafusadeira-e-furadeira-12-v",
-      "titulo": "Vonder, Parafusadeira e Furadeira 12 V",
-      "categoria": "ferramentas",
-      "preco": 155.44,
-      "preco_antigo": 242.08,
-      "desconto": 36,
-      "produto_url": "https://www.amazon.com.br/dp/B07B2XB9D4",
-      "link": "https://www.amazon.com.br/dp/B07B2XB9D4?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: furadeira sem fio",
-      "foto": "assets/vonder-parafusadeira-e-furadeira-12-v.jpg",
-      "visto_em": "2026-12-12",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 12/12/2026."
-    },
-    {
       "id": "fone-bluetooth-redmi-buds-6-play-xiaomi-preto-",
       "titulo": "Fone Bluetooth Redmi Buds 6 Play Xiaomi, Preto (XM812PRE)",
       "categoria": "eletronicos",
@@ -579,22 +451,6 @@
       "visto_em": "2026-12-14",
       "destaque": false,
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 14/12/2026."
-    },
-    {
-      "id": "mtx-jogo-de-chaves-torx-hexagonais-longas-com-",
-      "titulo": "MTX Jogo de Chaves Torx Hexagonais Longas com Acabamento Acetinado, Kit de Chaves Torx de Alta Precisão",
-      "categoria": "ferramentas",
-      "preco": 15.44,
-      "preco_antigo": 23.37,
-      "desconto": 34,
-      "produto_url": "https://www.amazon.com.br/dp/B07F181K6B",
-      "link": "https://www.amazon.com.br/dp/B07F181K6B?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: kit de chaves e ferramentas",
-      "foto": "assets/mtx-jogo-de-chaves-torx-hexagonais-longas-com-.jpg",
-      "visto_em": "2026-12-12",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 12/12/2026."
     },
     {
       "id": "fone-de-ouvido-bluetooth-5-4-ipx5-a-prova-d-ag",
