@@ -309,6 +309,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 13/12/2026."
     },
     {
+      "id": "sparta-maleta-de-ferramentas-kit-com-129-pecas",
+      "titulo": "Sparta Maleta de ferramentas kit com 129 peças",
+      "categoria": "ferramentas",
+      "preco": 67.15,
+      "preco_antigo": 140.45,
+      "desconto": 52,
+      "produto_url": "https://www.amazon.com.br/dp/B076N2S8FV",
+      "link": "https://www.amazon.com.br/dp/B076N2S8FV?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: kit de chaves e ferramentas",
+      "foto": "assets/sparta-maleta-de-ferramentas-kit-com-129-pecas.jpg",
+      "visto_em": "2026-12-15",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 15/12/2026."
+    },
+    {
       "id": "oikos-jogo-8-panelas-antiaderente-ceramico-em-",
       "titulo": "Oikos - Jogo 8 Panelas Antiaderente Cerâmico em Alumínio Bege Terrara",
       "categoria": "cozinha",
@@ -403,6 +419,22 @@
       "visto_em": "2026-12-14",
       "destaque": false,
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 14/12/2026."
+    },
+    {
+      "id": "jogo-de-panelas-ceramic-life-smart-plus-6-peca",
+      "titulo": "Jogo de Panelas Ceramic Life Smart Plus 6 Peças Vanilla Brinox",
+      "categoria": "cozinha",
+      "preco": 401.85,
+      "preco_antigo": 699.9,
+      "desconto": 43,
+      "produto_url": "https://www.amazon.com.br/dp/B07BMZS1BN",
+      "link": "https://www.amazon.com.br/dp/B07BMZS1BN?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: jogo de panelas antiaderente",
+      "foto": "assets/jogo-de-panelas-ceramic-life-smart-plus-6-peca.jpg",
+      "visto_em": "2026-12-15",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 15/12/2026."
     },
     {
       "id": "fone-de-ouvido-intra-auricular-sem-fio-jbl-wav",
