@@ -1,0 +1,5 @@
+{
+  "ativo": false,
+  "ga4": "",
+  "nota": "Medição do site (Google Analytics 4). Enquanto 'ativo' for false, medicao.js não carrega nada — nenhum script externo, nenhum cookie. Para ligar: crie o fluxo de dados web no Google Analytics (Administrar > Fluxos de dados > Web, URL achadelo.com.br), copie o ID G-XXXXXXX e cole em 'ga4'; depois mude 'ativo' para true e publique."
+}
