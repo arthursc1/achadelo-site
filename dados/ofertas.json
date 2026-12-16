@@ -357,6 +357,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 15/12/2026."
     },
     {
+      "id": "fone-de-ouvido-sem-fio-jbl-bluetooth-wave-buds",
+      "titulo": "Fone de Ouvido Sem Fio, JBL, Bluetooth, Wave Buds 2, Intra Auricular, Sem Fio, Resistente À Água e Poeira - Preto",
+      "categoria": "eletronicos",
+      "preco": 235.0,
+      "preco_antigo": 466.66,
+      "desconto": 50,
+      "produto_url": "https://www.amazon.com.br/dp/B0DHL63KWK",
+      "link": "https://www.amazon.com.br/dp/B0DHL63KWK?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: fone de ouvido bluetooth",
+      "foto": "assets/fone-de-ouvido-sem-fio-jbl-bluetooth-wave-buds.jpg",
+      "visto_em": "2026-12-16",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 16/12/2026."
+    },
+    {
       "id": "wap-parafusadeira-e-furadeira-com-impacto-a-ba",
       "titulo": "WAP Parafusadeira e Furadeira com Impacto à Bateria 3/8\" 21V K21-ID01, com Maleta Organizadora, Torque 21 Níveis, Bivolt",
       "categoria": "ferramentas",
