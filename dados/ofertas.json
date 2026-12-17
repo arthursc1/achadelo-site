@@ -469,22 +469,6 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 15/12/2026."
     },
     {
-      "id": "acrimet-organizador-modular-de-gavetas-transpa",
-      "titulo": "Acrimet Organizador Modular de Gavetas Transparente, Kit com 10 Potes",
-      "categoria": "casa",
-      "preco": 44.9,
-      "preco_antigo": 82.62,
-      "desconto": 46,
-      "produto_url": "https://www.amazon.com.br/dp/B0CPTD7WH3",
-      "link": "https://www.amazon.com.br/dp/B0CPTD7WH3?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: organizador de armario",
-      "foto": "assets/acrimet-organizador-modular-de-gavetas-transpa.jpg",
-      "visto_em": "2026-12-17",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 17/12/2026."
-    },
-    {
       "id": "fone-de-ouvido-bluetooth-5-4-ipx5-a-prova-d-ag",
       "titulo": "Fone de Ouvido Bluetooth 5.4, IPX5 à Prova D'Água, 45h de Bateria, Com Microfone Embutido. Design Esportivo Ergonômico I",
       "categoria": "eletronicos",
@@ -549,6 +533,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 17/12/2026."
     },
     {
+      "id": "smartwatch-1-28-hd-bluetooth-com-120-modos-esp",
+      "titulo": "Smartwatch 1,28\" HD Bluetooth com 120+ Modos Esportivos com 2 Pulseiras",
+      "categoria": "eletronicos",
+      "preco": 75.99,
+      "preco_antigo": 128.99,
+      "desconto": 41,
+      "produto_url": "https://www.amazon.com.br/dp/B0H9DGXZJK",
+      "link": "https://www.amazon.com.br/dp/B0H9DGXZJK?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: smartwatch",
+      "foto": "assets/smartwatch-1-28-hd-bluetooth-com-120-modos-esp.jpg",
+      "visto_em": "2026-12-17",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 17/12/2026."
+    },
+    {
       "id": "jogo-de-soquete-kit-com-46-pecas-ferramentas-c",
       "titulo": "Jogo de Soquete Kit com 46 peças Ferramentas Chave Catraca Conjunto de Soquetes Métricos Sextavadas Chave Allen Torx e B",
       "categoria": "ferramentas",
@@ -563,6 +563,22 @@
       "visto_em": "2026-12-15",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 15/12/2026."
+    },
+    {
+      "id": "stels-jogo-de-ferramentas-57-pecas-1-4-aco-cro",
+      "titulo": "Stels Jogo de Ferramentas 57 Peças 1/4\" - Aço Cromo Vanádio - Catraca 72 Dentes + Acessórios - Caixa Plástica Resistente",
+      "categoria": "ferramentas",
+      "preco": 182.9,
+      "preco_antigo": 292.05,
+      "desconto": 37,
+      "produto_url": "https://www.amazon.com.br/dp/B07V9WV6M2",
+      "link": "https://www.amazon.com.br/dp/B07V9WV6M2?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: kit de chaves e ferramentas",
+      "foto": "assets/stels-jogo-de-ferramentas-57-pecas-1-4-aco-cro.jpg",
+      "visto_em": "2026-12-17",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 17/12/2026."
     },
     {
       "id": "smartwatch-huawei-band-10-caixa-de-polimeros-d",
@@ -611,6 +627,22 @@
       "visto_em": "2026-12-17",
       "destaque": false,
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 17/12/2026."
+    },
+    {
+      "id": "acrimet-organizador-modular-de-gavetas-transpa",
+      "titulo": "Acrimet Organizador Modular de Gavetas Transparente, Kit com 4 Potes",
+      "categoria": "casa",
+      "preco": 29.0,
+      "preco_antigo": 44.99,
+      "desconto": 36,
+      "produto_url": "https://www.amazon.com.br/dp/B0947B49P7",
+      "link": "https://www.amazon.com.br/dp/B0947B49P7?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: organizador de armario",
+      "foto": "assets/acrimet-organizador-modular-de-gavetas-transpa.jpg",
+      "visto_em": "2026-12-17",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 17/12/2026."
     },
     {
       "id": "fones-bluetooth-5-3-com-42h-de-bateria-graves-",
