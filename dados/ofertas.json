@@ -277,6 +277,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 16/12/2026."
     },
     {
+      "id": "kit-jogo-de-ferramentas-46-pecas-com-catraca-e",
+      "titulo": "Kit Jogo de Ferramentas 46 Peças com Catraca e Soquetes em Aço Resistente",
+      "categoria": "ferramentas",
+      "preco": 27.99,
+      "preco_antigo": 59.99,
+      "desconto": 53,
+      "produto_url": "https://www.amazon.com.br/dp/B0GNWNZPD3",
+      "link": "https://www.amazon.com.br/dp/B0GNWNZPD3?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: kit de chaves e ferramentas",
+      "foto": "assets/kit-jogo-de-ferramentas-46-pecas-com-catraca-e.jpg",
+      "visto_em": "2026-12-17",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 17/12/2026."
+    },
+    {
       "id": "jogo-de-panelas-rochedo-expert-chocolate-5-pec",
       "titulo": "Jogo de Panelas Rochedo Expert Chocolate 5 peças",
       "categoria": "cozinha",
