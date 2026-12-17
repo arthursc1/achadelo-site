@@ -245,6 +245,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 16/12/2026."
     },
     {
+      "id": "parafusadeira-e-furadeira-de-impacto-wap-k21-i",
+      "titulo": "Parafusadeira e Furadeira de Impacto WAP K21 ID02, 21V, 45 Nm",
+      "categoria": "ferramentas",
+      "preco": 193.03,
+      "preco_antigo": 449.9,
+      "desconto": 57,
+      "produto_url": "https://www.amazon.com.br/dp/B0DQLSG6YK",
+      "link": "https://www.amazon.com.br/dp/B0DQLSG6YK?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: furadeira sem fio",
+      "foto": "assets/parafusadeira-e-furadeira-de-impacto-wap-k21-i.jpg",
+      "visto_em": "2026-12-17",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 17/12/2026."
+    },
+    {
       "id": "soundcore-p20i-da-anker-fone-de-ouvido-bluetoo",
       "titulo": "soundcore P20i da Anker, Fone de Ouvido Bluetooth 5.3 Sem Fio, 2 Mics IA",
       "categoria": "eletronicos",
