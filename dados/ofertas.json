@@ -53,6 +53,22 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 16/12/2026."
     },
     {
+      "id": "fritadeira-diamondtech-oster-6l-com-visor-tran",
+      "titulo": "Fritadeira DiamondTech Oster 6L com Visor Transparente - 220V",
+      "categoria": "cozinha",
+      "preco": 353.87,
+      "preco_antigo": 999.0,
+      "desconto": 65,
+      "produto_url": "https://www.amazon.com.br/dp/B0DKY6272P",
+      "link": "https://www.amazon.com.br/dp/B0DKY6272P?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: air fryer",
+      "foto": "assets/fritadeira-diamondtech-oster-6l-com-visor-tran.jpg",
+      "visto_em": "2026-12-17",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 17/12/2026."
+    },
+    {
       "id": "philco-fritadeira-air-fryer-12l-pt-pfr2200p-22",
       "titulo": "Philco Fritadeira Air Fryer 12L Pt PFR2200P 220V",
       "categoria": "cozinha",
@@ -485,6 +501,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 15/12/2026."
     },
     {
+      "id": "jbl-tune-530bt-fone-bluetooth-over-ear-sem-fio",
+      "titulo": "JBL Tune 530BT Fone Bluetooth Over-Ear Sem Fio Bege",
+      "categoria": "eletronicos",
+      "preco": 175.0,
+      "preco_antigo": 299.0,
+      "desconto": 41,
+      "produto_url": "https://www.amazon.com.br/dp/B0GM19N68Z",
+      "link": "https://www.amazon.com.br/dp/B0GM19N68Z?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: fone de ouvido bluetooth",
+      "foto": "assets/jbl-tune-530bt-fone-bluetooth-over-ear-sem-fio.jpg",
+      "visto_em": "2026-12-17",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 17/12/2026."
+    },
+    {
       "id": "jogo-de-soquete-kit-com-46-pecas-ferramentas-c",
       "titulo": "Jogo de Soquete Kit com 46 peças Ferramentas Chave Catraca Conjunto de Soquetes Métricos Sextavadas Chave Allen Torx e B",
       "categoria": "ferramentas",
@@ -499,6 +531,22 @@
       "visto_em": "2026-12-15",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 15/12/2026."
+    },
+    {
+      "id": "kit-de-ferramentas-em-maleta-sparta-165-pecas",
+      "titulo": "Kit de Ferramentas em Maleta Sparta, 165 Peças",
+      "categoria": "ferramentas",
+      "preco": 101.3,
+      "preco_antigo": 165.0,
+      "desconto": 39,
+      "produto_url": "https://www.amazon.com.br/dp/B0BBJPCMQM",
+      "link": "https://www.amazon.com.br/dp/B0BBJPCMQM?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: kit de chaves e ferramentas",
+      "foto": "assets/kit-de-ferramentas-em-maleta-sparta-165-pecas.jpg",
+      "visto_em": "2026-12-17",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 17/12/2026."
     },
     {
       "id": "fone-bluetooth-redmi-buds-6-play-xiaomi-preto-",
@@ -547,22 +595,6 @@
       "visto_em": "2026-12-15",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 15/12/2026."
-    },
-    {
-      "id": "jbl-tune-530bt-fone-bluetooth-over-ear-sem-fio",
-      "titulo": "JBL Tune 530BT Fone Bluetooth Over-Ear Sem Fio Preto",
-      "categoria": "eletronicos",
-      "preco": 189.9,
-      "preco_antigo": 299.0,
-      "desconto": 36,
-      "produto_url": "https://www.amazon.com.br/dp/B0GM1LSHQF",
-      "link": "https://www.amazon.com.br/dp/B0GM1LSHQF?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: fone de ouvido bluetooth",
-      "foto": "assets/jbl-tune-530bt-fone-bluetooth-over-ear-sem-fio.jpg",
-      "visto_em": "2026-12-17",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 17/12/2026."
     },
     {
       "id": "acrimet-organizador-modular-de-gavetas-transpa",
