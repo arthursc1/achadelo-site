@@ -53,22 +53,6 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 18/12/2026."
     },
     {
-      "id": "fritadeira-diamondtech-oster-6l-com-visor-tran",
-      "titulo": "Fritadeira DiamondTech Oster 6L com Visor Transparente - 220V",
-      "categoria": "cozinha",
-      "preco": 353.87,
-      "preco_antigo": 999.0,
-      "desconto": 65,
-      "produto_url": "https://www.amazon.com.br/dp/B0DKY6272P",
-      "link": "https://www.amazon.com.br/dp/B0DKY6272P?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: air fryer",
-      "foto": "assets/fritadeira-diamondtech-oster-6l-com-visor-tran.jpg",
-      "visto_em": "2026-12-18",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 18/12/2026."
-    },
-    {
       "id": "philco-fritadeira-air-fryer-12l-pt-pfr2200p-22",
       "titulo": "Philco Fritadeira Air Fryer 12L Pt PFR2200P 220V",
       "categoria": "cozinha",
@@ -144,6 +128,22 @@
       "loja": "Amazon",
       "origem": "busca: furadeira sem fio",
       "foto": "assets/vonder-parafusadeira-furadeira-com-impacto-a-b.jpg",
+      "visto_em": "2026-12-18",
+      "destaque": false,
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 18/12/2026."
+    },
+    {
+      "id": "fritadeira-diamondtech-oster-6l-com-visor-tran",
+      "titulo": "Fritadeira DiamondTech Oster 6L com Visor Transparente - 220V",
+      "categoria": "cozinha",
+      "preco": 380.0,
+      "preco_antigo": 999.0,
+      "desconto": 62,
+      "produto_url": "https://www.amazon.com.br/dp/B0DKY6272P",
+      "link": "https://www.amazon.com.br/dp/B0DKY6272P?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: air fryer",
+      "foto": "assets/fritadeira-diamondtech-oster-6l-com-visor-tran.jpg",
       "visto_em": "2026-12-18",
       "destaque": false,
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 18/12/2026."
