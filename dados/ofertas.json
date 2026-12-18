@@ -181,6 +181,22 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 16/12/2026."
     },
     {
+      "id": "jogo-lencol-casal-3-pecas-400-fios-100-algodao",
+      "titulo": "Jogo Lençol Casal 3 Peças 400 Fios 100% Algodão Premium (Bege)",
+      "categoria": "casa",
+      "preco": 53.19,
+      "preco_antigo": 129.0,
+      "desconto": 59,
+      "produto_url": "https://www.amazon.com.br/dp/B0C1LL2LYW",
+      "link": "https://www.amazon.com.br/dp/B0C1LL2LYW?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: jogo de lençol casal",
+      "foto": "assets/jogo-lencol-casal-3-pecas-400-fios-100-algodao.jpg",
+      "visto_em": "2026-12-18",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 18/12/2026."
+    },
+    {
       "id": "vonder-parafusadeira-furadeira-a-bateria-pfv-2",
       "titulo": "Vonder, Parafusadeira/Furadeira a Bateria PFV 238, 20V, Bivolt, Velocidade Variável, com Maleta e Acessórios, Amarelo",
       "categoria": "ferramentas",
@@ -192,22 +208,6 @@
       "loja": "Amazon",
       "origem": "busca: furadeira sem fio",
       "foto": "assets/vonder-parafusadeira-furadeira-a-bateria-pfv-2.jpg",
-      "visto_em": "2026-12-16",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 16/12/2026."
-    },
-    {
-      "id": "jogo-lencol-casal-3-pecas-400-fios-100-algodao",
-      "titulo": "Jogo Lençol Casal 3 Peças 400 Fios 100% Algodão Premium (Palha)",
-      "categoria": "casa",
-      "preco": 52.34,
-      "preco_antigo": 129.0,
-      "desconto": 59,
-      "produto_url": "https://www.amazon.com.br/dp/B0C1LLWBVS",
-      "link": "https://www.amazon.com.br/dp/B0C1LLWBVS?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: jogo de lençol casal",
-      "foto": "assets/jogo-lencol-casal-3-pecas-400-fios-100-algodao.jpg",
       "visto_em": "2026-12-16",
       "destaque": false,
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 16/12/2026."
@@ -451,6 +451,22 @@
       "visto_em": "2026-12-17",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 17/12/2026."
+    },
+    {
+      "id": "jogo-de-soquete-kit-com-46-pecas-ferramentas-c",
+      "titulo": "Jogo de Soquete Kit com 46 peças Ferramentas Chave Catraca Conjunto de Soquetes Métricos Sextavadas Chave Allen Torx e B",
+      "categoria": "ferramentas",
+      "preco": 29.9,
+      "preco_antigo": 49.9,
+      "desconto": 40,
+      "produto_url": "https://www.amazon.com.br/dp/B0FKKS1PFG",
+      "link": "https://www.amazon.com.br/dp/B0FKKS1PFG?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: kit de chaves e ferramentas",
+      "foto": "assets/jogo-de-soquete-kit-com-46-pecas-ferramentas-c.jpg",
+      "visto_em": "2026-12-18",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 18/12/2026."
     },
     {
       "id": "stels-jogo-de-ferramentas-57-pecas-1-4-aco-cro",
