@@ -213,6 +213,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 17/12/2026."
     },
     {
+      "id": "jogo-de-panelas-rochedo-expert-chocolate-5-pec",
+      "titulo": "Jogo de Panelas Rochedo Expert Chocolate 5 peças",
+      "categoria": "cozinha",
+      "preco": 299.0,
+      "preco_antigo": 629.99,
+      "desconto": 53,
+      "produto_url": "https://www.amazon.com.br/dp/B0DKG6MCGF",
+      "link": "https://www.amazon.com.br/dp/B0DKG6MCGF?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: jogo de panelas antiaderente",
+      "foto": "assets/jogo-de-panelas-rochedo-expert-chocolate-5-pec.jpg",
+      "visto_em": "2026-12-19",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 19/12/2026."
+    },
+    {
       "id": "kit-jogo-de-ferramentas-46-pecas-com-catraca-e",
       "titulo": "Kit Jogo de Ferramentas 46 Peças com Catraca e Soquetes em Aço Resistente",
       "categoria": "ferramentas",
@@ -243,6 +259,22 @@
       "visto_em": "2026-12-18",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 18/12/2026."
+    },
+    {
+      "id": "wap-parafusadeira-e-furadeira-com-impacto-a-ba",
+      "titulo": "WAP Parafusadeira e Furadeira com Impacto à Bateria 3/8\" 21V K21-ID01, com Maleta Organizadora, Torque 21 Níveis, Bivolt",
+      "categoria": "ferramentas",
+      "preco": 219.0,
+      "preco_antigo": 449.9,
+      "desconto": 51,
+      "produto_url": "https://www.amazon.com.br/dp/B0CLF2RGNL",
+      "link": "https://www.amazon.com.br/dp/B0CLF2RGNL?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: furadeira sem fio",
+      "foto": "assets/wap-parafusadeira-e-furadeira-com-impacto-a-ba.jpg",
+      "visto_em": "2026-12-19",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 19/12/2026."
     },
     {
       "id": "house-organizer-jogo-de-panelas-antiaderente-c",
@@ -421,19 +453,19 @@
     },
     {
       "id": "jbl-tune-530bt-fone-bluetooth-over-ear-sem-fio",
-      "titulo": "JBL Tune 530BT Fone Bluetooth Over-Ear Sem Fio Preto",
+      "titulo": "JBL Tune 530BT Fone Bluetooth Over-Ear Sem Fio Bege",
       "categoria": "eletronicos",
       "preco": 189.9,
       "preco_antigo": 299.0,
       "desconto": 36,
-      "produto_url": "https://www.amazon.com.br/dp/B0GM1LSHQF",
-      "link": "https://www.amazon.com.br/dp/B0GM1LSHQF?tag=achadelo-20",
+      "produto_url": "https://www.amazon.com.br/dp/B0GM19N68Z",
+      "link": "https://www.amazon.com.br/dp/B0GM19N68Z?tag=achadelo-20",
       "loja": "Amazon",
       "origem": "busca: fone de ouvido bluetooth",
       "foto": "assets/jbl-tune-530bt-fone-bluetooth-over-ear-sem-fio.jpg",
-      "visto_em": "2026-12-18",
+      "visto_em": "2026-12-19",
       "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 18/12/2026."
+      "observacao": "Link de associado do Achadelo. Preço conferido em 19/12/2026."
     },
     {
       "id": "acrimet-organizador-modular-de-gavetas-transpa",
