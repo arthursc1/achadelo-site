@@ -1,13 +1,13 @@
 {
   "dia": "2026-12-19",
-  "atualizado": "2026-12-19T17:37:41-03:00",
+  "atualizado": "2026-12-19T19:44:49-03:00",
   "cupons": [
     {
       "codigo": "POUPAAGORA15",
       "desconto": "15% OFF",
       "loja": "Mercado Livre",
       "condicao": "15% OFF, limitado a R$ 500",
-      "hora": "17:30"
+      "hora": "19:30"
     },
     {
       "codigo": "SAMSUNG10OFF",
@@ -21,56 +21,56 @@
       "desconto": "20% OFF",
       "loja": "Amazon",
       "condicao": "20% OFF em itens expirando",
-      "hora": "17:30"
+      "hora": "19:30"
     },
     {
       "codigo": "INFLU100",
       "desconto": "R$ 100 OFF",
       "loja": "Magalu",
       "condicao": "R$ 100 OFF em R$ 1000",
-      "hora": "17:30"
+      "hora": "19:30"
     },
     {
       "codigo": "INFLU200",
       "desconto": "R$ 200 OFF",
       "loja": "Magalu",
       "condicao": "R$ 200 OFF em R$ 2000",
-      "hora": "17:30"
+      "hora": "19:30"
     },
     {
       "codigo": "SAUDADE30",
       "desconto": "R$ 30 OFF",
       "loja": "Magalu",
       "condicao": "R$ 30 OFF em R$ 99",
-      "hora": "17:30"
+      "hora": "19:30"
     },
     {
       "codigo": "TUDO30",
       "desconto": "30% OFF",
       "loja": "C&A",
       "condicao": "30% OFF sem mínimo",
-      "hora": "17:30"
+      "hora": "19:30"
     },
     {
       "codigo": "APP30",
       "desconto": "R$ 30 OFF",
       "loja": "OLX",
       "condicao": "R$ 30 OFF em R$ 300",
-      "hora": "17:30"
+      "hora": "19:30"
     },
     {
       "codigo": "OFERTAO30",
       "desconto": "R$ 30 OFF",
       "loja": "OLX",
       "condicao": "R$ 30 OFF em R$ 300",
-      "hora": "17:30"
+      "hora": "19:30"
     },
     {
       "codigo": "VEM30",
       "desconto": "R$ 30 OFF",
       "loja": "OLX",
       "condicao": "R$ 30 OFF em R$ 300",
-      "hora": "17:30"
+      "hora": "19:30"
     },
     {
       "codigo": "APROVEITA13",
@@ -84,7 +84,7 @@
       "desconto": "R$30 OFF",
       "loja": "Pague Menos",
       "condicao": "R$30 OFF em R$230",
-      "hora": "17:30"
+      "hora": "19:30"
     },
     {
       "codigo": "UBER15",

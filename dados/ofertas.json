@@ -644,6 +644,22 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 19/12/2026."
     },
     {
+      "id": "black-decker-parafusadeira-e-furadeira-de-impa",
+      "titulo": "BLACK+DECKER Parafusadeira e Furadeira de Impacto 10mm 12V BCD712VHD com 17 Acessórios",
+      "categoria": "ferramentas",
+      "preco": 199.0,
+      "preco_antigo": 259.0,
+      "desconto": 23,
+      "produto_url": "https://www.amazon.com.br/dp/B0G1ZP98WR",
+      "link": "https://www.amazon.com.br/dp/B0G1ZP98WR?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: furadeira sem fio",
+      "foto": "assets/black-decker-parafusadeira-e-furadeira-de-impa.jpg",
+      "visto_em": "2026-12-19",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 19/12/2026."
+    },
+    {
       "id": "wap-airfryer-ovenwaod4-11-litros-touch-fritade",
       "titulo": "WAP Airfryer OvenWAOD4 11 Litros Touch Fritadeira Forno 10 Receitas",
       "categoria": "cozinha",
