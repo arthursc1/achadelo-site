@@ -32,25 +32,57 @@
       "loja": "Amazon",
       "origem": "busca: furadeira sem fio",
       "foto": "assets/wap-parafusadeira-e-furadeira-de-impacto-wf-12.jpg",
-      "visto_em": "2026-12-18",
+      "visto_em": "2026-12-19",
       "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 18/12/2026."
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 19/12/2026."
+    },
+    {
+      "id": "fritadeira-diamondtech-oster-6l-com-visor-tran",
+      "titulo": "Fritadeira DiamondTech Oster 6L com Visor Transparente - 220V",
+      "categoria": "cozinha",
+      "preco": 299.99,
+      "preco_antigo": 999.0,
+      "desconto": 70,
+      "produto_url": "https://www.amazon.com.br/dp/B0DKY6272P",
+      "link": "https://www.amazon.com.br/dp/B0DKY6272P?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: air fryer",
+      "foto": "assets/fritadeira-diamondtech-oster-6l-com-visor-tran.jpg",
+      "visto_em": "2026-12-19",
+      "destaque": false,
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 19/12/2026."
+    },
+    {
+      "id": "smartwatch-samsung-galaxy-fit3-display-1-6-gra",
+      "titulo": "Smartwatch Samsung Galaxy Fit3 Display 1.6\" Grafite",
+      "categoria": "eletronicos",
+      "preco": 188.1,
+      "preco_antigo": 549.0,
+      "desconto": 66,
+      "produto_url": "https://www.amazon.com.br/dp/B0CVCLGV1W",
+      "link": "https://www.amazon.com.br/dp/B0CVCLGV1W?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: smartwatch",
+      "foto": "assets/smartwatch-samsung-galaxy-fit3-display-1-6-gra.jpg",
+      "visto_em": "2026-12-19",
+      "destaque": false,
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 19/12/2026."
     },
     {
       "id": "mondial-fritadeira-air-fryer-forno-oven-12l-pr",
       "titulo": "MONDIAL Fritadeira Air Fryer Forno Oven 12L, Preto/Inox, 2000W, 220V - AFON-12L-BI",
       "categoria": "cozinha",
-      "preco": 499.0,
+      "preco": 509.9,
       "preco_antigo": 1459.9,
-      "desconto": 66,
+      "desconto": 65,
       "produto_url": "https://www.amazon.com.br/dp/B0BZJDB39Z",
       "link": "https://www.amazon.com.br/dp/B0BZJDB39Z?tag=achadelo-20",
       "loja": "Amazon",
       "origem": "busca: air fryer",
       "foto": "assets/mondial-fritadeira-air-fryer-forno-oven-12l-pr.jpg",
-      "visto_em": "2026-12-18",
+      "visto_em": "2026-12-19",
       "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 18/12/2026."
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 19/12/2026."
     },
     {
       "id": "philco-fritadeira-air-fryer-12l-pt-pfr2200p-22",
@@ -64,25 +96,9 @@
       "loja": "Amazon",
       "origem": "busca: air fryer",
       "foto": "assets/philco-fritadeira-air-fryer-12l-pt-pfr2200p-22.jpg",
-      "visto_em": "2026-12-18",
+      "visto_em": "2026-12-19",
       "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 18/12/2026."
-    },
-    {
-      "id": "smartwatch-samsung-galaxy-fit3-display-1-6-gra",
-      "titulo": "Smartwatch Samsung Galaxy Fit3 Display 1.6\" Grafite",
-      "categoria": "eletronicos",
-      "preco": 191.9,
-      "preco_antigo": 549.0,
-      "desconto": 65,
-      "produto_url": "https://www.amazon.com.br/dp/B0CVCLGV1W",
-      "link": "https://www.amazon.com.br/dp/B0CVCLGV1W?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: smartwatch",
-      "foto": "assets/smartwatch-samsung-galaxy-fit3-display-1-6-gra.jpg",
-      "visto_em": "2026-12-18",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 18/12/2026."
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 19/12/2026."
     },
     {
       "id": "smartwatch-samsung-galaxy-fit3-display-1-6-pra",
@@ -112,9 +128,9 @@
       "loja": "Amazon",
       "origem": "busca: smartwatch",
       "foto": "assets/smartwatch-samsung-galaxy-fit3-display-1-6-ros.jpg",
-      "visto_em": "2026-12-18",
+      "visto_em": "2026-12-19",
       "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 18/12/2026."
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 19/12/2026."
     },
     {
       "id": "vonder-parafusadeira-furadeira-com-impacto-a-b",
@@ -128,25 +144,9 @@
       "loja": "Amazon",
       "origem": "busca: furadeira sem fio",
       "foto": "assets/vonder-parafusadeira-furadeira-com-impacto-a-b.jpg",
-      "visto_em": "2026-12-18",
+      "visto_em": "2026-12-19",
       "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 18/12/2026."
-    },
-    {
-      "id": "fritadeira-diamondtech-oster-6l-com-visor-tran",
-      "titulo": "Fritadeira DiamondTech Oster 6L com Visor Transparente - 220V",
-      "categoria": "cozinha",
-      "preco": 380.0,
-      "preco_antigo": 999.0,
-      "desconto": 62,
-      "produto_url": "https://www.amazon.com.br/dp/B0DKY6272P",
-      "link": "https://www.amazon.com.br/dp/B0DKY6272P?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: air fryer",
-      "foto": "assets/fritadeira-diamondtech-oster-6l-com-visor-tran.jpg",
-      "visto_em": "2026-12-18",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 18/12/2026."
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 19/12/2026."
     },
     {
       "id": "jogo-de-cama-casal-percal-400-fios-ponto-palit",
@@ -160,9 +160,9 @@
       "loja": "Amazon",
       "origem": "busca: jogo de lençol casal",
       "foto": "assets/jogo-de-cama-casal-percal-400-fios-ponto-palit.jpg",
-      "visto_em": "2026-12-18",
+      "visto_em": "2026-12-19",
       "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 18/12/2026."
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 19/12/2026."
     },
     {
       "id": "vonder-parafusadeira-furadeira-a-bateria-pfv-2",
@@ -176,9 +176,9 @@
       "loja": "Amazon",
       "origem": "busca: furadeira sem fio",
       "foto": "assets/vonder-parafusadeira-furadeira-a-bateria-pfv-2.jpg",
-      "visto_em": "2026-12-18",
+      "visto_em": "2026-12-19",
       "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 18/12/2026."
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 19/12/2026."
     },
     {
       "id": "samsung-galaxy-watch8-smartwatch-40mm-bt-galax",
@@ -309,6 +309,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 19/12/2026."
     },
     {
+      "id": "fone-de-ouvido-sem-fio-jbl-bluetooth-wave-buds",
+      "titulo": "Fone de Ouvido Sem Fio, JBL, Bluetooth, Wave Buds 2, Intra Auricular, Sem Fio, Resistente À Água e Poeira - Preto",
+      "categoria": "eletronicos",
+      "preco": 235.0,
+      "preco_antigo": 466.66,
+      "desconto": 50,
+      "produto_url": "https://www.amazon.com.br/dp/B0DHL63KWK",
+      "link": "https://www.amazon.com.br/dp/B0DHL63KWK?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: fone de ouvido bluetooth",
+      "foto": "assets/fone-de-ouvido-sem-fio-jbl-bluetooth-wave-buds.jpg",
+      "visto_em": "2026-12-19",
+      "destaque": false,
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 19/12/2026."
+    },
+    {
       "id": "kit-46-chave-catraca-jogo-de-soquetes-allen-to",
       "titulo": "Kit 46 Chave Catraca Jogo De Soquetes Allen Torx Ferramentas catraca soquete de 1/4 barra de extensão",
       "categoria": "ferramentas",
@@ -373,22 +389,6 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 18/12/2026."
     },
     {
-      "id": "fone-de-ouvido-sem-fio-jbl-bluetooth-wave-buds",
-      "titulo": "Fone de Ouvido Sem Fio, JBL, Bluetooth, Wave Buds 2, Intra Auricular, Sem Fio, Resistente À Água e Poeira - Preto",
-      "categoria": "eletronicos",
-      "preco": 260.3,
-      "preco_antigo": 466.66,
-      "desconto": 44,
-      "produto_url": "https://www.amazon.com.br/dp/B0DHL63KWK",
-      "link": "https://www.amazon.com.br/dp/B0DHL63KWK?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: fone de ouvido bluetooth",
-      "foto": "assets/fone-de-ouvido-sem-fio-jbl-bluetooth-wave-buds.jpg",
-      "visto_em": "2026-12-18",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 18/12/2026."
-    },
-    {
       "id": "soundcore-p20i-da-anker-fone-de-ouvido-bluetoo",
       "titulo": "soundcore P20i da Anker, Fone de Ouvido Bluetooth 5.3 Sem Fio, 2 Mics IA",
       "categoria": "eletronicos",
@@ -420,22 +420,6 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 18/12/2026."
     },
     {
-      "id": "smartwatch-1-28-hd-bluetooth-com-120-modos-esp",
-      "titulo": "Smartwatch 1,28\" HD Bluetooth com 120+ Modos Esportivos com 2 Pulseiras",
-      "categoria": "eletronicos",
-      "preco": 75.99,
-      "preco_antigo": 128.99,
-      "desconto": 41,
-      "produto_url": "https://www.amazon.com.br/dp/B0H9DGXZJK",
-      "link": "https://www.amazon.com.br/dp/B0H9DGXZJK?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: smartwatch",
-      "foto": "assets/smartwatch-1-28-hd-bluetooth-com-120-modos-esp.jpg",
-      "visto_em": "2026-12-17",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 17/12/2026."
-    },
-    {
       "id": "jogo-de-soquete-kit-com-46-pecas-ferramentas-c",
       "titulo": "Jogo de Soquete Kit com 46 peças Ferramentas Chave Catraca Conjunto de Soquetes Métricos Sextavadas Chave Allen Torx e B",
       "categoria": "ferramentas",
@@ -450,6 +434,22 @@
       "visto_em": "2026-12-18",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 18/12/2026."
+    },
+    {
+      "id": "kit-de-ferramentas-em-maleta-sparta-165-pecas",
+      "titulo": "Kit de Ferramentas em Maleta Sparta, 165 Peças",
+      "categoria": "ferramentas",
+      "preco": 101.3,
+      "preco_antigo": 165.0,
+      "desconto": 39,
+      "produto_url": "https://www.amazon.com.br/dp/B0BBJPCMQM",
+      "link": "https://www.amazon.com.br/dp/B0BBJPCMQM?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: kit de chaves e ferramentas",
+      "foto": "assets/kit-de-ferramentas-em-maleta-sparta-165-pecas.jpg",
+      "visto_em": "2026-12-19",
+      "destaque": false,
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 19/12/2026."
     },
     {
       "id": "stels-jogo-de-ferramentas-57-pecas-1-4-aco-cro",
@@ -580,22 +580,6 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 17/12/2026."
     },
     {
-      "id": "kit-de-ferramentas-em-maleta-sparta-165-pecas",
-      "titulo": "Kit de Ferramentas em Maleta Sparta, 165 Peças",
-      "categoria": "ferramentas",
-      "preco": 121.65,
-      "preco_antigo": 165.0,
-      "desconto": 26,
-      "produto_url": "https://www.amazon.com.br/dp/B0BBJPCMQM",
-      "link": "https://www.amazon.com.br/dp/B0BBJPCMQM?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: kit de chaves e ferramentas",
-      "foto": "assets/kit-de-ferramentas-em-maleta-sparta-165-pecas.jpg",
-      "visto_em": "2026-12-17",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 17/12/2026."
-    },
-    {
       "id": "eda-chave-de-fenda-jogo-com-5-pecas-excellent",
       "titulo": "EDA Chave De Fenda Jogo Com 5 Peças Excellent",
       "categoria": "ferramentas",
@@ -607,25 +591,25 @@
       "loja": "Amazon",
       "origem": "busca: kit de chaves e ferramentas",
       "foto": "assets/eda-chave-de-fenda-jogo-com-5-pecas-excellent.jpg",
-      "visto_em": "2026-12-18",
+      "visto_em": "2026-12-19",
       "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 18/12/2026."
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 19/12/2026."
     },
     {
       "id": "wap-airfryer-ovenwaod4-11-litros-touch-fritade",
       "titulo": "WAP Airfryer OvenWAOD4 11 Litros Touch Fritadeira Forno 10 Receitas",
       "categoria": "cozinha",
-      "preco": 422.9,
+      "preco": 469.89,
       "preco_antigo": 549.9,
-      "desconto": 23,
+      "desconto": 15,
       "produto_url": "https://www.amazon.com.br/dp/B0H911DZFL",
       "link": "https://www.amazon.com.br/dp/B0H911DZFL?tag=achadelo-20",
       "loja": "Amazon",
       "origem": "busca: air fryer",
       "foto": "assets/wap-airfryer-ovenwaod4-11-litros-touch-fritade.jpg",
-      "visto_em": "2026-12-17",
+      "visto_em": "2026-12-19",
       "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 17/12/2026."
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 19/12/2026."
     }
   ]
 }
