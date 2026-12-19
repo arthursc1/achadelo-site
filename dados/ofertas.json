@@ -245,6 +245,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 19/12/2026."
     },
     {
+      "id": "britania-fritadeira-air-fryer-bfr37-revestimen",
+      "titulo": "Britânia Fritadeira Air Fryer BFR37 Revestimento Dura Mais 4,2L 1500W 127V 4 litros",
+      "categoria": "cozinha",
+      "preco": 184.71,
+      "preco_antigo": 405.82,
+      "desconto": 54,
+      "produto_url": "https://www.amazon.com.br/dp/B0CQKK5V35",
+      "link": "https://www.amazon.com.br/dp/B0CQKK5V35?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: air fryer",
+      "foto": "assets/britania-fritadeira-air-fryer-bfr37-revestimen.jpg",
+      "visto_em": "2026-12-19",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 19/12/2026."
+    },
+    {
       "id": "jogo-de-panelas-rochedo-expert-chocolate-5-pec",
       "titulo": "Jogo de Panelas Rochedo Expert Chocolate 5 peças",
       "categoria": "cozinha",
@@ -395,14 +411,14 @@
       "preco": 198.55,
       "preco_antigo": 369.0,
       "desconto": 46,
-      "produto_url": "https://www.amazon.com.br/dp/B0CRTYZG5C",
-      "link": "https://www.amazon.com.br/dp/B0CRTYZG5C?tag=achadelo-20",
+      "produto_url": "https://www.amazon.com.br/dp/B0CRTR3PMF",
+      "link": "https://www.amazon.com.br/dp/B0CRTR3PMF?tag=achadelo-20",
       "loja": "Amazon",
       "origem": "busca: fone de ouvido bluetooth",
       "foto": "assets/soundcore-p30i-da-anker-anc-fone-de-ouvido-blu.jpg",
-      "visto_em": "2026-12-18",
+      "visto_em": "2026-12-19",
       "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 18/12/2026."
+      "observacao": "Link de associado do Achadelo. Preço conferido em 19/12/2026."
     },
     {
       "id": "soundcore-p20i-da-anker-fone-de-ouvido-bluetoo",
@@ -578,6 +594,22 @@
       "visto_em": "2026-12-17",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 17/12/2026."
+    },
+    {
+      "id": "black-decker-furadeira-e-parafusadeira-de-impa",
+      "titulo": "BLACK+DECKER Furadeira e Parafusadeira de Impacto à Bateria 20V BCD704C1 110V",
+      "categoria": "ferramentas",
+      "preco": 354.82,
+      "preco_antigo": 499.0,
+      "desconto": 29,
+      "produto_url": "https://www.amazon.com.br/dp/B083ZZ1RV2",
+      "link": "https://www.amazon.com.br/dp/B083ZZ1RV2?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: furadeira sem fio",
+      "foto": "assets/black-decker-furadeira-e-parafusadeira-de-impa.jpg",
+      "visto_em": "2026-12-19",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 19/12/2026."
     },
     {
       "id": "bosch-parafusadeira-furadeira-gsb-120-li-12v-1",
