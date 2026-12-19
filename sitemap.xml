@@ -29,6 +29,21 @@
     <priority>0.4</priority>
   </url>
   <url>
+    <loc>https://achadelo.com.br/cupons.html</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://achadelo.com.br/loja/amazon/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://achadelo.com.br/loja/mercado-livre/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://achadelo.com.br/oferta/wap-parafusadeira-e-furadeira-de-impacto-wf-12/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
@@ -138,6 +153,12 @@
   </url>
   <url>
     <loc>https://achadelo.com.br/oferta/eda-chave-de-fenda-jogo-com-5-pecas-excellent/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://achadelo.com.br/oferta/air-fryer-oven-philco-11l-8-funcoes-visor-1800/</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
