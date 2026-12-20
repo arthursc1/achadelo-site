@@ -1,76 +1,76 @@
 {
   "dia": "2026-12-20",
-  "atualizado": "2026-12-20T02:17:21-03:00",
+  "atualizado": "2026-12-20T04:27:43-03:00",
   "cupons": [
     {
       "codigo": "POUPAAGORA15",
       "desconto": "15% OFF",
       "loja": "Mercado Livre",
       "condicao": "15% OFF, limitado a R$ 500",
-      "hora": "02:00"
+      "hora": "04:00"
     },
     {
       "codigo": "TAVALENDO20",
       "desconto": "20% OFF",
       "loja": "Amazon",
       "condicao": "20% OFF em itens expirando",
-      "hora": "02:00"
+      "hora": "04:00"
     },
     {
       "codigo": "INFLU100",
       "desconto": "R$ 100 OFF",
       "loja": "Magalu",
       "condicao": "R$ 100 OFF em R$ 1000",
-      "hora": "02:00"
+      "hora": "04:00"
     },
     {
       "codigo": "INFLU200",
       "desconto": "R$ 200 OFF",
       "loja": "Magalu",
       "condicao": "R$ 200 OFF em R$ 2000",
-      "hora": "02:00"
+      "hora": "04:00"
     },
     {
       "codigo": "SAUDADE30",
       "desconto": "R$ 30 OFF",
       "loja": "Magalu",
       "condicao": "R$ 30 OFF em R$ 99",
-      "hora": "02:00"
+      "hora": "04:00"
     },
     {
       "codigo": "TUDO30",
       "desconto": "30% OFF",
       "loja": "C&A",
       "condicao": "30% OFF sem mínimo",
-      "hora": "02:00"
+      "hora": "04:00"
     },
     {
       "codigo": "APP30",
       "desconto": "R$ 30 OFF",
       "loja": "OLX",
       "condicao": "R$ 30 OFF em R$ 300",
-      "hora": "02:00"
+      "hora": "04:00"
     },
     {
       "codigo": "OFERTAO30",
       "desconto": "R$ 30 OFF",
       "loja": "OLX",
       "condicao": "R$ 30 OFF em R$ 300",
-      "hora": "02:00"
+      "hora": "04:00"
     },
     {
       "codigo": "VEM30",
       "desconto": "R$ 30 OFF",
       "loja": "OLX",
       "condicao": "R$ 30 OFF em R$ 300",
-      "hora": "02:00"
+      "hora": "04:00"
     },
     {
       "codigo": "SABADO30",
       "desconto": "R$30 OFF",
       "loja": "Pague Menos",
       "condicao": "R$30 OFF em R$230",
-      "hora": "02:00"
+      "hora": "04:00"
     }
   ]
 }
