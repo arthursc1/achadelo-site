@@ -213,6 +213,22 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 18/12/2026."
     },
     {
+      "id": "parafusadeira-e-furadeira-de-impacto-wap-k21-i",
+      "titulo": "Parafusadeira e Furadeira de Impacto WAP K21 ID02, 21V, 45 Nm",
+      "categoria": "ferramentas",
+      "preco": 193.02,
+      "preco_antigo": 449.9,
+      "desconto": 57,
+      "produto_url": "https://www.amazon.com.br/dp/B0DQLSG6YK",
+      "link": "https://www.amazon.com.br/dp/B0DQLSG6YK?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: furadeira sem fio",
+      "foto": "assets/parafusadeira-e-furadeira-de-impacto-wap-k21-i.jpg",
+      "visto_em": "2026-12-20",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 20/12/2026."
+    },
+    {
       "id": "air-fryer-oven-philco-11l-8-funcoes-visor-1800",
       "titulo": "Air Fryer Oven Philco 11L 8 Funções Visor 1800W PAF11B 127V",
       "categoria": "cozinha",
@@ -277,6 +293,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 18/12/2026."
     },
     {
+      "id": "house-organizer-jogo-de-panelas-antiaderente-c",
+      "titulo": "House Organizer Jogo de Panelas Antiaderente com Tampas de Vidro e Utensílios – 10 Peças (Marrom)",
+      "categoria": "cozinha",
+      "preco": 197.19,
+      "preco_antigo": 399.99,
+      "desconto": 51,
+      "produto_url": "https://www.amazon.com.br/dp/B0FQRMD19D",
+      "link": "https://www.amazon.com.br/dp/B0FQRMD19D?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: jogo de panelas antiaderente",
+      "foto": "assets/house-organizer-jogo-de-panelas-antiaderente-c.jpg",
+      "visto_em": "2026-12-20",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 20/12/2026."
+    },
+    {
       "id": "wap-parafusadeira-e-furadeira-com-impacto-a-ba",
       "titulo": "WAP Parafusadeira e Furadeira com Impacto à Bateria 3/8\" 21V K21-ID01, com Maleta Organizadora, Torque 21 Níveis, Bivolt",
       "categoria": "ferramentas",
@@ -291,22 +323,6 @@
       "visto_em": "2026-12-19",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 19/12/2026."
-    },
-    {
-      "id": "house-organizer-jogo-de-panelas-antiaderente-c",
-      "titulo": "House Organizer Jogo de Panelas Antiaderente com Tampas de Vidro e Utensílios – 10 Peças (Ivory)",
-      "categoria": "cozinha",
-      "preco": 199.98,
-      "preco_antigo": 399.99,
-      "desconto": 50,
-      "produto_url": "https://www.amazon.com.br/dp/B0FZ13M2R2",
-      "link": "https://www.amazon.com.br/dp/B0FZ13M2R2?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: jogo de panelas antiaderente",
-      "foto": "assets/house-organizer-jogo-de-panelas-antiaderente-c.jpg",
-      "visto_em": "2026-12-20",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 20/12/2026."
     },
     {
       "id": "fone-de-ouvido-sem-fio-jbl-bluetooth-wave-buds",
@@ -453,19 +469,35 @@
     },
     {
       "id": "jbl-tune-530bt-fone-bluetooth-over-ear-sem-fio",
-      "titulo": "JBL Tune 530BT Fone Bluetooth Over-Ear Sem Fio Bege",
+      "titulo": "JBL Tune 530BT Fone Bluetooth Over-Ear Sem Fio Preto",
       "categoria": "eletronicos",
       "preco": 189.9,
       "preco_antigo": 299.0,
       "desconto": 36,
-      "produto_url": "https://www.amazon.com.br/dp/B0GM19N68Z",
-      "link": "https://www.amazon.com.br/dp/B0GM19N68Z?tag=achadelo-20",
+      "produto_url": "https://www.amazon.com.br/dp/B0GM1LSHQF",
+      "link": "https://www.amazon.com.br/dp/B0GM1LSHQF?tag=achadelo-20",
       "loja": "Amazon",
       "origem": "busca: fone de ouvido bluetooth",
       "foto": "assets/jbl-tune-530bt-fone-bluetooth-over-ear-sem-fio.jpg",
-      "visto_em": "2026-12-19",
+      "visto_em": "2026-12-20",
       "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 19/12/2026."
+      "observacao": "Link de associado do Achadelo. Preço conferido em 20/12/2026."
+    },
+    {
+      "id": "songmics-organizador-de-armario-prateleira-de-",
+      "titulo": "SONGMICS Organizador de Armário, Prateleira de 2 Níveis para Debaixo da Pia com Gavetas Deslizantes, Empilhável para Coz",
+      "categoria": "casa",
+      "preco": 70.3,
+      "preco_antigo": 110.33,
+      "desconto": 36,
+      "produto_url": "https://www.amazon.com.br/dp/B0CPSSG11V",
+      "link": "https://www.amazon.com.br/dp/B0CPSSG11V?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: organizador de armario",
+      "foto": "assets/songmics-organizador-de-armario-prateleira-de-.jpg",
+      "visto_em": "2026-12-20",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 20/12/2026."
     },
     {
       "id": "acrimet-organizador-modular-de-gavetas-transpa",
