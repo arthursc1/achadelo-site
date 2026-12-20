@@ -2,9 +2,9 @@
 //
 // Lê `dados/cupons.json` (escrito por scripts/gerar-cupons.py). A faixa aparece
 // quando há **cupom em destaque** (o do painel de afiliados, que não expira com o
-// dia) ou **cupons capturados HOJE** (dia em São Paulo, mesma regra de
-// scripts/cupons.py: cupom de Telegram vale só pelo dia em que foi capturado).
-// Sem destaque e sem cupom do dia, nada é desenhado.
+// dia) ou **cupons de HOJE** (dia em São Paulo, mesma regra de scripts/cupons.py:
+// o cupom do dia vale só pelo dia em que foi reunido). Sem destaque e sem cupom
+// do dia, nada é desenhado.
 (async () => {
   function hojeBr() {
     try {
