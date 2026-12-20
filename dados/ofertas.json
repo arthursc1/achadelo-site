@@ -229,22 +229,6 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 19/12/2026."
     },
     {
-      "id": "britania-fritadeira-air-fryer-bfr37-revestimen",
-      "titulo": "Britânia Fritadeira Air Fryer BFR37 Revestimento Dura Mais 4,2L 1500W 127V 4 litros",
-      "categoria": "cozinha",
-      "preco": 184.71,
-      "preco_antigo": 405.82,
-      "desconto": 54,
-      "produto_url": "https://www.amazon.com.br/dp/B0CQKK5V35",
-      "link": "https://www.amazon.com.br/dp/B0CQKK5V35?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: air fryer",
-      "foto": "assets/britania-fritadeira-air-fryer-bfr37-revestimen.jpg",
-      "visto_em": "2026-12-19",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 19/12/2026."
-    },
-    {
       "id": "kit-jogo-de-ferramentas-46-pecas-com-catraca-e",
       "titulo": "Kit Jogo de Ferramentas 46 Peças com Catraca e Soquetes em Aço Resistente",
       "categoria": "ferramentas",
@@ -304,6 +288,22 @@
       "loja": "Amazon",
       "origem": "busca: furadeira sem fio",
       "foto": "assets/vonder-parafusadeira-furadeira-com-impacto-a-b.jpg",
+      "visto_em": "2026-12-20",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 20/12/2026."
+    },
+    {
+      "id": "britania-fritadeira-air-fryer-bfr37-revestimen",
+      "titulo": "Britânia Fritadeira Air Fryer BFR37 Revestimento Dura Mais 4,2L 1500W 220V 4 litros",
+      "categoria": "cozinha",
+      "preco": 199.4,
+      "preco_antigo": 405.82,
+      "desconto": 51,
+      "produto_url": "https://www.amazon.com.br/dp/B0CQKKRWMQ",
+      "link": "https://www.amazon.com.br/dp/B0CQKKRWMQ?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: air fryer",
+      "foto": "assets/britania-fritadeira-air-fryer-bfr37-revestimen.jpg",
       "visto_em": "2026-12-20",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 20/12/2026."
@@ -543,6 +543,22 @@
       "loja": "Amazon",
       "origem": "busca: jogo de lençol casal",
       "foto": "assets/jogo-de-cama-casal-padrao-percal-400-fios-pont.jpg",
+      "visto_em": "2026-12-20",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 20/12/2026."
+    },
+    {
+      "id": "inava-fone-de-ouvido-bluetooth-bateria-30h-dri",
+      "titulo": "INAVA Fone de Ouvido Bluetooth,Bateria 30H,Drivers Duplos, 6 Microfones Chamadas Nitidas AI, Som Hi-Res,Fones de Ouvido ",
+      "categoria": "eletronicos",
+      "preco": 40.7,
+      "preco_antigo": 59.98,
+      "desconto": 32,
+      "produto_url": "https://www.amazon.com.br/dp/B0G2H3HP8S",
+      "link": "https://www.amazon.com.br/dp/B0G2H3HP8S?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: fone de ouvido bluetooth",
+      "foto": "assets/inava-fone-de-ouvido-bluetooth-bateria-30h-dri.jpg",
       "visto_em": "2026-12-20",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 20/12/2026."
