@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-19",
+  "atualizado": "2026-12-20",
   "aviso": "Cada oferta precisa de: título, categoria, preço, preço antigo, desconto, foto, loja, link de afiliado real e a data em que o preço foi conferido. A categoria precisa estar na lista permitida pelo programa do Mercado Livre (ver docs/programas/mercadolivre.md).",
   "categorias": [
     {
@@ -182,19 +182,19 @@
     },
     {
       "id": "jogo-lencol-casal-3-pecas-400-fios-100-algodao",
-      "titulo": "Jogo Lençol Casal 3 Peças 400 Fios 100% Algodão Premium (Palha)",
+      "titulo": "Jogo Lençol Casal 3 Peças 400 Fios 100% Algodão Premium (Bege)",
       "categoria": "casa",
-      "preco": 52.34,
+      "preco": 53.19,
       "preco_antigo": 129.0,
       "desconto": 59,
-      "produto_url": "https://www.amazon.com.br/dp/B0C1LLWBVS",
-      "link": "https://www.amazon.com.br/dp/B0C1LLWBVS?tag=achadelo-20",
+      "produto_url": "https://www.amazon.com.br/dp/B0C1LL2LYW",
+      "link": "https://www.amazon.com.br/dp/B0C1LL2LYW?tag=achadelo-20",
       "loja": "Amazon",
       "origem": "busca: jogo de lençol casal",
       "foto": "assets/jogo-lencol-casal-3-pecas-400-fios-100-algodao.jpg",
-      "visto_em": "2026-12-19",
+      "visto_em": "2026-12-20",
       "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 19/12/2026."
+      "observacao": "Link de associado do Achadelo. Preço conferido em 20/12/2026."
     },
     {
       "id": "samsung-galaxy-watch8-smartwatch-40mm-bt-galax",
@@ -211,22 +211,6 @@
       "visto_em": "2026-12-18",
       "destaque": false,
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 18/12/2026."
-    },
-    {
-      "id": "parafusadeira-e-furadeira-de-impacto-wap-k21-i",
-      "titulo": "Parafusadeira e Furadeira de Impacto WAP K21 ID02, 21V, 45 Nm",
-      "categoria": "ferramentas",
-      "preco": 193.03,
-      "preco_antigo": 449.9,
-      "desconto": 57,
-      "produto_url": "https://www.amazon.com.br/dp/B0DQLSG6YK",
-      "link": "https://www.amazon.com.br/dp/B0DQLSG6YK?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: furadeira sem fio",
-      "foto": "assets/parafusadeira-e-furadeira-de-impacto-wap-k21-i.jpg",
-      "visto_em": "2026-12-17",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 17/12/2026."
     },
     {
       "id": "air-fryer-oven-philco-11l-8-funcoes-visor-1800",
@@ -277,22 +261,6 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 19/12/2026."
     },
     {
-      "id": "kit-jogo-de-ferramentas-46-pecas-com-catraca-e",
-      "titulo": "Kit Jogo de Ferramentas 46 Peças com Catraca e Soquetes em Aço Resistente",
-      "categoria": "ferramentas",
-      "preco": 27.99,
-      "preco_antigo": 59.99,
-      "desconto": 53,
-      "produto_url": "https://www.amazon.com.br/dp/B0GNWNZPD3",
-      "link": "https://www.amazon.com.br/dp/B0GNWNZPD3?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: kit de chaves e ferramentas",
-      "foto": "assets/kit-jogo-de-ferramentas-46-pecas-com-catraca-e.jpg",
-      "visto_em": "2026-12-17",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 17/12/2026."
-    },
-    {
       "id": "sparta-maleta-de-ferramentas-kit-com-129-pecas",
       "titulo": "Sparta Maleta de ferramentas kit com 129 peças",
       "categoria": "ferramentas",
@@ -326,19 +294,19 @@
     },
     {
       "id": "house-organizer-jogo-de-panelas-antiaderente-c",
-      "titulo": "House Organizer Jogo de Panelas Antiaderente com Tampas de Vidro e Utensílios – 10 Peças (Marrom)",
+      "titulo": "House Organizer Jogo de Panelas Antiaderente com Tampas de Vidro e Utensílios – 10 Peças (Ivory)",
       "categoria": "cozinha",
-      "preco": 197.19,
+      "preco": 199.98,
       "preco_antigo": 399.99,
-      "desconto": 51,
-      "produto_url": "https://www.amazon.com.br/dp/B0FQRMD19D",
-      "link": "https://www.amazon.com.br/dp/B0FQRMD19D?tag=achadelo-20",
+      "desconto": 50,
+      "produto_url": "https://www.amazon.com.br/dp/B0FZ13M2R2",
+      "link": "https://www.amazon.com.br/dp/B0FZ13M2R2?tag=achadelo-20",
       "loja": "Amazon",
       "origem": "busca: jogo de panelas antiaderente",
       "foto": "assets/house-organizer-jogo-de-panelas-antiaderente-c.jpg",
-      "visto_em": "2026-12-19",
+      "visto_em": "2026-12-20",
       "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 19/12/2026."
+      "observacao": "Link de associado do Achadelo. Preço conferido em 20/12/2026."
     },
     {
       "id": "fone-de-ouvido-sem-fio-jbl-bluetooth-wave-buds",
@@ -389,36 +357,20 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 19/12/2026."
     },
     {
-      "id": "jogo-de-panelas-ceramic-life-smart-plus-6-peca",
-      "titulo": "Jogo de Panelas Ceramic Life Smart Plus 6 Peças Vanilla Brinox",
-      "categoria": "cozinha",
-      "preco": 369.99,
-      "preco_antigo": 699.9,
-      "desconto": 47,
-      "produto_url": "https://www.amazon.com.br/dp/B07BMZS1BN",
-      "link": "https://www.amazon.com.br/dp/B07BMZS1BN?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: jogo de panelas antiaderente",
-      "foto": "assets/jogo-de-panelas-ceramic-life-smart-plus-6-peca.jpg",
-      "visto_em": "2026-12-17",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 17/12/2026."
-    },
-    {
       "id": "soundcore-p30i-da-anker-anc-fone-de-ouvido-blu",
       "titulo": "soundcore P30i da Anker, ANC Fone de Ouvido Bluetooth 5.4 Sem Fio, TWS",
       "categoria": "eletronicos",
       "preco": 198.55,
       "preco_antigo": 369.0,
       "desconto": 46,
-      "produto_url": "https://www.amazon.com.br/dp/B0CRTR3PMF",
-      "link": "https://www.amazon.com.br/dp/B0CRTR3PMF?tag=achadelo-20",
+      "produto_url": "https://www.amazon.com.br/dp/B0CRTYZG5C",
+      "link": "https://www.amazon.com.br/dp/B0CRTYZG5C?tag=achadelo-20",
       "loja": "Amazon",
       "origem": "busca: fone de ouvido bluetooth",
       "foto": "assets/soundcore-p30i-da-anker-anc-fone-de-ouvido-blu.jpg",
-      "visto_em": "2026-12-19",
+      "visto_em": "2026-12-20",
       "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 19/12/2026."
+      "observacao": "Link de associado do Achadelo. Preço conferido em 20/12/2026."
     },
     {
       "id": "soundcore-p20i-da-anker-fone-de-ouvido-bluetoo",
@@ -532,70 +484,6 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 18/12/2026."
     },
     {
-      "id": "fone-bluetooth-redmi-buds-6-play-xiaomi-preto-",
-      "titulo": "Fone Bluetooth Redmi Buds 6 Play Xiaomi, Preto (XM812PRE)",
-      "categoria": "eletronicos",
-      "preco": 102.6,
-      "preco_antigo": 159.99,
-      "desconto": 36,
-      "produto_url": "https://www.amazon.com.br/dp/B0DXS78MFF",
-      "link": "https://www.amazon.com.br/dp/B0DXS78MFF?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: fone de ouvido bluetooth",
-      "foto": "assets/fone-bluetooth-redmi-buds-6-play-xiaomi-preto-.jpg",
-      "visto_em": "2026-12-17",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 17/12/2026."
-    },
-    {
-      "id": "mtx-jogo-de-chaves-torx-hexagonais-longas-com-",
-      "titulo": "MTX Jogo de Chaves Torx Hexagonais Longas com Acabamento Acetinado, Kit de Chaves Torx de Alta Precisão",
-      "categoria": "ferramentas",
-      "preco": 15.44,
-      "preco_antigo": 23.37,
-      "desconto": 34,
-      "produto_url": "https://www.amazon.com.br/dp/B07F181K6B",
-      "link": "https://www.amazon.com.br/dp/B07F181K6B?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: kit de chaves e ferramentas",
-      "foto": "assets/mtx-jogo-de-chaves-torx-hexagonais-longas-com-.jpg",
-      "visto_em": "2026-12-17",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 17/12/2026."
-    },
-    {
-      "id": "jogo-de-lencol-casal-roma-4-pcs-percal-300-fio",
-      "titulo": "Jogo de Lençol Casal Roma 4 Pçs Percal 300 Fios Estampado (Grid Pink)",
-      "categoria": "casa",
-      "preco": 94.9,
-      "preco_antigo": 139.9,
-      "desconto": 32,
-      "produto_url": "https://www.amazon.com.br/dp/B0HK4P8PG3",
-      "link": "https://www.amazon.com.br/dp/B0HK4P8PG3?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: jogo de lençol casal",
-      "foto": "assets/jogo-de-lencol-casal-roma-4-pcs-percal-300-fio.jpg",
-      "visto_em": "2026-12-17",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 17/12/2026."
-    },
-    {
-      "id": "bosch-parafusadeira-furadeira-impacto-gsb-18v-",
-      "titulo": "Bosch Parafusadeira Furadeira Impacto Gsb 18V-50 18V Brushless Com 2 Baterias 1 Carregador E Maleta",
-      "categoria": "ferramentas",
-      "preco": 849.69,
-      "preco_antigo": 1229.0,
-      "desconto": 31,
-      "produto_url": "https://www.amazon.com.br/dp/B088W1VY9Q",
-      "link": "https://www.amazon.com.br/dp/B088W1VY9Q?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: furadeira sem fio",
-      "foto": "assets/bosch-parafusadeira-furadeira-impacto-gsb-18v-.jpg",
-      "visto_em": "2026-12-17",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 17/12/2026."
-    },
-    {
       "id": "black-decker-furadeira-e-parafusadeira-de-impa",
       "titulo": "BLACK+DECKER Furadeira e Parafusadeira de Impacto à Bateria 20V BCD704C1 110V",
       "categoria": "ferramentas",
@@ -610,22 +498,6 @@
       "visto_em": "2026-12-19",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 19/12/2026."
-    },
-    {
-      "id": "bosch-parafusadeira-furadeira-gsb-120-li-12v-1",
-      "titulo": "Bosch Parafusadeira Furadeira Gsb 120-Li 12V 1 Bateria E Maleta",
-      "categoria": "ferramentas",
-      "preco": 459.89,
-      "preco_antigo": 639.0,
-      "desconto": 28,
-      "produto_url": "https://www.amazon.com.br/dp/B07VVMFGTP",
-      "link": "https://www.amazon.com.br/dp/B07VVMFGTP?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: furadeira sem fio",
-      "foto": "assets/bosch-parafusadeira-furadeira-gsb-120-li-12v-1.jpg",
-      "visto_em": "2026-12-17",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 17/12/2026."
     },
     {
       "id": "eda-chave-de-fenda-jogo-com-5-pecas-excellent",
