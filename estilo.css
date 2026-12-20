@@ -248,6 +248,26 @@ table.tabela tr:nth-child(even) td { background: #1b170f; }
   background: var(--apoio); border: 1px solid var(--linha); border-radius: var(--raio);
   overflow: hidden; margin-bottom: 20px;
 }
+
+/* ---------- cupom em destaque (topo da página de cupons) ----------
+   O cupom do painel de afiliados, fora da validade de um dia dos cupons do
+   Telegram: fica marcado pela borda e pelo selo, e é o primeiro cartão da página. */
+.destaque-titulo {
+  font-family: var(--titulo); font-size: clamp(1.1rem, 4.6vw, 1.5rem);
+  line-height: 1.15; margin: 0 0 12px;
+}
+.destaque-titulo em { color: var(--acento); font-style: normal; }
+.cupom-destaque {
+  border-color: var(--acento);
+  box-shadow: 0 0 0 1px rgb(255 194 75 / .35), 0 0 18px rgb(255 194 75 / .18);
+  margin-bottom: 26px;
+}
+.cupom-destaque .cupom-loja { margin-left: 8px; }
+.cupom-destaque .cupom-desconto { font-size: clamp(2rem, 9vw, 2.5rem); }
+.cupom-destaque-nota { color: #b6ab94; font-size: .86rem; margin-top: 8px; }
+@media (prefers-reduced-motion: reduce) {
+  .cupom-destaque { box-shadow: 0 0 0 2px rgb(255 194 75 / .6); }
+}
 .cupom .corpo { padding: 18px 18px 14px; }
 .cupom-selo {
   display: inline-block; background: var(--acento); color: #1a1408; font-weight: 800;

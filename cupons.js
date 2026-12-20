@@ -1,8 +1,10 @@
 // Achadelo — faixa de cupom no topo da vitrine.
 //
-// Só aparece quando `dados/cupons.json` tem cupons capturados HOJE (data em
-// São Paulo, mesma regra de scripts/cupons.py): cupom de Telegram vale só pelo
-// dia em que foi capturado. Sem cupom do dia, nada é desenhado.
+// Lê `dados/cupons.json` (escrito por scripts/gerar-cupons.py). A faixa aparece
+// quando há **cupom em destaque** (o do painel de afiliados, que não expira com o
+// dia) ou **cupons capturados HOJE** (dia em São Paulo, mesma regra de
+// scripts/cupons.py: cupom de Telegram vale só pelo dia em que foi capturado).
+// Sem destaque e sem cupom do dia, nada é desenhado.
 (async () => {
   function hojeBr() {
     try {
@@ -30,7 +32,9 @@
   }
 
   const cupons = Array.isArray(dados.cupons) ? dados.cupons : [];
-  if (!cupons.length || dados.dia !== hojeBr()) return;
+  const hoje = dados.dia === hojeBr() ? cupons : [];
+  const destaque = dados.destaque && dados.destaque.codigo ? dados.destaque : null;
+  if (!hoje.length && !destaque) return;
 
   const topo = document.querySelector("header.topo");
   if (!topo) return;
@@ -45,11 +49,25 @@
   const link = document.createElement("a");
   link.href = "cupons.html";
 
-  const quantidade = document.createElement("span");
-  quantidade.className = "cod";
-  quantidade.textContent = `${cupons.length} cupom${cupons.length > 1 ? "s" : ""}`;
+  const cod = (texto) => {
+    const el = document.createElement("span");
+    el.className = "cod";
+    el.textContent = texto;
+    return el;
+  };
 
-  link.append("Cupons de hoje: ", quantidade, ` · ${dataBr(dados.dia)} → ver cupons`);
+  if (destaque) {
+    link.append("Cupom: ", cod(destaque.codigo), ` ${destaque.desconto} no ${destaque.loja}`);
+  }
+  if (hoje.length) {
+    const plural = `cupom${hoje.length > 1 ? "s" : ""} de hoje`;
+    if (destaque) {
+      link.append(" + ", cod(String(hoje.length)), ` ${plural} (${dataBr(dados.dia)})`);
+    } else {
+      link.append("Cupons de hoje: ", cod(`${hoje.length} ${plural}`), ` · ${dataBr(dados.dia)}`);
+    }
+  }
+  link.append(" → ver cupons");
 
   caixa.appendChild(link);
   faixa.appendChild(caixa);

@@ -53,6 +53,22 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 20/12/2026."
     },
     {
+      "id": "mondial-fritadeira-air-fryer-forno-oven-12l-pr",
+      "titulo": "MONDIAL Fritadeira Air Fryer Forno Oven 12L, Preto/Inox, 2000W, 220V - AFON-12L-BI",
+      "categoria": "cozinha",
+      "preco": 499.9,
+      "preco_antigo": 1459.9,
+      "desconto": 66,
+      "produto_url": "https://www.amazon.com.br/dp/B0BZJDB39Z",
+      "link": "https://www.amazon.com.br/dp/B0BZJDB39Z?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: air fryer",
+      "foto": "assets/mondial-fritadeira-air-fryer-forno-oven-12l-pr.jpg",
+      "visto_em": "2026-12-20",
+      "destaque": false,
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 20/12/2026."
+    },
+    {
       "id": "smartwatch-samsung-galaxy-fit3-display-1-6-gra",
       "titulo": "Smartwatch Samsung Galaxy Fit3 Display 1.6\" Grafite",
       "categoria": "eletronicos",
@@ -64,22 +80,6 @@
       "loja": "Amazon",
       "origem": "busca: smartwatch",
       "foto": "assets/smartwatch-samsung-galaxy-fit3-display-1-6-gra.jpg",
-      "visto_em": "2026-12-20",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 20/12/2026."
-    },
-    {
-      "id": "mondial-fritadeira-air-fryer-forno-oven-12l-pr",
-      "titulo": "MONDIAL Fritadeira Air Fryer Forno Oven 12L, Preto/Inox, 2000W, 220V - AFON-12L-BI",
-      "categoria": "cozinha",
-      "preco": 509.9,
-      "preco_antigo": 1459.9,
-      "desconto": 65,
-      "produto_url": "https://www.amazon.com.br/dp/B0BZJDB39Z",
-      "link": "https://www.amazon.com.br/dp/B0BZJDB39Z?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: air fryer",
-      "foto": "assets/mondial-fritadeira-air-fryer-forno-oven-12l-pr.jpg",
       "visto_em": "2026-12-20",
       "destaque": false,
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 20/12/2026."
