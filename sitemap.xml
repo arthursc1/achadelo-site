@@ -39,6 +39,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://achadelo.com.br/loja/mercado-livre/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://achadelo.com.br/oferta/wap-parafusadeira-e-furadeira-de-impacto-wf-12/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
@@ -88,6 +93,12 @@
   </url>
   <url>
     <loc>https://achadelo.com.br/oferta/mondial-fritadeira-air-fryer-forno-oven-12l-pr/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://achadelo.com.br/oferta/lg-ultragear-monitor-gamer-27-ips-144hz-na/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
