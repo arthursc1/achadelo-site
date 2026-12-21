@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-21",
-  "atualizado": "2026-12-21T13:47:50-03:00",
+  "atualizado": "2026-12-21T16:05:35-03:00",
   "destaque": {
     "codigo": "COMPRAS",
     "desconto": "15% OFF",
@@ -14,7 +14,7 @@
       "desconto": "20% OFF",
       "loja": "Mercado Livre",
       "condicao": "20% OFF acima de R$ 119, limite R$ 40 OFF",
-      "hora": "13:41"
+      "hora": "16:00"
     },
     {
       "codigo": "POUPAAGORA15",
@@ -56,7 +56,7 @@
       "desconto": "R$ 50,00 OFF",
       "loja": "Shopee",
       "condicao": "R$ 50,00 OFF em R$ 120,00",
-      "hora": "13:41"
+      "hora": "16:00"
     }
   ]
 }
