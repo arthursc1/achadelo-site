@@ -1,6 +1,6 @@
 {
-  "dia": "2026-12-20",
-  "atualizado": "2026-12-20T22:01:53-03:00",
+  "dia": "2026-12-21",
+  "atualizado": "2026-12-21T00:18:48-03:00",
   "destaque": {
     "codigo": "COMPRAS",
     "desconto": "15% OFF",
@@ -14,56 +14,35 @@
       "desconto": "15% OFF",
       "loja": "Mercado Livre",
       "condicao": "15% OFF, limitado a R$ 500",
-      "hora": "22:00"
+      "hora": "00:00"
     },
     {
       "codigo": "TAVALENDO20",
       "desconto": "20% OFF",
       "loja": "Amazon",
       "condicao": "20% OFF em itens expirando",
-      "hora": "22:00"
+      "hora": "00:00"
     },
     {
       "codigo": "INFLU100",
       "desconto": "R$ 100 OFF",
       "loja": "Magalu",
       "condicao": "R$ 100 OFF em R$ 1000",
-      "hora": "22:00"
+      "hora": "00:00"
     },
     {
       "codigo": "INFLU200",
       "desconto": "R$ 200 OFF",
       "loja": "Magalu",
       "condicao": "R$ 200 OFF em R$ 2000",
-      "hora": "22:00"
-    },
-    {
-      "codigo": "APP30",
-      "desconto": "R$ 30 OFF",
-      "loja": "OLX",
-      "condicao": "R$ 30 OFF em R$ 300",
-      "hora": "21:00"
-    },
-    {
-      "codigo": "OFERTAO30",
-      "desconto": "R$ 30 OFF",
-      "loja": "OLX",
-      "condicao": "R$ 30 OFF em R$ 300",
-      "hora": "21:00"
-    },
-    {
-      "codigo": "VEM30",
-      "desconto": "R$ 30 OFF",
-      "loja": "OLX",
-      "condicao": "R$ 30 OFF em R$ 300",
-      "hora": "21:00"
+      "hora": "00:00"
     },
     {
       "codigo": "DOMINGO25",
       "desconto": "R$25 OFF",
       "loja": "Pague Menos",
       "condicao": "R$25 OFF em R$180",
-      "hora": "22:00"
+      "hora": "00:00"
     }
   ]
 }

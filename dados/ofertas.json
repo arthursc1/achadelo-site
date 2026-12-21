@@ -390,19 +390,19 @@
     },
     {
       "id": "jbl-tune-530bt-fone-bluetooth-over-ear-sem-fio",
-      "titulo": "JBL Tune 530BT Fone Bluetooth Over-Ear Sem Fio Preto",
+      "titulo": "JBL Tune 530BT Fone Bluetooth Over-Ear Sem Fio Bege",
       "categoria": "eletronicos",
       "preco": 189.9,
       "preco_antigo": 299.0,
       "desconto": 36,
-      "produto_url": "https://www.amazon.com.br/dp/B0GM1LSHQF",
-      "link": "https://www.amazon.com.br/dp/B0GM1LSHQF?tag=achadelo-20",
+      "produto_url": "https://www.amazon.com.br/dp/B0GM19N68Z",
+      "link": "https://www.amazon.com.br/dp/B0GM19N68Z?tag=achadelo-20",
       "loja": "Amazon",
       "origem": "busca: fone de ouvido bluetooth",
       "foto": "assets/jbl-tune-530bt-fone-bluetooth-over-ear-sem-fio.jpg",
-      "visto_em": "2026-12-20",
+      "visto_em": "2026-12-21",
       "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 20/12/2026."
+      "observacao": "Link de associado do Achadelo. Preço conferido em 21/12/2026."
     },
     {
       "id": "songmics-organizador-de-armario-prateleira-de-",
@@ -419,6 +419,22 @@
       "visto_em": "2026-12-20",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 20/12/2026."
+    },
+    {
+      "id": "jogo-de-cama-casal-padrao-percal-400-fios-pont",
+      "titulo": "Jogo de Cama Casal Padrão Percal 400 Fios Ponto Palito 04 Peças, Antiácaro, Não faz bolinha Toque Extra Macio – Azul",
+      "categoria": "casa",
+      "preco": 72.05,
+      "preco_antigo": 108.99,
+      "desconto": 34,
+      "produto_url": "https://www.amazon.com.br/dp/B0CL7SHVZ7",
+      "link": "https://www.amazon.com.br/dp/B0CL7SHVZ7?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: jogo de lençol casal",
+      "foto": "assets/jogo-de-cama-casal-padrao-percal-400-fios-pont.jpg",
+      "visto_em": "2026-12-21",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 21/12/2026."
     },
     {
       "id": "philips-fone-de-ouvido-sem-fio-tws-taq2000bk-0",
