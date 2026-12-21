@@ -211,6 +211,21 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 20/12/2026."
     },
     {
+      "id": "smartphone-samsung-galaxy-a27-5g-128gb-6gb",
+      "titulo": "Smartphone Samsung Galaxy A27 5G 128GB 6GB, Super Amoled 6.7&amp;quot&amp;quot, Câmera Tripla 50MP Selfie 12MP, 5000 mAh, Ip64, NFC, Dual Sim, Recursos IA - Preto - R$ 1.427",
+      "categoria": "casa",
+      "preco": 1255.76,
+      "preco_antigo": 2855.71,
+      "desconto": 56,
+      "foto": "assets/smartphone-samsung-galaxy-a27-5g-128gb-6gb.jpg",
+      "loja": "Mercado Livre",
+      "link": "https://meli.la/2DQMYLk",
+      "produto_url": "https://www.mercadolivre.com.br/smartphone-samsung-galaxy-a27-5g-128gb-6gb-super-amoled-67-camera-tripla-50mp-selfie-12mp-5000-mah-ip64-nfc-dual-sim-recursos-ia-preto/p/MLB75638683",
+      "visto_em": "2026-12-21",
+      "destaque": true,
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 21/12/2026."
+    },
+    {
       "id": "air-fryer-oven-philco-11l-8-funcoes-visor-1800",
       "titulo": "Air Fryer Oven Philco 11L 8 Funções Visor 1800W PAF11B 127V",
       "categoria": "cozinha",
@@ -398,7 +413,7 @@
       "link": "https://meli.la/28YtHCf",
       "produto_url": "https://www.mercadolivre.com.br/aspirador-po-e-agua-electrolux-funcao-sopro-compacto-liquidos-quimicos-inox-1800w-20l-total-15l-util-protetor-termico-gt20i/p/MLB22511806?pdp_filters=deal%3AMLB1578289-1&extra_comm=false&brand_comm=false",
       "visto_em": "2026-12-21",
-      "destaque": true,
+      "destaque": false,
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 21/12/2026."
     },
     {
