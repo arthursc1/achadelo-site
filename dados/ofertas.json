@@ -21,6 +21,21 @@
   ],
   "ofertas": [
     {
+      "id": "tenis-asics-gel-revelation-original-couro",
+      "titulo": "Tênis Asics Gel Revelation Original Couro Academia Caminhada",
+      "categoria": "casa",
+      "preco": 99.9,
+      "preco_antigo": 333.0,
+      "desconto": 70,
+      "foto": "assets/tenis-asics-gel-revelation-original-couro.jpg",
+      "loja": "Mercado Livre",
+      "link": "https://meli.la/2Xab8Pa",
+      "produto_url": "https://produto.mercadolivre.com.br/MLB-4656834259-tnis-asics-gel-revelation-original-couro-academia-caminhada-_JM",
+      "visto_em": "2026-12-21",
+      "destaque": true,
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 21/12/2026."
+    },
+    {
       "id": "fritadeira-diamondtech-oster-6l-com-visor-tran",
       "titulo": "Fritadeira DiamondTech Oster 6L com Visor Transparente - 220V",
       "categoria": "cozinha",
@@ -212,22 +227,6 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 19/12/2026."
     },
     {
-      "id": "smartwatch-samsung-galaxy-fit3-display-1-6-ros",
-      "titulo": "Smartwatch Samsung Galaxy Fit3 Display 1.6\" Rosé",
-      "categoria": "eletronicos",
-      "preco": 251.46,
-      "preco_antigo": 549.0,
-      "desconto": 54,
-      "produto_url": "https://www.amazon.com.br/dp/B0CVCF2J9Q",
-      "link": "https://www.amazon.com.br/dp/B0CVCF2J9Q?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: smartwatch",
-      "foto": "assets/smartwatch-samsung-galaxy-fit3-display-1-6-ros.jpg",
-      "visto_em": "2026-12-21",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 21/12/2026."
-    },
-    {
       "id": "jogo-de-cama-casal-percal-400-fios-ponto-palit",
       "titulo": "Jogo de Cama Casal Percal 400 Fios Ponto Palito 04 Peças, Antiácaro, Anti-pilling com Toque Macio - Cinza",
       "categoria": "casa",
@@ -239,6 +238,22 @@
       "loja": "Amazon",
       "origem": "busca: jogo de lençol casal",
       "foto": "assets/jogo-de-cama-casal-percal-400-fios-ponto-palit.jpg",
+      "visto_em": "2026-12-21",
+      "destaque": false,
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 21/12/2026."
+    },
+    {
+      "id": "smartwatch-samsung-galaxy-fit3-display-1-6-ros",
+      "titulo": "Smartwatch Samsung Galaxy Fit3 Display 1.6\" Rosé",
+      "categoria": "eletronicos",
+      "preco": 251.46,
+      "preco_antigo": 549.0,
+      "desconto": 54,
+      "produto_url": "https://www.amazon.com.br/dp/B0CVCF2J9Q",
+      "link": "https://www.amazon.com.br/dp/B0CVCF2J9Q?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: smartwatch",
+      "foto": "assets/smartwatch-samsung-galaxy-fit3-display-1-6-ros.jpg",
       "visto_em": "2026-12-21",
       "destaque": false,
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 21/12/2026."
@@ -542,7 +557,7 @@
       "link": "https://meli.la/1d7PN3e",
       "produto_url": "https://www.mercadolivre.com.br/lg-ultragear-monitor-gamer-27-ips-144hz-nativo-1ms-mbr-full-hd-1920x1080-hdr10-nvidia-g-sync-amd-freesync-preto-27g411b/p/MLB79391475?sid=bookmarks",
       "visto_em": "2026-12-21",
-      "destaque": true,
+      "destaque": false,
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 21/12/2026."
     },
     {
