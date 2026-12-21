@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-20",
-  "atualizado": "2026-12-20T19:46:12-03:00",
+  "atualizado": "2026-12-20T22:01:53-03:00",
   "destaque": {
     "codigo": "COMPRAS",
     "desconto": "15% OFF",
@@ -14,77 +14,56 @@
       "desconto": "15% OFF",
       "loja": "Mercado Livre",
       "condicao": "15% OFF, limitado a R$ 500",
-      "hora": "19:30"
+      "hora": "22:00"
     },
     {
       "codigo": "TAVALENDO20",
       "desconto": "20% OFF",
       "loja": "Amazon",
       "condicao": "20% OFF em itens expirando",
-      "hora": "19:30"
+      "hora": "22:00"
     },
     {
       "codigo": "INFLU100",
       "desconto": "R$ 100 OFF",
       "loja": "Magalu",
       "condicao": "R$ 100 OFF em R$ 1000",
-      "hora": "19:30"
+      "hora": "22:00"
     },
     {
       "codigo": "INFLU200",
       "desconto": "R$ 200 OFF",
       "loja": "Magalu",
       "condicao": "R$ 200 OFF em R$ 2000",
-      "hora": "19:30"
-    },
-    {
-      "codigo": "SAUDADE30",
-      "desconto": "R$ 30 OFF",
-      "loja": "Magalu",
-      "condicao": "R$ 30 OFF em R$ 99",
-      "hora": "09:00"
-    },
-    {
-      "codigo": "TUDO30",
-      "desconto": "30% OFF",
-      "loja": "C&A",
-      "condicao": "30% OFF sem mínimo",
-      "hora": "15:00"
+      "hora": "22:00"
     },
     {
       "codigo": "APP30",
       "desconto": "R$ 30 OFF",
       "loja": "OLX",
       "condicao": "R$ 30 OFF em R$ 300",
-      "hora": "19:30"
+      "hora": "21:00"
     },
     {
       "codigo": "OFERTAO30",
       "desconto": "R$ 30 OFF",
       "loja": "OLX",
       "condicao": "R$ 30 OFF em R$ 300",
-      "hora": "19:30"
+      "hora": "21:00"
     },
     {
       "codigo": "VEM30",
       "desconto": "R$ 30 OFF",
       "loja": "OLX",
       "condicao": "R$ 30 OFF em R$ 300",
-      "hora": "19:30"
+      "hora": "21:00"
     },
     {
       "codigo": "DOMINGO25",
       "desconto": "R$25 OFF",
       "loja": "Pague Menos",
       "condicao": "R$25 OFF em R$180",
-      "hora": "19:30"
-    },
-    {
-      "codigo": "SABADO30",
-      "desconto": "R$30 OFF",
-      "loja": "Pague Menos",
-      "condicao": "R$30 OFF em R$230",
-      "hora": "12:00"
+      "hora": "22:00"
     }
   ]
 }
