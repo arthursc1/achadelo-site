@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-21",
-  "atualizado": "2026-12-21T07:04:17-03:00",
+  "atualizado": "2026-12-21T09:16:16-03:00",
   "destaque": {
     "codigo": "COMPRAS",
     "desconto": "15% OFF",
@@ -14,14 +14,14 @@
       "desconto": "20% OFF",
       "loja": "Mercado Livre",
       "condicao": "20% OFF acima de R$ 119, limite R$ 40 OFF",
-      "hora": "07:00"
+      "hora": "09:00"
     },
     {
       "codigo": "POUPAAGORA15",
       "desconto": "15% OFF",
       "loja": "Mercado Livre",
       "condicao": "15% OFF, limitado a R$ 500",
-      "hora": "07:00"
+      "hora": "09:00"
     },
     {
       "codigo": "TAVALENDO20",
@@ -35,21 +35,21 @@
       "desconto": "R$ 100 OFF",
       "loja": "Magalu",
       "condicao": "R$ 100 OFF em R$ 1000",
-      "hora": "07:00"
+      "hora": "08:30"
     },
     {
       "codigo": "INFLU200",
       "desconto": "R$ 200 OFF",
       "loja": "Magalu",
       "condicao": "R$ 200 OFF em R$ 2000",
-      "hora": "07:00"
+      "hora": "08:30"
     },
     {
       "codigo": "DOMINGO25",
       "desconto": "R$25 OFF",
       "loja": "Pague Menos",
       "condicao": "R$25 OFF em R$180",
-      "hora": "07:00"
+      "hora": "09:00"
     }
   ]
 }
