@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-21",
-  "atualizado": "2026-12-21T17:04:28-03:00",
+  "atualizado": "2026-12-21T18:12:30-03:00",
   "destaque": {
     "codigo": "COMPRAS",
     "desconto": "15% OFF",
@@ -14,7 +14,7 @@
       "desconto": "20% OFF",
       "loja": "Mercado Livre",
       "condicao": "20% OFF acima de R$ 119, limite R$ 40 OFF",
-      "hora": "17:00"
+      "hora": "18:00"
     },
     {
       "codigo": "POUPAAGORA15",
@@ -49,7 +49,7 @@
       "desconto": "12% OFF",
       "loja": "KaBuM!",
       "condicao": "12% OFF em Placas de Vídeo seleciondas",
-      "hora": "17:00"
+      "hora": "18:00"
     },
     {
       "codigo": "DOMINGO25",
@@ -63,7 +63,7 @@
       "desconto": "R$ 50,00 OFF",
       "loja": "Shopee",
       "condicao": "R$ 50,00 OFF em R$ 120,00",
-      "hora": "17:00"
+      "hora": "18:00"
     }
   ]
 }
