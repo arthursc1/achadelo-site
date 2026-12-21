@@ -577,6 +577,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 20/12/2026."
     },
     {
+      "id": "fone-de-ouvido-philco-bluetooth-5-4-preto-pfo0",
+      "titulo": "Fone de Ouvido Philco Bluetooth 5.4 Preto PFO09P",
+      "categoria": "eletronicos",
+      "preco": 99.0,
+      "preco_antigo": 137.0,
+      "desconto": 28,
+      "produto_url": "https://www.amazon.com.br/dp/B0GZHS536T",
+      "link": "https://www.amazon.com.br/dp/B0GZHS536T?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: fone de ouvido bluetooth",
+      "foto": "assets/fone-de-ouvido-philco-bluetooth-5-4-preto-pfo0.jpg",
+      "visto_em": "2026-12-21",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 21/12/2026."
+    },
+    {
       "id": "kit-de-ferramentas-em-maleta-sparta-165-pecas",
       "titulo": "Kit de Ferramentas em Maleta Sparta, 165 Peças",
       "categoria": "ferramentas",
