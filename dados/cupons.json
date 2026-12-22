@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-22",
-  "atualizado": "2026-12-22T13:20:31-03:00",
+  "atualizado": "2026-12-22T13:59:18-03:00",
   "destaque": {
     "codigo": "COMPRAS",
     "desconto": "15% OFF",
@@ -14,42 +14,42 @@
       "desconto": "15% OFF",
       "loja": "Mercado Livre",
       "condicao": "15% OFF acima de R$ 159, limite R$ 40 OFF",
-      "hora": "13:04"
+      "hora": "13:30"
     },
     {
       "codigo": "41MELI",
       "desconto": "10% OFF",
       "loja": "Mercado Livre",
       "condicao": "10% OFF acima de R$ 299, limite R$ 80 OFF",
-      "hora": "13:04"
+      "hora": "13:30"
     },
     {
       "codigo": "HSMELI",
       "desconto": "25% OFF",
       "loja": "Mercado Livre",
       "condicao": "25% OFF acima de R$ 79, limite R$ 50 OFF",
-      "hora": "13:04"
+      "hora": "13:30"
     },
     {
       "codigo": "ICMELI",
       "desconto": "10% OFF",
       "loja": "Mercado Livre",
       "condicao": "10% OFF acima de R$ 159, limite R$ 40 OFF",
-      "hora": "13:04"
+      "hora": "13:30"
     },
     {
       "codigo": "MELI11",
       "desconto": "15% OFF",
       "loja": "Mercado Livre",
       "condicao": "15% OFF acima de R$ 80, limite R$ 30 OFF",
-      "hora": "13:04"
+      "hora": "13:30"
     },
     {
       "codigo": "MELI5L",
       "desconto": "R$ 40 OFF",
       "loja": "Mercado Livre",
       "condicao": "R$ 40 OFF acima de R$ 399",
-      "hora": "13:04"
+      "hora": "13:30"
     },
     {
       "codigo": "MELIF8",
@@ -63,84 +63,84 @@
       "desconto": "15% OFF",
       "loja": "Mercado Livre",
       "condicao": "15% OFF acima de R$ 299, limite R$ 60 OFF",
-      "hora": "13:04"
+      "hora": "13:30"
     },
     {
       "codigo": "MELITD",
       "desconto": "15% OFF",
       "loja": "Mercado Livre",
       "condicao": "15% OFF acima de R$ 89, limite R$ 20 OFF",
-      "hora": "13:04"
+      "hora": "13:30"
     },
     {
       "codigo": "NATALCETAPHIL",
       "desconto": "",
       "loja": "Mercado Livre",
       "condicao": "Cetaphil Loção Hidratante Corporal e Facial para Pele Sensível, Normal a Seca 1L - Hidratação 48h R$ 90,00 em 4x sem…",
-      "hora": "13:04"
+      "hora": "13:30"
     },
     {
       "codigo": "NATALDIVERTIDO",
       "desconto": "35% OFF",
       "loja": "Mercado Livre",
       "condicao": "35% OFF acima de R$ 150, limite R$ 56 OFF",
-      "hora": "13:04"
+      "hora": "13:30"
     },
     {
       "codigo": "100OFFPRAVOCE",
       "desconto": "R$ 100 OFF",
       "loja": "Magalu",
       "condicao": "R$ 100 OFF em R$ 1000",
-      "hora": "13:04"
+      "hora": "13:30"
     },
     {
       "codigo": "200OFFPRAVOCE",
       "desconto": "R$ 200 OFF",
       "loja": "Magalu",
       "condicao": "R$ 200 OFF em R$ 2000",
-      "hora": "13:04"
+      "hora": "13:30"
     },
     {
       "codigo": "300PRAVOCE",
       "desconto": "R$ 300 OFF",
       "loja": "Magalu",
       "condicao": "R$ 300 OFF em R$ 3000",
-      "hora": "13:04"
+      "hora": "13:30"
     },
     {
       "codigo": "MAISPROMO",
       "desconto": "20% OFF",
       "loja": "C&A",
       "condicao": "20% OFF sem mínimo",
-      "hora": "13:04"
+      "hora": "13:30"
     },
     {
       "codigo": "NATALZAF12",
       "desconto": "12% OFF",
       "loja": "KaBuM!",
       "condicao": "12% OFF em Placas de Vídeo seleciondas",
-      "hora": "13:04"
+      "hora": "13:30"
     },
     {
       "codigo": "PRESENTE",
       "desconto": "",
       "loja": "KaBuM!",
       "condicao": "Mouse Gamer Sem Fio Havit Houyi-M4 Pro X, Sensor PAW3311, 22000 Dpi, Com Dock de Carregamento R$ 95 Cupom: PRESENTE…",
-      "hora": "13:04"
+      "hora": "13:30"
     },
     {
       "codigo": "NATAL2026",
       "desconto": "R$30 OFF",
       "loja": "Pague Menos",
       "condicao": "R$30 OFF em R$200",
-      "hora": "13:04"
+      "hora": "13:30"
     },
     {
       "codigo": "C4PRIC0RN10",
       "desconto": "R$ 10,00 OFF",
       "loja": "Shopee",
       "condicao": "R$ 10,00 OFF em R$ 40,00",
-      "hora": "13:04"
+      "hora": "13:30"
     },
     {
       "codigo": "SH0F3L1ZN4TAL",
@@ -154,7 +154,7 @@
       "desconto": "R$ 20,00 OFF",
       "loja": "Shopee",
       "condicao": "R$ 20,00 OFF em R$ 60,00",
-      "hora": "13:04"
+      "hora": "13:30"
     }
   ]
 }
