@@ -211,6 +211,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 20/12/2026."
     },
     {
+      "id": "air-fryer-oven-philco-11l-8-funcoes-visor-1800",
+      "titulo": "Air Fryer Oven Philco 11L 8 Funções Visor 1800W PAF11B 127V",
+      "categoria": "cozinha",
+      "preco": 307.9,
+      "preco_antigo": 699.0,
+      "desconto": 56,
+      "produto_url": "https://www.amazon.com.br/dp/B0GHZ827S2",
+      "link": "https://www.amazon.com.br/dp/B0GHZ827S2?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: air fryer",
+      "foto": "assets/air-fryer-oven-philco-11l-8-funcoes-visor-1800.jpg",
+      "visto_em": "2026-12-22",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 22/12/2026."
+    },
+    {
       "id": "smartphone-samsung-galaxy-a27-5g-128gb-6gb",
       "titulo": "Smartphone Samsung Galaxy A27 5G 128GB 6GB, Super Amoled 6.7&amp;quot&amp;quot, Câmera Tripla 50MP Selfie 12MP, 5000 mAh, Ip64, NFC, Dual Sim, Recursos IA - Preto - R$ 1.427",
       "categoria": "casa",
@@ -317,6 +333,22 @@
       "loja": "Amazon",
       "origem": "busca: jogo de panelas antiaderente",
       "foto": "assets/house-organizer-jogo-de-panelas-antiaderente-c.jpg",
+      "visto_em": "2026-12-22",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 22/12/2026."
+    },
+    {
+      "id": "fone-de-ouvido-sem-fio-jbl-bluetooth-wave-buds",
+      "titulo": "Fone de Ouvido Sem Fio, JBL, Bluetooth, Wave Buds 2, Intra Auricular, Sem Fio, Resistente À Água e Poeira - Preto",
+      "categoria": "eletronicos",
+      "preco": 235.0,
+      "preco_antigo": 466.66,
+      "desconto": 50,
+      "produto_url": "https://www.amazon.com.br/dp/B0DHL63KWK",
+      "link": "https://www.amazon.com.br/dp/B0DHL63KWK?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: fone de ouvido bluetooth",
+      "foto": "assets/fone-de-ouvido-sem-fio-jbl-bluetooth-wave-buds.jpg",
       "visto_em": "2026-12-22",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 22/12/2026."
@@ -465,6 +497,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 20/12/2026."
     },
     {
+      "id": "jogo-de-cama-casal-padrao-percal-400-fios-pont",
+      "titulo": "Jogo de Cama Casal Padrão Percal 400 Fios Ponto Palito 04 Peças, Antiácaro, Não faz bolinha Toque Extra Macio – Azul",
+      "categoria": "casa",
+      "preco": 72.05,
+      "preco_antigo": 108.99,
+      "desconto": 34,
+      "produto_url": "https://www.amazon.com.br/dp/B0CL7SHVZ7",
+      "link": "https://www.amazon.com.br/dp/B0CL7SHVZ7?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: jogo de lençol casal",
+      "foto": "assets/jogo-de-cama-casal-padrao-percal-400-fios-pont.jpg",
+      "visto_em": "2026-12-22",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 22/12/2026."
+    },
+    {
       "id": "philips-fone-de-ouvido-sem-fio-tws-taq2000bk-0",
       "titulo": "PHILIPS, Fone de Ouvido Sem Fio TWS, TAQ2000BK/00, Bluetooth, Design Aberto Ear-Clip, Com Microfone, Até 28 horas de bat",
       "categoria": "eletronicos",
@@ -495,22 +543,6 @@
       "visto_em": "2026-12-20",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 20/12/2026."
-    },
-    {
-      "id": "jogo-de-cama-casal-padrao-percal-400-fios-pont",
-      "titulo": "Jogo de Cama Casal Padrão Percal 400 Fios Ponto Palito 04 Peças, Antiácaro, Não faz bolinha Toque Extra Macio – Branco -",
-      "categoria": "casa",
-      "preco": 74.95,
-      "preco_antigo": 108.99,
-      "desconto": 31,
-      "produto_url": "https://www.amazon.com.br/dp/B0CL7VDNRG",
-      "link": "https://www.amazon.com.br/dp/B0CL7VDNRG?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: jogo de lençol casal",
-      "foto": "assets/jogo-de-cama-casal-padrao-percal-400-fios-pont.jpg",
-      "visto_em": "2026-12-22",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 22/12/2026."
     },
     {
       "id": "fone-de-ouvido-bluetooth-5-4-ipx5-a-prova-d-ag",
