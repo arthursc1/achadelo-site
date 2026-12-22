@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-22",
-  "atualizado": "2026-12-22T09:09:41-03:00",
+  "atualizado": "2026-12-22T09:49:56-03:00",
   "destaque": {
     "codigo": "COMPRAS",
     "desconto": "15% OFF",
@@ -9,6 +9,13 @@
     "confirmado_em": "2026-12-20"
   },
   "cupons": [
+    {
+      "codigo": "MELI5L",
+      "desconto": "R$ 40 OFF",
+      "loja": "Mercado Livre",
+      "condicao": "R$ 40 OFF acima de R$ 399",
+      "hora": "09:30"
+    },
     {
       "codigo": "MELIF8",
       "desconto": "20% OFF",
@@ -21,14 +28,21 @@
       "desconto": "12% OFF",
       "loja": "KaBuM!",
       "condicao": "12% OFF em Placas de Vídeo seleciondas",
-      "hora": "09:00"
+      "hora": "09:30"
+    },
+    {
+      "codigo": "NATAL2026",
+      "desconto": "R$30 OFF",
+      "loja": "Pague Menos",
+      "condicao": "R$30 OFF em R$200",
+      "hora": "09:30"
     },
     {
       "codigo": "SH0F3L1ZN4TAL",
       "desconto": "R$ 50,00 OFF",
       "loja": "Shopee",
       "condicao": "R$ 50,00 OFF em R$ 120,00",
-      "hora": "09:00"
+      "hora": "09:30"
     }
   ]
 }

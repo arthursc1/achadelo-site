@@ -179,6 +179,22 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 22/12/2026."
     },
     {
+      "id": "wap-parafusadeira-e-furadeira-a-bateria-12v-bp",
+      "titulo": "WAP Parafusadeira e Furadeira à Bateria 12V BPF-12K3, Kit de 13 Acessórios e Maleta, Empunhadura Emborrachada, Bivolt",
+      "categoria": "ferramentas",
+      "preco": 144.5,
+      "preco_antigo": 359.9,
+      "desconto": 60,
+      "produto_url": "https://www.amazon.com.br/dp/B09V1SM8QB",
+      "link": "https://www.amazon.com.br/dp/B09V1SM8QB?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: furadeira sem fio",
+      "foto": "assets/wap-parafusadeira-e-furadeira-a-bateria-12v-bp.jpg",
+      "visto_em": "2026-12-22",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 22/12/2026."
+    },
+    {
       "id": "jogo-lencol-casal-3-pecas-400-fios-100-algodao",
       "titulo": "Jogo Lençol Casal 3 Peças 400 Fios 100% Algodão Premium (Palha)",
       "categoria": "casa",
@@ -370,6 +386,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 22/12/2026."
     },
     {
+      "id": "acrimet-organizador-modular-de-gavetas-transpa",
+      "titulo": "Acrimet Organizador Modular de Gavetas Transparente, Kit com 10 Potes",
+      "categoria": "casa",
+      "preco": 44.9,
+      "preco_antigo": 82.62,
+      "desconto": 46,
+      "produto_url": "https://www.amazon.com.br/dp/B0CPTD7WH3",
+      "link": "https://www.amazon.com.br/dp/B0CPTD7WH3?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: organizador de armario",
+      "foto": "assets/acrimet-organizador-modular-de-gavetas-transpa.jpg",
+      "visto_em": "2026-12-22",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 22/12/2026."
+    },
+    {
       "id": "soundcore-p30i-da-anker-anc-fone-de-ouvido-blu",
       "titulo": "soundcore P30i da Anker, ANC Fone de Ouvido Bluetooth 5.4 Sem Fio, TWS",
       "categoria": "eletronicos",
@@ -416,22 +448,6 @@
       "visto_em": "2026-12-21",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 21/12/2026."
-    },
-    {
-      "id": "acrimet-organizador-modular-de-gavetas-transpa",
-      "titulo": "Acrimet Organizador Modular de Gavetas Transparente, Kit com 4 Potes",
-      "categoria": "casa",
-      "preco": 25.45,
-      "preco_antigo": 44.99,
-      "desconto": 43,
-      "produto_url": "https://www.amazon.com.br/dp/B0947B49P7",
-      "link": "https://www.amazon.com.br/dp/B0947B49P7?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: organizador de armario",
-      "foto": "assets/acrimet-organizador-modular-de-gavetas-transpa.jpg",
-      "visto_em": "2026-12-20",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 20/12/2026."
     },
     {
       "id": "aspirador-po-e-agua-electrolux-funcao-sopr",
