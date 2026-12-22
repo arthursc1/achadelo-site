@@ -43,9 +43,14 @@
   </button>
   <p id="status-copia" style="margin:0 0 12px;color:#ffc24b;font-weight:600">&nbsp;</p>
   <div class="rotulo">Passo 2 — cole no chat e envie</div>
-  <p style="margin:0 0 14px">O código vale poucos minutos e serve uma vez só. Se o botão não copiar, mande um print desta tela que eu leio da imagem.</p>
+  <p style="margin:0 0 14px">O código vale poucos minutos e serve uma vez só. Se o botão não copiar, toque em “Mostrar código completo” e mande um print desta tela.</p>
   <div class="rotulo">Código (code)</div>
   <code id="code">—</code>
+  <button id="mostrar" type="button"
+          style="margin:8px 0 0;padding:8px 12px;border:1px solid #4a3a12;border-radius:8px;
+                 background:#1b1810;color:#ffc24b;font:600 .85rem system-ui,sans-serif;cursor:pointer">
+    Mostrar código completo
+  </button>
   <div class="rotulo" style="margin-top:16px">Confirmação (state)</div>
   <code id="state" style="font-size:1rem">—</code>
 </div>
@@ -65,7 +70,16 @@
   var erro = busca.get("error") || busca.get("error_description") || "";
 
   if (code) {
-    document.getElementById("code").textContent = code;
+    var elCode = document.getElementById("code");
+    var mascarado = code.slice(0, 4) + "••••••••••••" + code.slice(-4);
+    elCode.textContent = mascarado;
+    var btnMostrar = document.getElementById("mostrar");
+    var revelado = false;
+    btnMostrar.addEventListener("click", function () {
+      revelado = !revelado;
+      elCode.textContent = revelado ? code : mascarado;
+      btnMostrar.textContent = revelado ? "Esconder código" : "Mostrar código completo";
+    });
     document.getElementById("state").textContent = state || "(sem state)";
 
     var botao = document.getElementById("copiar");
