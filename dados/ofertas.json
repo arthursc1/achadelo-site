@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-21",
+  "atualizado": "2026-12-22",
   "aviso": "Cada oferta precisa de: título, categoria, preço, preço antigo, desconto, foto, loja, link de afiliado real e a data em que o preço foi conferido. A categoria precisa estar na lista permitida pelo programa do Mercado Livre (ver docs/programas/mercadolivre.md).",
   "categorias": [
     {
@@ -98,6 +98,22 @@
       "visto_em": "2026-12-21",
       "destaque": false,
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 21/12/2026."
+    },
+    {
+      "id": "vonder-parafusadeira-furadeira-com-impacto-a-b",
+      "titulo": "Vonder, Parafusadeira/Furadeira com Impacto a Bateria PFV 238I, 20V, Bivolt, 2 Velocidades, 42 N.m, com Maleta e Acessór",
+      "categoria": "ferramentas",
+      "preco": 202.39,
+      "preco_antigo": 543.78,
+      "desconto": 63,
+      "produto_url": "https://www.amazon.com.br/dp/B0DLXVM1SZ",
+      "link": "https://www.amazon.com.br/dp/B0DLXVM1SZ?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: furadeira sem fio",
+      "foto": "assets/vonder-parafusadeira-furadeira-com-impacto-a-b.jpg",
+      "visto_em": "2026-12-22",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 22/12/2026."
     },
     {
       "id": "vonder-parafusadeira-furadeira-a-bateria-pfv-2",
@@ -210,22 +226,6 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 21/12/2026."
     },
     {
-      "id": "air-fryer-oven-philco-11l-8-funcoes-visor-1800",
-      "titulo": "Air Fryer Oven Philco 11L 8 Funções Visor 1800W PAF11B 127V",
-      "categoria": "cozinha",
-      "preco": 307.91,
-      "preco_antigo": 699.0,
-      "desconto": 56,
-      "produto_url": "https://www.amazon.com.br/dp/B0GHZ827S2",
-      "link": "https://www.amazon.com.br/dp/B0GHZ827S2?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: air fryer",
-      "foto": "assets/air-fryer-oven-philco-11l-8-funcoes-visor-1800.jpg",
-      "visto_em": "2026-12-19",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 19/12/2026."
-    },
-    {
       "id": "furadeira-de-impacto-gsb-13-re-m-750w-127v-em-",
       "titulo": "Furadeira de Impacto GSB 13 RE-M 750W 127V em maleta Bosch",
       "categoria": "ferramentas",
@@ -306,84 +306,20 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 20/12/2026."
     },
     {
-      "id": "jogo-de-panelas-rochedo-expert-chocolate-5-pec",
-      "titulo": "Jogo de Panelas Rochedo Expert Chocolate 5 peças",
-      "categoria": "cozinha",
-      "preco": 299.0,
-      "preco_antigo": 629.99,
-      "desconto": 53,
-      "produto_url": "https://www.amazon.com.br/dp/B0DKG6MCGF",
-      "link": "https://www.amazon.com.br/dp/B0DKG6MCGF?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: jogo de panelas antiaderente",
-      "foto": "assets/jogo-de-panelas-rochedo-expert-chocolate-5-pec.jpg",
-      "visto_em": "2026-12-19",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 19/12/2026."
-    },
-    {
-      "id": "vonder-parafusadeira-furadeira-com-impacto-a-b",
-      "titulo": "Vonder, Parafusadeira/Furadeira com Impacto a Bateria PFV 120I, 12V, Bivolt, 2 Velocidades, com Maleta e Acessórios",
-      "categoria": "ferramentas",
-      "preco": 158.9,
-      "preco_antigo": 325.06,
-      "desconto": 51,
-      "produto_url": "https://www.amazon.com.br/dp/B09VJPP4R4",
-      "link": "https://www.amazon.com.br/dp/B09VJPP4R4?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: furadeira sem fio",
-      "foto": "assets/vonder-parafusadeira-furadeira-com-impacto-a-b.jpg",
-      "visto_em": "2026-12-21",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 21/12/2026."
-    },
-    {
-      "id": "wap-parafusadeira-e-furadeira-com-impacto-a-ba",
-      "titulo": "WAP Parafusadeira e Furadeira com Impacto à Bateria 3/8\" 21V K21-ID01, com Maleta Organizadora, Torque 21 Níveis, Bivolt",
-      "categoria": "ferramentas",
-      "preco": 219.0,
-      "preco_antigo": 449.9,
-      "desconto": 51,
-      "produto_url": "https://www.amazon.com.br/dp/B0CLF2RGNL",
-      "link": "https://www.amazon.com.br/dp/B0CLF2RGNL?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: furadeira sem fio",
-      "foto": "assets/wap-parafusadeira-e-furadeira-com-impacto-a-ba.jpg",
-      "visto_em": "2026-12-19",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 19/12/2026."
-    },
-    {
       "id": "house-organizer-jogo-de-panelas-antiaderente-c",
-      "titulo": "House Organizer Jogo de Panelas Antiaderente com Tampas de Vidro e Utensílios – 10 Peças (Vanilla)",
+      "titulo": "House Organizer Jogo de Panelas Antiaderente com Tampas de Vidro e Utensílios – 10 Peças (Marrom)",
       "categoria": "cozinha",
       "preco": 199.49,
       "preco_antigo": 399.99,
       "desconto": 50,
-      "produto_url": "https://www.amazon.com.br/dp/B0FP8VT6G7",
-      "link": "https://www.amazon.com.br/dp/B0FP8VT6G7?tag=achadelo-20",
+      "produto_url": "https://www.amazon.com.br/dp/B0FQRMD19D",
+      "link": "https://www.amazon.com.br/dp/B0FQRMD19D?tag=achadelo-20",
       "loja": "Amazon",
       "origem": "busca: jogo de panelas antiaderente",
       "foto": "assets/house-organizer-jogo-de-panelas-antiaderente-c.jpg",
-      "visto_em": "2026-12-21",
+      "visto_em": "2026-12-22",
       "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 21/12/2026."
-    },
-    {
-      "id": "fone-de-ouvido-sem-fio-jbl-bluetooth-wave-buds",
-      "titulo": "Fone de Ouvido Sem Fio, JBL, Bluetooth, Wave Buds 2, Intra Auricular, Sem Fio, Resistente À Água e Poeira - Preto",
-      "categoria": "eletronicos",
-      "preco": 235.0,
-      "preco_antigo": 466.66,
-      "desconto": 50,
-      "produto_url": "https://www.amazon.com.br/dp/B0DHL63KWK",
-      "link": "https://www.amazon.com.br/dp/B0DHL63KWK?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: fone de ouvido bluetooth",
-      "foto": "assets/fone-de-ouvido-sem-fio-jbl-bluetooth-wave-buds.jpg",
-      "visto_em": "2026-12-19",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 19/12/2026."
+      "observacao": "Link de associado do Achadelo. Preço conferido em 22/12/2026."
     },
     {
       "id": "soundcore-p30i-da-anker-anc-fone-de-ouvido-blu",
@@ -529,22 +465,6 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 20/12/2026."
     },
     {
-      "id": "jogo-de-cama-casal-padrao-percal-400-fios-pont",
-      "titulo": "Jogo de Cama Casal Padrão Percal 400 Fios Ponto Palito 04 Peças, Antiácaro, Não faz bolinha Toque Extra Macio – Azul",
-      "categoria": "casa",
-      "preco": 72.05,
-      "preco_antigo": 108.99,
-      "desconto": 34,
-      "produto_url": "https://www.amazon.com.br/dp/B0CL7SHVZ7",
-      "link": "https://www.amazon.com.br/dp/B0CL7SHVZ7?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: jogo de lençol casal",
-      "foto": "assets/jogo-de-cama-casal-padrao-percal-400-fios-pont.jpg",
-      "visto_em": "2026-12-21",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 21/12/2026."
-    },
-    {
       "id": "philips-fone-de-ouvido-sem-fio-tws-taq2000bk-0",
       "titulo": "PHILIPS, Fone de Ouvido Sem Fio TWS, TAQ2000BK/00, Bluetooth, Design Aberto Ear-Clip, Com Microfone, Até 28 horas de bat",
       "categoria": "eletronicos",
@@ -575,6 +495,38 @@
       "visto_em": "2026-12-20",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 20/12/2026."
+    },
+    {
+      "id": "jogo-de-cama-casal-padrao-percal-400-fios-pont",
+      "titulo": "Jogo de Cama Casal Padrão Percal 400 Fios Ponto Palito 04 Peças, Antiácaro, Não faz bolinha Toque Extra Macio – Branco -",
+      "categoria": "casa",
+      "preco": 74.95,
+      "preco_antigo": 108.99,
+      "desconto": 31,
+      "produto_url": "https://www.amazon.com.br/dp/B0CL7VDNRG",
+      "link": "https://www.amazon.com.br/dp/B0CL7VDNRG?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: jogo de lençol casal",
+      "foto": "assets/jogo-de-cama-casal-padrao-percal-400-fios-pont.jpg",
+      "visto_em": "2026-12-22",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 22/12/2026."
+    },
+    {
+      "id": "fone-de-ouvido-bluetooth-5-4-ipx5-a-prova-d-ag",
+      "titulo": "Fone de Ouvido Bluetooth 5.4, IPX5 à Prova D'Água, 45h de Bateria, Com Microfone Embutido. Design Esportivo Ergonômico I",
+      "categoria": "eletronicos",
+      "preco": 75.99,
+      "preco_antigo": 109.9,
+      "desconto": 31,
+      "produto_url": "https://www.amazon.com.br/dp/B0FDB9Z96L",
+      "link": "https://www.amazon.com.br/dp/B0FDB9Z96L?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: fone de ouvido bluetooth",
+      "foto": "assets/fone-de-ouvido-bluetooth-5-4-ipx5-a-prova-d-ag.jpg",
+      "visto_em": "2026-12-22",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 22/12/2026."
     },
     {
       "id": "fone-de-ouvido-philco-bluetooth-5-4-preto-pfo0",
@@ -640,22 +592,6 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 21/12/2026."
     },
     {
-      "id": "black-decker-parafusadeira-e-furadeira-de-impa",
-      "titulo": "BLACK+DECKER Parafusadeira e Furadeira de Impacto 10mm 12V BCD712VHD com 17 Acessórios",
-      "categoria": "ferramentas",
-      "preco": 199.0,
-      "preco_antigo": 259.0,
-      "desconto": 23,
-      "produto_url": "https://www.amazon.com.br/dp/B0G1ZP98WR",
-      "link": "https://www.amazon.com.br/dp/B0G1ZP98WR?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: furadeira sem fio",
-      "foto": "assets/black-decker-parafusadeira-e-furadeira-de-impa.jpg",
-      "visto_em": "2026-12-19",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 19/12/2026."
-    },
-    {
       "id": "black-decker-furadeira-e-parafusadeira-de-impa",
       "titulo": "BLACK+DECKER Furadeira e Parafusadeira de Impacto à Bateria 20V BCD704C1 110V",
       "categoria": "ferramentas",
@@ -670,22 +606,6 @@
       "visto_em": "2026-12-21",
       "destaque": false,
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 21/12/2026."
-    },
-    {
-      "id": "wap-airfryer-ovenwaod4-11-litros-touch-fritade",
-      "titulo": "WAP Airfryer OvenWAOD4 11 Litros Touch Fritadeira Forno 10 Receitas",
-      "categoria": "cozinha",
-      "preco": 469.89,
-      "preco_antigo": 549.9,
-      "desconto": 15,
-      "produto_url": "https://www.amazon.com.br/dp/B0H911DZFL",
-      "link": "https://www.amazon.com.br/dp/B0H911DZFL?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: air fryer",
-      "foto": "assets/wap-airfryer-ovenwaod4-11-litros-touch-fritade.jpg",
-      "visto_em": "2026-12-19",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 19/12/2026."
     }
   ]
 }

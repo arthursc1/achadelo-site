@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-21",
-  "atualizado": "2026-12-21T20:19:23-03:00",
+  "atualizado": "2026-12-21T22:38:13-03:00",
   "destaque": {
     "codigo": "COMPRAS",
     "desconto": "15% OFF",
@@ -14,56 +14,21 @@
       "desconto": "20% OFF",
       "loja": "Mercado Livre",
       "condicao": "20% OFF acima de R$ 119, limite R$ 40 OFF",
-      "hora": "20:00"
-    },
-    {
-      "codigo": "POUPAAGORA15",
-      "desconto": "15% OFF",
-      "loja": "Mercado Livre",
-      "condicao": "15% OFF, limitado a R$ 500",
-      "hora": "10:30"
-    },
-    {
-      "codigo": "TAVALENDO20",
-      "desconto": "20% OFF",
-      "loja": "Amazon",
-      "condicao": "20% OFF em itens expirando",
-      "hora": "00:00"
-    },
-    {
-      "codigo": "INFLU100",
-      "desconto": "R$ 100 OFF",
-      "loja": "Magalu",
-      "condicao": "R$ 100 OFF em R$ 1000",
-      "hora": "08:30"
-    },
-    {
-      "codigo": "INFLU200",
-      "desconto": "R$ 200 OFF",
-      "loja": "Magalu",
-      "condicao": "R$ 200 OFF em R$ 2000",
-      "hora": "08:30"
+      "hora": "22:30"
     },
     {
       "codigo": "NATALZAF12",
       "desconto": "12% OFF",
       "loja": "KaBuM!",
       "condicao": "12% OFF em Placas de Vídeo seleciondas",
-      "hora": "20:00"
-    },
-    {
-      "codigo": "DOMINGO25",
-      "desconto": "R$25 OFF",
-      "loja": "Pague Menos",
-      "condicao": "R$25 OFF em R$180",
-      "hora": "11:30"
+      "hora": "22:30"
     },
     {
       "codigo": "SH0F3L1ZN4TAL",
       "desconto": "R$ 50,00 OFF",
       "loja": "Shopee",
       "condicao": "R$ 50,00 OFF em R$ 120,00",
-      "hora": "20:00"
+      "hora": "22:30"
     }
   ]
 }
