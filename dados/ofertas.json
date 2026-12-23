@@ -195,6 +195,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 23/12/2026."
     },
     {
+      "id": "samsung-galaxy-watch8-smartwatch-40mm-bt-galax",
+      "titulo": "Samsung Galaxy Watch8 Smartwatch 40mm BT, Galaxy AI - Grafite",
+      "categoria": "eletronicos",
+      "preco": 995.85,
+      "preco_antigo": 2399.0,
+      "desconto": 58,
+      "produto_url": "https://www.amazon.com.br/dp/B0FDX5NC1G",
+      "link": "https://www.amazon.com.br/dp/B0FDX5NC1G?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: smartwatch",
+      "foto": "assets/samsung-galaxy-watch8-smartwatch-40mm-bt-galax.jpg",
+      "visto_em": "2026-12-23",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 23/12/2026."
+    },
+    {
       "id": "smartwatch-samsung-galaxy-fit3-display-1-6-pra",
       "titulo": "Smartwatch Samsung Galaxy Fit3 Display 1.6\" Prata",
       "categoria": "eletronicos",
@@ -415,6 +431,22 @@
       "visto_em": "2026-12-22",
       "destaque": false,
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 22/12/2026."
+    },
+    {
+      "id": "songmics-organizador-de-armario-prateleira-de-",
+      "titulo": "SONGMICS Organizador de Armário, Prateleira de 2 Níveis para Debaixo da Pia com Gavetas Deslizantes, Empilhável para Coz",
+      "categoria": "casa",
+      "preco": 70.3,
+      "preco_antigo": 110.33,
+      "desconto": 36,
+      "produto_url": "https://www.amazon.com.br/dp/B0CPSSG11V",
+      "link": "https://www.amazon.com.br/dp/B0CPSSG11V?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: organizador de armario",
+      "foto": "assets/songmics-organizador-de-armario-prateleira-de-.jpg",
+      "visto_em": "2026-12-23",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 23/12/2026."
     },
     {
       "id": "jbl-tune-530bt-fone-bluetooth-over-ear-sem-fio",
