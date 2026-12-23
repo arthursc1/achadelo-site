@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-23",
-  "atualizado": "2026-12-23T13:57:15-03:00",
+  "atualizado": "2026-12-23T16:11:30-03:00",
   "destaque": {
     "codigo": "COMPRAS",
     "desconto": "15% OFF",
@@ -28,14 +28,14 @@
       "desconto": "",
       "loja": "Mercado Livre",
       "condicao": "CLÁSSICO Armani Beauty Perfume Masculino Acqua Di Giò Eau de Toilette 200ml R$ 619,00 parcelado Usem o cupom: BOASFESTAS",
-      "hora": "13:30"
+      "hora": "16:00"
     },
     {
       "codigo": "FORTUNAPRAIA",
       "desconto": "",
       "loja": "Mercado Livre",
-      "condicao": "Óculos Esportivo Pace Premium Proteção Uv400 Baixa Ciclismo De R$ 199 por R$ 77 Use o Cupom: FORTUNAPRAIA Loja…",
-      "hora": "12:30"
+      "condicao": "Óculos De Sol Steampunk Alok Quadrado Original Uv400 Premium R$ 62 á Vista Cupom: FORTUNAPRAIA",
+      "hora": "16:00"
     },
     {
       "codigo": "ICMELI",
@@ -43,6 +43,13 @@
       "loja": "Mercado Livre",
       "condicao": "10% OFF acima de R$ 159, limite R$ 40 OFF",
       "hora": "00:00"
+    },
+    {
+      "codigo": "IDMELI356",
+      "desconto": "10% OFF",
+      "loja": "Mercado Livre",
+      "condicao": "10% OFF acima de R$ 149, limite R$ 40 OFF",
+      "hora": "16:00"
     },
     {
       "codigo": "LVMELI",
@@ -73,11 +80,18 @@
       "hora": "11:00"
     },
     {
+      "codigo": "MELIJS",
+      "desconto": "15% OFF",
+      "loja": "Mercado Livre",
+      "condicao": "15% OFF acima de R$ 89, limite R$ 40 OFF",
+      "hora": "16:00"
+    },
+    {
       "codigo": "MELILI",
       "desconto": "",
       "loja": "Mercado Livre",
       "condicao": "Perfume Rabanne Lady MiIIion EDP 80ml R$ 489 em 10x Use o Cupom: MELILI Vendido por Loja Oficial no ML",
-      "hora": "13:30"
+      "hora": "16:00"
     },
     {
       "codigo": "MELITD",
@@ -98,7 +112,7 @@
       "desconto": "25% OFF",
       "loja": "C&A",
       "condicao": "25% OFF sem mínimo em",
-      "hora": "13:30"
+      "hora": "16:00"
     },
     {
       "codigo": "MAISPROMO",
@@ -106,6 +120,13 @@
       "loja": "C&A",
       "condicao": "20% OFF sem mínimo",
       "hora": "00:00"
+    },
+    {
+      "codigo": "BOTAFORA",
+      "desconto": "40% OFF",
+      "loja": "KaBuM!",
+      "condicao": "40% OFF em Jogos selecionados",
+      "hora": "16:00"
     },
     {
       "codigo": "NATALZAF12",
@@ -126,7 +147,7 @@
       "desconto": "30% OFF",
       "loja": "Outras lojas",
       "condicao": "30% OFF sem mínimo",
-      "hora": "13:30"
+      "hora": "16:00"
     },
     {
       "codigo": "NATAL2026",
@@ -140,42 +161,42 @@
       "desconto": "R$ 5,00 OFF",
       "loja": "Shopee",
       "condicao": "R$ 5,00 OFF em R$ 25,00",
-      "hora": "13:30"
+      "hora": "16:00"
     },
     {
       "codigo": "5D3Z25UP",
       "desconto": "R$ 5,00 OFF",
       "loja": "Shopee",
       "condicao": "R$ 5,00 OFF em R$ 25,00",
-      "hora": "13:30"
+      "hora": "16:00"
     },
     {
       "codigo": "F1N4LD04N0SH0",
       "desconto": "R$ 70,00 OFF",
       "loja": "Shopee",
       "condicao": "R$ 70,00 OFF em R$ 350,00",
-      "hora": "13:30"
+      "hora": "14:00"
     },
     {
       "codigo": "F3L1ZN4T4LSH0",
       "desconto": "R$ 20,00 OFF",
       "loja": "Shopee",
       "condicao": "R$ 20,00 OFF em R$ 99,00",
-      "hora": "13:30"
+      "hora": "16:00"
     },
     {
       "codigo": "T0PTR3NDYS",
       "desconto": "R$ 20,00 OFF",
       "loja": "Shopee",
       "condicao": "R$ 20,00 OFF em R$ 60,00",
-      "hora": "13:30"
+      "hora": "16:00"
     },
     {
       "codigo": "T3RRYN0ST34M4M0S",
       "desconto": "R$ 20,00 OFF",
       "loja": "Shopee",
       "condicao": "R$ 20,00 OFF em R$ 60,00",
-      "hora": "13:30"
+      "hora": "16:00"
     }
   ]
 }
