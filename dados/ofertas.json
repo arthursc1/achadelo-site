@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-22",
+  "atualizado": "2026-12-23",
   "aviso": "Cada oferta precisa de: título, categoria, preço, preço antigo, desconto, foto, loja, link de afiliado real e a data em que o preço foi conferido. A categoria precisa estar na lista permitida pelo programa do Mercado Livre (ver docs/programas/mercadolivre.md).",
   "categorias": [
     {
@@ -34,22 +34,6 @@
       "visto_em": "2026-12-22",
       "destaque": true,
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 22/12/2026."
-    },
-    {
-      "id": "fritadeira-diamondtech-oster-6l-com-visor-tran",
-      "titulo": "Fritadeira DiamondTech Oster 6L com Visor Transparente - 220V",
-      "categoria": "cozinha",
-      "preco": 299.99,
-      "preco_antigo": 999.0,
-      "desconto": 70,
-      "produto_url": "https://www.amazon.com.br/dp/B0DKY6272P",
-      "link": "https://www.amazon.com.br/dp/B0DKY6272P?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: air fryer",
-      "foto": "assets/fritadeira-diamondtech-oster-6l-com-visor-tran.jpg",
-      "visto_em": "2026-12-20",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 20/12/2026."
     },
     {
       "id": "wap-parafusadeira-e-furadeira-de-impacto-wf-12",
@@ -148,22 +132,6 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 22/12/2026."
     },
     {
-      "id": "philco-fritadeira-air-fryer-12l-pt-pfr2200p-22",
-      "titulo": "Philco Fritadeira Air Fryer 12L Pt PFR2200P 220V",
-      "categoria": "cozinha",
-      "preco": 485.35,
-      "preco_antigo": 1199.9,
-      "desconto": 60,
-      "produto_url": "https://www.amazon.com.br/dp/B08R91NTHY",
-      "link": "https://www.amazon.com.br/dp/B08R91NTHY?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: air fryer",
-      "foto": "assets/philco-fritadeira-air-fryer-12l-pt-pfr2200p-22.jpg",
-      "visto_em": "2026-12-22",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 22/12/2026."
-    },
-    {
       "id": "parafusadeira-furadeira-de-impacto-12v-sem",
       "titulo": "Parafusadeira Furadeira De Impacto 12V Sem Fio Epsilon EPS-8579 com Bateria Carregador",
       "categoria": "ferramentas",
@@ -193,6 +161,22 @@
       "visto_em": "2026-12-22",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 22/12/2026."
+    },
+    {
+      "id": "philco-fritadeira-air-fryer-12l-pt-pfr2200p-22",
+      "titulo": "Philco Fritadeira Air Fryer 12L Pt PFR2200P 220V",
+      "categoria": "cozinha",
+      "preco": 485.35,
+      "preco_antigo": 1199.9,
+      "desconto": 60,
+      "produto_url": "https://www.amazon.com.br/dp/B08R91NTHY",
+      "link": "https://www.amazon.com.br/dp/B08R91NTHY?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: air fryer",
+      "foto": "assets/philco-fritadeira-air-fryer-12l-pt-pfr2200p-22.jpg",
+      "visto_em": "2026-12-22",
+      "destaque": false,
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 22/12/2026."
     },
     {
       "id": "jogo-lencol-casal-3-pecas-400-fios-100-algodao",
@@ -225,22 +209,6 @@
       "visto_em": "2026-12-22",
       "destaque": false,
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 22/12/2026."
-    },
-    {
-      "id": "parafusadeira-e-furadeira-de-impacto-wap-k21-i",
-      "titulo": "Parafusadeira e Furadeira de Impacto WAP K21 ID02, 21V, 45 Nm",
-      "categoria": "ferramentas",
-      "preco": 193.02,
-      "preco_antigo": 449.9,
-      "desconto": 57,
-      "produto_url": "https://www.amazon.com.br/dp/B0DQLSG6YK",
-      "link": "https://www.amazon.com.br/dp/B0DQLSG6YK?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: furadeira sem fio",
-      "foto": "assets/parafusadeira-e-furadeira-de-impacto-wap-k21-i.jpg",
-      "visto_em": "2026-12-20",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 20/12/2026."
     },
     {
       "id": "air-fryer-oven-philco-11l-8-funcoes-visor-1800",
@@ -338,22 +306,6 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 21/12/2026."
     },
     {
-      "id": "kit-jogo-de-ferramentas-46-pecas-com-catraca-e",
-      "titulo": "Kit Jogo de Ferramentas 46 Peças com Catraca e Soquetes em Aço Resistente",
-      "categoria": "ferramentas",
-      "preco": 27.99,
-      "preco_antigo": 59.99,
-      "desconto": 53,
-      "produto_url": "https://www.amazon.com.br/dp/B0GNWNZPD3",
-      "link": "https://www.amazon.com.br/dp/B0GNWNZPD3?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: kit de chaves e ferramentas",
-      "foto": "assets/kit-jogo-de-ferramentas-46-pecas-com-catraca-e.jpg",
-      "visto_em": "2026-12-20",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 20/12/2026."
-    },
-    {
       "id": "wap-parafusadeira-e-furadeira-com-impacto-a-ba",
       "titulo": "WAP Parafusadeira e Furadeira com Impacto à Bateria 3/8\" 21V K21-ID01, com Maleta Organizadora, Torque 21 Níveis, Bivolt",
       "categoria": "ferramentas",
@@ -400,22 +352,6 @@
       "visto_em": "2026-12-22",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 22/12/2026."
-    },
-    {
-      "id": "soundcore-p30i-da-anker-anc-fone-de-ouvido-blu",
-      "titulo": "soundcore P30i da Anker, ANC Fone de Ouvido Bluetooth 5.4 Sem Fio, TWS",
-      "categoria": "eletronicos",
-      "preco": 198.55,
-      "preco_antigo": 369.0,
-      "desconto": 46,
-      "produto_url": "https://www.amazon.com.br/dp/B0CRTYZG5C",
-      "link": "https://www.amazon.com.br/dp/B0CRTYZG5C?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: fone de ouvido bluetooth",
-      "foto": "assets/soundcore-p30i-da-anker-anc-fone-de-ouvido-blu.jpg",
-      "visto_em": "2026-12-20",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 20/12/2026."
     },
     {
       "id": "jogo-de-panelas-ceramic-life-smart-plus-6-peca",
@@ -481,22 +417,6 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 22/12/2026."
     },
     {
-      "id": "i2go-headphone-bass-300-bluetooth-microfone-in",
-      "titulo": "I2GO, Headphone Bass 300, Bluetooth, Microfone Integrado, Controle Multimídia, Até 10h de bateria, Tecnologia Dual Conne",
-      "categoria": "eletronicos",
-      "preco": 89.9,
-      "preco_antigo": 149.9,
-      "desconto": 40,
-      "produto_url": "https://www.amazon.com.br/dp/B0C3DMVVVZ",
-      "link": "https://www.amazon.com.br/dp/B0C3DMVVVZ?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: fone de ouvido bluetooth",
-      "foto": "assets/i2go-headphone-bass-300-bluetooth-microfone-in.jpg",
-      "visto_em": "2026-12-20",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 20/12/2026."
-    },
-    {
       "id": "jbl-tune-530bt-fone-bluetooth-over-ear-sem-fio",
       "titulo": "JBL Tune 530BT Fone Bluetooth Over-Ear Sem Fio Bege",
       "categoria": "eletronicos",
@@ -511,22 +431,6 @@
       "visto_em": "2026-12-22",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 22/12/2026."
-    },
-    {
-      "id": "songmics-organizador-de-armario-prateleira-de-",
-      "titulo": "SONGMICS Organizador de Armário, Prateleira de 2 Níveis para Debaixo da Pia com Gavetas Deslizantes, Empilhável para Coz",
-      "categoria": "casa",
-      "preco": 70.3,
-      "preco_antigo": 110.33,
-      "desconto": 36,
-      "produto_url": "https://www.amazon.com.br/dp/B0CPSSG11V",
-      "link": "https://www.amazon.com.br/dp/B0CPSSG11V?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: organizador de armario",
-      "foto": "assets/songmics-organizador-de-armario-prateleira-de-.jpg",
-      "visto_em": "2026-12-20",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 20/12/2026."
     },
     {
       "id": "jogo-de-cama-casal-padrao-percal-400-fios-pont",
@@ -559,22 +463,6 @@
       "visto_em": "2026-12-21",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 21/12/2026."
-    },
-    {
-      "id": "inava-fone-de-ouvido-bluetooth-bateria-30h-dri",
-      "titulo": "INAVA Fone de Ouvido Bluetooth,Bateria 30H,Drivers Duplos, 6 Microfones Chamadas Nitidas AI, Som Hi-Res,Fones de Ouvido ",
-      "categoria": "eletronicos",
-      "preco": 40.7,
-      "preco_antigo": 59.98,
-      "desconto": 32,
-      "produto_url": "https://www.amazon.com.br/dp/B0G2H3HP8S",
-      "link": "https://www.amazon.com.br/dp/B0G2H3HP8S?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: fone de ouvido bluetooth",
-      "foto": "assets/inava-fone-de-ouvido-bluetooth-bateria-30h-dri.jpg",
-      "visto_em": "2026-12-20",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 20/12/2026."
     },
     {
       "id": "fone-de-ouvido-bluetooth-5-4-ipx5-a-prova-d-ag",
@@ -623,22 +511,6 @@
       "visto_em": "2026-12-21",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 21/12/2026."
-    },
-    {
-      "id": "kit-de-ferramentas-em-maleta-sparta-165-pecas",
-      "titulo": "Kit de Ferramentas em Maleta Sparta, 165 Peças",
-      "categoria": "ferramentas",
-      "preco": 121.65,
-      "preco_antigo": 165.0,
-      "desconto": 26,
-      "produto_url": "https://www.amazon.com.br/dp/B0BBJPCMQM",
-      "link": "https://www.amazon.com.br/dp/B0BBJPCMQM?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: kit de chaves e ferramentas",
-      "foto": "assets/kit-de-ferramentas-em-maleta-sparta-165-pecas.jpg",
-      "visto_em": "2026-12-20",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 20/12/2026."
     },
     {
       "id": "eda-chave-de-fenda-jogo-com-5-pecas-excellent",

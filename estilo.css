@@ -125,6 +125,11 @@ body.tem-anuncios .anuncio-topo ins { margin: 0 auto; }
 .oferta .de { color: #c4b9a5; font-size: 1.05rem; text-decoration: line-through; }
 .oferta .preco { font-family: var(--titulo); font-size: clamp(2rem, 8vw, 3rem); margin: 6px 0 18px; }
 .oferta .nota { font-size: .95rem; color: #c4b9a5; line-height: 1.5; }
+.oferta .nota-lista { font-size: .8rem; color: #9c917d; margin: 0 0 4px; line-height: 1.4; }
+/* texto próprio de cada oferta (dados/analises-ofertas.json) */
+.oferta .analise { margin: 18px 0 0; padding: 14px 16px; border-left: 3px solid var(--acento); border-radius: 8px; background: rgba(255, 255, 255, .03); }
+.oferta .analise h2 { font-size: .74rem; letter-spacing: .07em; text-transform: uppercase; margin: 0 0 6px; color: var(--acento); }
+.oferta .analise p { margin: 0; font-size: .96rem; line-height: 1.55; color: var(--tinta); }
 /* quem garimpou: mascote da categoria da oferta (ver dados/mascotes.json) */
 .oferta .garimpado { display: flex; align-items: center; gap: 11px; margin: 16px 0 0; }
 .oferta .garimpado img { width: 58px; height: 58px; flex: none; border-radius: 50%; background: var(--fundo); border: 1px solid var(--linha); }

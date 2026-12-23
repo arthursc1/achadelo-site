@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Gerado por scripts/gerar-paginas-oferta.py — não editar à mão.
      As ofertas entram porque agora são páginas estáticas, com o conteúdo no HTML.
-     /ir fica de fora (redirecionamento, com noindex). -->
+     -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://achadelo.com.br/</loc>
@@ -244,54 +244,6 @@
   <url>
     <loc>https://achadelo.com.br/oferta/black-decker-furadeira-e-parafusadeira-de-impa/</loc>
     <lastmod>2026-12-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://achadelo.com.br/oferta/soundcore-p30i-da-anker-anc-fone-de-ouvido-blu/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://achadelo.com.br/oferta/songmics-organizador-de-armario-prateleira-de-/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://achadelo.com.br/oferta/parafusadeira-e-furadeira-de-impacto-wap-k21-i/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://achadelo.com.br/oferta/kit-jogo-de-ferramentas-46-pecas-com-catraca-e/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://achadelo.com.br/oferta/kit-de-ferramentas-em-maleta-sparta-165-pecas/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://achadelo.com.br/oferta/inava-fone-de-ouvido-bluetooth-bateria-30h-dri/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://achadelo.com.br/oferta/i2go-headphone-bass-300-bluetooth-microfone-in/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://achadelo.com.br/oferta/fritadeira-diamondtech-oster-6l-com-visor-tran/</loc>
-    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
