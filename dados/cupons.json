@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-23",
-  "atualizado": "2026-12-23T18:28:50-03:00",
+  "atualizado": "2026-12-23T20:37:17-03:00",
   "destaque": {
     "codigo": "COMPRAS",
     "desconto": "15% OFF",
@@ -24,18 +24,25 @@
       "hora": "11:00"
     },
     {
+      "codigo": "AFILIADOSVW10",
+      "desconto": "10% OFF",
+      "loja": "Mercado Livre",
+      "condicao": "10% OFF acima de R$ 100, limite R$ 30 OFF",
+      "hora": "20:30"
+    },
+    {
       "codigo": "BOASFESTAS",
       "desconto": "",
       "loja": "Mercado Livre",
       "condicao": "CLÁSSICO Armani Beauty Perfume Masculino Acqua Di Giò Eau de Toilette 200ml R$ 619,00 parcelado Usem o cupom: BOASFESTAS",
-      "hora": "18:00"
+      "hora": "18:30"
     },
     {
       "codigo": "FORTUNAPRAIA",
       "desconto": "",
       "loja": "Mercado Livre",
       "condicao": "Óculos De Sol Steampunk Alok Quadrado Original Uv400 Premium R$ 62 á Vista Cupom: FORTUNAPRAIA",
-      "hora": "18:00"
+      "hora": "20:30"
     },
     {
       "codigo": "ICMELI",
@@ -49,7 +56,7 @@
       "desconto": "10% OFF",
       "loja": "Mercado Livre",
       "condicao": "10% OFF acima de R$ 149, limite R$ 40 OFF",
-      "hora": "18:00"
+      "hora": "20:30"
     },
     {
       "codigo": "LVMELI",
@@ -84,14 +91,14 @@
       "desconto": "15% OFF",
       "loja": "Mercado Livre",
       "condicao": "15% OFF acima de R$ 89, limite R$ 40 OFF",
-      "hora": "18:00"
+      "hora": "20:30"
     },
     {
       "codigo": "MELILI",
-      "desconto": "",
+      "desconto": "10% OFF",
       "loja": "Mercado Livre",
-      "condicao": "Perfume Rabanne Lady MiIIion EDP 80ml R$ 489 em 10x Use o Cupom: MELILI Vendido por Loja Oficial no ML",
-      "hora": "18:00"
+      "condicao": "10% OFF acima de R$ 89, limite R$ 40 OFF",
+      "hora": "19:00"
     },
     {
       "codigo": "MELITD",
@@ -112,7 +119,7 @@
       "desconto": "25% OFF",
       "loja": "C&A",
       "condicao": "25% OFF sem mínimo em",
-      "hora": "18:00"
+      "hora": "20:30"
     },
     {
       "codigo": "MAISPROMO",
@@ -126,21 +133,21 @@
       "desconto": "",
       "loja": "KaBuM!",
       "condicao": "Volante Logitech PRO WHEEL para Xbox Series X|S, Xbox One e PC 941-000193 R$ 4.979 Cupom: AGORAVAI",
-      "hora": "18:00"
+      "hora": "20:30"
     },
     {
       "codigo": "BOTAFORA",
       "desconto": "40% OFF",
       "loja": "KaBuM!",
       "condicao": "40% OFF em Jogos selecionados",
-      "hora": "18:00"
+      "hora": "20:30"
     },
     {
       "codigo": "KORUJAO12",
       "desconto": "12% OFF",
       "loja": "KaBuM!",
       "condicao": "12% OFF em placas de vídeos selecionadas",
-      "hora": "18:00"
+      "hora": "20:30"
     },
     {
       "codigo": "NATALZAF12",
@@ -161,7 +168,7 @@
       "desconto": "30% OFF",
       "loja": "Outras lojas",
       "condicao": "30% OFF sem mínimo",
-      "hora": "18:00"
+      "hora": "20:30"
     },
     {
       "codigo": "NATAL2026",
@@ -171,18 +178,25 @@
       "hora": "09:30"
     },
     {
+      "codigo": "20D3Z99UP",
+      "desconto": "R$ 20,00 OFF",
+      "loja": "Shopee",
+      "condicao": "R$ 20,00 OFF em R$ 99,00",
+      "hora": "20:30"
+    },
+    {
       "codigo": "4FFD3Z3MBR0",
       "desconto": "R$ 5,00 OFF",
       "loja": "Shopee",
       "condicao": "R$ 5,00 OFF em R$ 25,00",
-      "hora": "18:00"
+      "hora": "20:30"
     },
     {
       "codigo": "5D3Z25UP",
       "desconto": "R$ 5,00 OFF",
       "loja": "Shopee",
       "condicao": "R$ 5,00 OFF em R$ 25,00",
-      "hora": "18:00"
+      "hora": "20:30"
     },
     {
       "codigo": "F1N4LD04N0SH0",
@@ -196,21 +210,21 @@
       "desconto": "R$ 20,00 OFF",
       "loja": "Shopee",
       "condicao": "R$ 20,00 OFF em R$ 99,00",
-      "hora": "18:00"
+      "hora": "20:30"
     },
     {
       "codigo": "T0PTR3NDYS",
       "desconto": "R$ 20,00 OFF",
       "loja": "Shopee",
       "condicao": "R$ 20,00 OFF em R$ 60,00",
-      "hora": "18:00"
+      "hora": "20:30"
     },
     {
       "codigo": "T3RRYN0ST34M4M0S",
       "desconto": "R$ 20,00 OFF",
       "loja": "Shopee",
       "condicao": "R$ 20,00 OFF em R$ 60,00",
-      "hora": "18:00"
+      "hora": "20:30"
     }
   ]
 }

@@ -656,6 +656,22 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 23/12/2026."
     },
     {
+      "id": "smartwatch-feminino-redondo-1-43-amoled-ultra-",
+      "titulo": "Smartwatch Feminino Redondo, 1,43\" AMOLED Ultra Fino, 2 Pulseiras, FV12-D",
+      "categoria": "eletronicos",
+      "preco": 273.59,
+      "preco_antigo": 359.99,
+      "desconto": 24,
+      "produto_url": "https://www.amazon.com.br/dp/B0HFM1R9MR",
+      "link": "https://www.amazon.com.br/dp/B0HFM1R9MR?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: smartwatch",
+      "foto": "assets/smartwatch-feminino-redondo-1-43-amoled-ultra-.jpg",
+      "visto_em": "2026-12-23",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 23/12/2026."
+    },
+    {
       "id": "bettdow-smartwatch-gps-relogio-smartwatch-masc",
       "titulo": "Bettdow SmartWatch GPS, Relogio Smartwatch Masculino e Feminino, 1,43 polegadas HD AMOLED, chamada Bluetooth, Esportivos",
       "categoria": "eletronicos",
