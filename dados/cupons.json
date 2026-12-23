@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-23",
-  "atualizado": "2026-12-23T10:47:03-03:00",
+  "atualizado": "2026-12-23T11:53:23-03:00",
   "destaque": {
     "codigo": "COMPRAS",
     "desconto": "15% OFF",
@@ -14,21 +14,21 @@
       "desconto": "15% OFF",
       "loja": "Mercado Livre",
       "condicao": "15% OFF acima de R$ 159, limite R$ 40 OFF",
-      "hora": "10:30"
+      "hora": "11:00"
     },
     {
       "codigo": "41MELI",
       "desconto": "10% OFF",
       "loja": "Mercado Livre",
       "condicao": "10% OFF acima de R$ 299, limite R$ 80 OFF",
-      "hora": "10:30"
+      "hora": "11:00"
     },
     {
       "codigo": "FORTUNAPRAIA",
       "desconto": "",
       "loja": "Mercado Livre",
       "condicao": "Óculos Esportivo Pace Premium Proteção Uv400 Baixa Ciclismo De R$ 199 por R$ 77 Use o Cupom: FORTUNAPRAIA Loja…",
-      "hora": "10:30"
+      "hora": "11:30"
     },
     {
       "codigo": "ICMELI",
@@ -42,14 +42,14 @@
       "desconto": "10% OFF",
       "loja": "Mercado Livre",
       "condicao": "10% OFF acima de R$ 89, limite R$ 40 OFF",
-      "hora": "10:30"
+      "hora": "11:00"
     },
     {
       "codigo": "MELI11",
       "desconto": "15% OFF",
       "loja": "Mercado Livre",
       "condicao": "15% OFF acima de R$ 80, limite R$ 30 OFF",
-      "hora": "10:30"
+      "hora": "11:00"
     },
     {
       "codigo": "MELI5L",
@@ -63,14 +63,14 @@
       "desconto": "20% OFF",
       "loja": "Mercado Livre",
       "condicao": "20% OFF acima de R$ 149, limite R$ 40 OFF",
-      "hora": "10:30"
+      "hora": "11:00"
     },
     {
       "codigo": "MELILI",
       "desconto": "",
       "loja": "Mercado Livre",
       "condicao": "Perfume Rabanne Lady MiIIion EDP 80ml R$ 489 em 10x Use o Cupom: MELILI Vendido por Loja Oficial no ML",
-      "hora": "10:30"
+      "hora": "11:30"
     },
     {
       "codigo": "MELITD",
@@ -85,6 +85,13 @@
       "loja": "Mercado Livre",
       "condicao": "Cetaphil Loção Hidratante Corporal e Facial para Pele Sensível, Normal a Seca 1L - Hidratação 48h R$ 90,00 em 4x sem…",
       "hora": "08:30"
+    },
+    {
+      "codigo": "JEANS",
+      "desconto": "25% OFF",
+      "loja": "C&A",
+      "condicao": "25% OFF sem mínimo em",
+      "hora": "11:30"
     },
     {
       "codigo": "MAISPROMO",
@@ -108,6 +115,13 @@
       "hora": "00:30"
     },
     {
+      "codigo": "QUERO30",
+      "desconto": "30% OFF",
+      "loja": "Outras lojas",
+      "condicao": "30% OFF sem mínimo",
+      "hora": "11:30"
+    },
+    {
       "codigo": "NATAL2026",
       "desconto": "R$30 OFF",
       "loja": "Pague Menos",
@@ -119,28 +133,35 @@
       "desconto": "R$ 5,00 OFF",
       "loja": "Shopee",
       "condicao": "R$ 5,00 OFF em R$ 25,00",
-      "hora": "10:30"
+      "hora": "11:30"
+    },
+    {
+      "codigo": "5D3Z25UP",
+      "desconto": "R$ 5,00 OFF",
+      "loja": "Shopee",
+      "condicao": "R$ 5,00 OFF em R$ 25,00",
+      "hora": "11:30"
     },
     {
       "codigo": "F1N4LD04N0SH0",
       "desconto": "R$ 70,00 OFF",
       "loja": "Shopee",
       "condicao": "R$ 70,00 OFF em R$ 350,00",
-      "hora": "10:30"
+      "hora": "11:30"
     },
     {
       "codigo": "T0PTR3NDYS",
       "desconto": "R$ 20,00 OFF",
       "loja": "Shopee",
       "condicao": "R$ 20,00 OFF em R$ 60,00",
-      "hora": "10:30"
+      "hora": "11:30"
     },
     {
       "codigo": "T3RRYN0ST34M4M0S",
       "desconto": "R$ 20,00 OFF",
       "loja": "Shopee",
       "condicao": "R$ 20,00 OFF em R$ 60,00",
-      "hora": "10:30"
+      "hora": "11:30"
     }
   ]
 }
