@@ -21,6 +21,21 @@
   ],
   "ofertas": [
     {
+      "id": "lg-ultragear-monitor-gamer-27-ips-144hz-na",
+      "titulo": "LG UltraGear Monitor Gamer 27\" IPS, 144Hz Nativo, 1ms (MBR), Full HD (1920x1080), HDR10, NVIDIA G-SYNC, AMD FreeSync, Preto - 27G411B",
+      "categoria": "eletronicos",
+      "preco": 86.93,
+      "preco_antigo": 899.0,
+      "desconto": 90,
+      "foto": "assets/lg-ultragear-monitor-gamer-27-ips-144hz-na.jpg",
+      "loja": "Mercado Livre",
+      "link": "https://meli.la/1d7PN3e",
+      "produto_url": "https://www.mercadolivre.com.br/lg-ultragear-monitor-gamer-27-ips-144hz-nativo-1ms-mbr-full-hd-1920x1080-hdr10-nvidia-g-sync-amd-freesync-preto-27g411b/p/MLB79391475?sid=bookmarks",
+      "visto_em": "2026-12-23",
+      "destaque": false,
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 23/12/2026."
+    },
+    {
       "id": "tenis-asics-gel-revelation-original-couro",
       "titulo": "Tênis Asics Gel Revelation Original Couro Academia Caminhada",
       "categoria": "casa",
@@ -31,9 +46,9 @@
       "loja": "Mercado Livre",
       "link": "https://meli.la/2Xab8Pa",
       "produto_url": "https://produto.mercadolivre.com.br/MLB-4656834259-tnis-asics-gel-revelation-original-couro-academia-caminhada-_JM",
-      "visto_em": "2026-12-22",
+      "visto_em": "2026-12-23",
       "destaque": true,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 22/12/2026."
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 23/12/2026."
     },
     {
       "id": "wap-parafusadeira-e-furadeira-de-impacto-wf-12",
@@ -47,25 +62,9 @@
       "loja": "Amazon",
       "origem": "busca: furadeira sem fio",
       "foto": "assets/wap-parafusadeira-e-furadeira-de-impacto-wf-12.jpg",
-      "visto_em": "2026-12-22",
+      "visto_em": "2026-12-23",
       "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 22/12/2026."
-    },
-    {
-      "id": "mondial-fritadeira-air-fryer-forno-oven-12l-pr",
-      "titulo": "MONDIAL Fritadeira Air Fryer Forno Oven 12L, Preto/Inox, 2000W, 220V - AFON-12L-BI",
-      "categoria": "cozinha",
-      "preco": 499.9,
-      "preco_antigo": 1459.9,
-      "desconto": 66,
-      "produto_url": "https://www.amazon.com.br/dp/B0BZJDB39Z",
-      "link": "https://www.amazon.com.br/dp/B0BZJDB39Z?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: air fryer",
-      "foto": "assets/mondial-fritadeira-air-fryer-forno-oven-12l-pr.jpg",
-      "visto_em": "2026-12-22",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 22/12/2026."
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 23/12/2026."
     },
     {
       "id": "smartwatch-samsung-galaxy-fit3-display-1-6-gra",
@@ -79,9 +78,25 @@
       "loja": "Amazon",
       "origem": "busca: smartwatch",
       "foto": "assets/smartwatch-samsung-galaxy-fit3-display-1-6-gra.jpg",
-      "visto_em": "2026-12-22",
+      "visto_em": "2026-12-23",
       "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 22/12/2026."
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 23/12/2026."
+    },
+    {
+      "id": "mondial-fritadeira-air-fryer-forno-oven-12l-pr",
+      "titulo": "MONDIAL Fritadeira Air Fryer Forno Oven 12L, Preto/Inox, 2000W, 220V - AFON-12L-BI",
+      "categoria": "cozinha",
+      "preco": 499.9,
+      "preco_antigo": 1459.9,
+      "desconto": 66,
+      "produto_url": "https://www.amazon.com.br/dp/B0BZJDB39Z",
+      "link": "https://www.amazon.com.br/dp/B0BZJDB39Z?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: air fryer",
+      "foto": "assets/mondial-fritadeira-air-fryer-forno-oven-12l-pr.jpg",
+      "visto_em": "2026-12-23",
+      "destaque": false,
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 23/12/2026."
     },
     {
       "id": "smartwatch-samsung-galaxy-fit3-display-1-6-ros",
@@ -95,41 +110,41 @@
       "loja": "Amazon",
       "origem": "busca: smartwatch",
       "foto": "assets/smartwatch-samsung-galaxy-fit3-display-1-6-ros.jpg",
-      "visto_em": "2026-12-22",
+      "visto_em": "2026-12-23",
       "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 22/12/2026."
-    },
-    {
-      "id": "vonder-parafusadeira-furadeira-com-impacto-a-b",
-      "titulo": "Vonder, Parafusadeira/Furadeira com Impacto a Bateria PFV 238I, 20V, Bivolt, 2 Velocidades, 42 N.m, com Maleta e Acessór",
-      "categoria": "ferramentas",
-      "preco": 202.39,
-      "preco_antigo": 543.78,
-      "desconto": 63,
-      "produto_url": "https://www.amazon.com.br/dp/B0DLXVM1SZ",
-      "link": "https://www.amazon.com.br/dp/B0DLXVM1SZ?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: furadeira sem fio",
-      "foto": "assets/vonder-parafusadeira-furadeira-com-impacto-a-b.jpg",
-      "visto_em": "2026-12-22",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 22/12/2026."
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 23/12/2026."
     },
     {
       "id": "vonder-parafusadeira-furadeira-a-bateria-pfv-2",
       "titulo": "Vonder, Parafusadeira/Furadeira a Bateria PFV 238, 20V, Bivolt, Velocidade Variável, com Maleta e Acessórios, Amarelo",
       "categoria": "ferramentas",
-      "preco": 183.32,
+      "preco": 179.45,
       "preco_antigo": 475.22,
-      "desconto": 61,
+      "desconto": 62,
       "produto_url": "https://www.amazon.com.br/dp/B0DK9WK3ZQ",
       "link": "https://www.amazon.com.br/dp/B0DK9WK3ZQ?tag=achadelo-20",
       "loja": "Amazon",
       "origem": "busca: furadeira sem fio",
       "foto": "assets/vonder-parafusadeira-furadeira-a-bateria-pfv-2.jpg",
-      "visto_em": "2026-12-22",
+      "visto_em": "2026-12-23",
       "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 22/12/2026."
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 23/12/2026."
+    },
+    {
+      "id": "vonder-parafusadeira-furadeira-com-impacto-a-b",
+      "titulo": "Vonder, Parafusadeira/Furadeira com Impacto a Bateria PFV 238I, 20V, Bivolt, 2 Velocidades, 42 N.m, com Maleta e Acessór",
+      "categoria": "ferramentas",
+      "preco": 217.55,
+      "preco_antigo": 543.78,
+      "desconto": 60,
+      "produto_url": "https://www.amazon.com.br/dp/B0DLXVM1SZ",
+      "link": "https://www.amazon.com.br/dp/B0DLXVM1SZ?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: furadeira sem fio",
+      "foto": "assets/vonder-parafusadeira-furadeira-com-impacto-a-b.jpg",
+      "visto_em": "2026-12-23",
+      "destaque": false,
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 23/12/2026."
     },
     {
       "id": "parafusadeira-furadeira-de-impacto-12v-sem",
@@ -142,9 +157,9 @@
       "loja": "Mercado Livre",
       "link": "https://meli.la/1KRZX9z",
       "produto_url": "https://www.mercadolivre.com.br/parafusadeira-furadeira-de-impacto-12v-sem-fio-epsilon-eps-8579-com-bateria-carregador/p/MLB79105879",
-      "visto_em": "2026-12-22",
+      "visto_em": "2026-12-23",
       "destaque": true,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 22/12/2026."
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 23/12/2026."
     },
     {
       "id": "wap-parafusadeira-e-furadeira-a-bateria-12v-bp",
@@ -158,9 +173,9 @@
       "loja": "Amazon",
       "origem": "busca: furadeira sem fio",
       "foto": "assets/wap-parafusadeira-e-furadeira-a-bateria-12v-bp.jpg",
-      "visto_em": "2026-12-22",
+      "visto_em": "2026-12-23",
       "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 22/12/2026."
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 23/12/2026."
     },
     {
       "id": "philco-fritadeira-air-fryer-12l-pt-pfr2200p-22",
@@ -174,9 +189,9 @@
       "loja": "Amazon",
       "origem": "busca: air fryer",
       "foto": "assets/philco-fritadeira-air-fryer-12l-pt-pfr2200p-22.jpg",
-      "visto_em": "2026-12-22",
+      "visto_em": "2026-12-23",
       "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 22/12/2026."
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 23/12/2026."
     },
     {
       "id": "jogo-lencol-casal-3-pecas-400-fios-100-algodao",
@@ -193,6 +208,22 @@
       "visto_em": "2026-12-23",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 23/12/2026."
+    },
+    {
+      "id": "furadeira-de-impacto-gsb-13-re-m-750w-127v-em-",
+      "titulo": "Furadeira de Impacto GSB 13 RE-M 750W 127V em maleta Bosch",
+      "categoria": "ferramentas",
+      "preco": 359.91,
+      "preco_antigo": 882.0,
+      "desconto": 59,
+      "produto_url": "https://www.amazon.com.br/dp/B0C51C4ZTZ",
+      "link": "https://www.amazon.com.br/dp/B0C51C4ZTZ?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: furadeira sem fio",
+      "foto": "assets/furadeira-de-impacto-gsb-13-re-m-750w-127v-em-.jpg",
+      "visto_em": "2026-12-23",
+      "destaque": false,
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 23/12/2026."
     },
     {
       "id": "samsung-galaxy-watch8-smartwatch-40mm-bt-galax",
@@ -214,7 +245,7 @@
       "id": "smartwatch-samsung-galaxy-fit3-display-1-6-pra",
       "titulo": "Smartwatch Samsung Galaxy Fit3 Display 1.6\" Prata",
       "categoria": "eletronicos",
-      "preco": 233.98,
+      "preco": 236.55,
       "preco_antigo": 549.0,
       "desconto": 57,
       "produto_url": "https://www.amazon.com.br/dp/B0CVCG6S9C",
@@ -222,9 +253,9 @@
       "loja": "Amazon",
       "origem": "busca: smartwatch",
       "foto": "assets/smartwatch-samsung-galaxy-fit3-display-1-6-pra.jpg",
-      "visto_em": "2026-12-22",
+      "visto_em": "2026-12-23",
       "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 22/12/2026."
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 23/12/2026."
     },
     {
       "id": "air-fryer-oven-philco-11l-8-funcoes-visor-1800",
@@ -272,22 +303,6 @@
       "visto_em": "2026-12-22",
       "destaque": false,
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 22/12/2026."
-    },
-    {
-      "id": "furadeira-de-impacto-gsb-13-re-m-750w-127v-em-",
-      "titulo": "Furadeira de Impacto GSB 13 RE-M 750W 127V em maleta Bosch",
-      "categoria": "ferramentas",
-      "preco": 399.9,
-      "preco_antigo": 882.0,
-      "desconto": 55,
-      "produto_url": "https://www.amazon.com.br/dp/B0C51C4ZTZ",
-      "link": "https://www.amazon.com.br/dp/B0C51C4ZTZ?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: furadeira sem fio",
-      "foto": "assets/furadeira-de-impacto-gsb-13-re-m-750w-127v-em-.jpg",
-      "visto_em": "2026-12-21",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 21/12/2026."
     },
     {
       "id": "jogo-de-cama-casal-percal-400-fios-ponto-palit",
@@ -433,22 +448,6 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 22/12/2026."
     },
     {
-      "id": "songmics-organizador-de-armario-prateleira-de-",
-      "titulo": "SONGMICS Organizador de Armário, Prateleira de 2 Níveis para Debaixo da Pia com Gavetas Deslizantes, Empilhável para Coz",
-      "categoria": "casa",
-      "preco": 70.3,
-      "preco_antigo": 110.33,
-      "desconto": 36,
-      "produto_url": "https://www.amazon.com.br/dp/B0CPSSG11V",
-      "link": "https://www.amazon.com.br/dp/B0CPSSG11V?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: organizador de armario",
-      "foto": "assets/songmics-organizador-de-armario-prateleira-de-.jpg",
-      "visto_em": "2026-12-23",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 23/12/2026."
-    },
-    {
       "id": "jbl-tune-530bt-fone-bluetooth-over-ear-sem-fio",
       "titulo": "JBL Tune 530BT Fone Bluetooth Over-Ear Sem Fio Preto",
       "categoria": "eletronicos",
@@ -460,6 +459,22 @@
       "loja": "Amazon",
       "origem": "busca: fone de ouvido bluetooth",
       "foto": "assets/jbl-tune-530bt-fone-bluetooth-over-ear-sem-fio.jpg",
+      "visto_em": "2026-12-23",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 23/12/2026."
+    },
+    {
+      "id": "songmics-organizador-de-armario-prateleira-de-",
+      "titulo": "SONGMICS Organizador de Armário, Prateleira de 2 Níveis para Debaixo da Pia com Gavetas Deslizantes, Empilhável para Coz",
+      "categoria": "casa",
+      "preco": 70.3,
+      "preco_antigo": 110.33,
+      "desconto": 36,
+      "produto_url": "https://www.amazon.com.br/dp/B0CPSSG11V",
+      "link": "https://www.amazon.com.br/dp/B0CPSSG11V?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: organizador de armario",
+      "foto": "assets/songmics-organizador-de-armario-prateleira-de-.jpg",
       "visto_em": "2026-12-23",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 23/12/2026."
@@ -529,36 +544,20 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 22/12/2026."
     },
     {
-      "id": "bettdow-smartwatch-relogio-smartwatch-com-ecra",
-      "titulo": "Bettdow SmartWatch, relogio smartwatch com Ecrã tátil e Alexa, à prova d'água IP68, relogio feminino e masculino, com 10",
-      "categoria": "eletronicos",
-      "preco": 134.46,
-      "preco_antigo": 186.0,
-      "desconto": 28,
-      "produto_url": "https://www.amazon.com.br/dp/B0DNHGQHMY",
-      "link": "https://www.amazon.com.br/dp/B0DNHGQHMY?tag=achadelo-20",
+      "id": "black-decker-furadeira-e-parafusadeira-de-impa",
+      "titulo": "BLACK+DECKER Furadeira e Parafusadeira de Impacto à Bateria 20V BCD704C1 110V",
+      "categoria": "ferramentas",
+      "preco": 354.82,
+      "preco_antigo": 499.0,
+      "desconto": 29,
+      "produto_url": "https://www.amazon.com.br/dp/B083ZZ1RV2",
+      "link": "https://www.amazon.com.br/dp/B083ZZ1RV2?tag=achadelo-20",
       "loja": "Amazon",
-      "origem": "busca: smartwatch",
-      "foto": "assets/bettdow-smartwatch-relogio-smartwatch-com-ecra.jpg",
-      "visto_em": "2026-12-22",
+      "origem": "busca: furadeira sem fio",
+      "foto": "assets/black-decker-furadeira-e-parafusadeira-de-impa.jpg",
+      "visto_em": "2026-12-23",
       "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 22/12/2026."
-    },
-    {
-      "id": "fone-de-ouvido-philco-bluetooth-5-4-preto-pfo0",
-      "titulo": "Fone de Ouvido Philco Bluetooth 5.4 Preto PFO09P",
-      "categoria": "eletronicos",
-      "preco": 99.0,
-      "preco_antigo": 137.0,
-      "desconto": 28,
-      "produto_url": "https://www.amazon.com.br/dp/B0GZHS536T",
-      "link": "https://www.amazon.com.br/dp/B0GZHS536T?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: fone de ouvido bluetooth",
-      "foto": "assets/fone-de-ouvido-philco-bluetooth-5-4-preto-pfo0.jpg",
-      "visto_em": "2026-12-21",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 21/12/2026."
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 23/12/2026."
     },
     {
       "id": "fone-de-ouvido-sem-fio-jbl-bluetooth-wave-beam",
@@ -588,9 +587,9 @@
       "loja": "Amazon",
       "origem": "busca: kit de chaves e ferramentas",
       "foto": "assets/eda-chave-de-fenda-jogo-com-5-pecas-excellent.jpg",
-      "visto_em": "2026-12-22",
+      "visto_em": "2026-12-23",
       "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 22/12/2026."
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 23/12/2026."
     },
     {
       "id": "bettdow-smartwatch-gps-relogio-smartwatch-masc",
@@ -609,35 +608,20 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 23/12/2026."
     },
     {
-      "id": "black-decker-furadeira-e-parafusadeira-de-impa",
-      "titulo": "BLACK+DECKER Furadeira e Parafusadeira de Impacto à Bateria 20V BCD704C1 110V",
-      "categoria": "ferramentas",
-      "preco": 394.24,
-      "preco_antigo": 499.0,
-      "desconto": 21,
-      "produto_url": "https://www.amazon.com.br/dp/B083ZZ1RV2",
-      "link": "https://www.amazon.com.br/dp/B083ZZ1RV2?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: furadeira sem fio",
-      "foto": "assets/black-decker-furadeira-e-parafusadeira-de-impa.jpg",
-      "visto_em": "2026-12-21",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 21/12/2026."
-    },
-    {
-      "id": "lg-ultragear-monitor-gamer-27-ips-144hz-na",
-      "titulo": "LG UltraGear Monitor Gamer 27\" IPS, 144Hz Nativo, 1ms (MBR), Full HD (1920x1080), HDR10, NVIDIA G-SYNC, AMD FreeSync, Preto - 27G411B",
+      "id": "bettdow-smartwatch-relogio-smartwatch-com-ecra",
+      "titulo": "Bettdow SmartWatch, relogio smartwatch com Ecrã tátil e Alexa, à prova d'água IP68, relogio feminino e masculino, com 10",
       "categoria": "eletronicos",
-      "preco": 841.59,
-      "preco_antigo": 1039.0,
-      "desconto": 19,
-      "foto": "assets/lg-ultragear-monitor-gamer-27-ips-144hz-na.jpg",
-      "loja": "Mercado Livre",
-      "link": "https://meli.la/1d7PN3e",
-      "produto_url": "https://www.mercadolivre.com.br/lg-ultragear-monitor-gamer-27-ips-144hz-nativo-1ms-mbr-full-hd-1920x1080-hdr10-nvidia-g-sync-amd-freesync-preto-27g411b/p/MLB79391475?sid=bookmarks",
-      "visto_em": "2026-12-22",
+      "preco": 134.46,
+      "preco_antigo": 149.0,
+      "desconto": 10,
+      "produto_url": "https://www.amazon.com.br/dp/B0DNHGQHMY",
+      "link": "https://www.amazon.com.br/dp/B0DNHGQHMY?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: smartwatch",
+      "foto": "assets/bettdow-smartwatch-relogio-smartwatch-com-ecra.jpg",
+      "visto_em": "2026-12-23",
       "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 22/12/2026."
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 23/12/2026."
     }
   ]
 }
