@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-22",
-  "atualizado": "2026-12-22T21:05:54-03:00",
+  "atualizado": "2026-12-22T22:41:11-03:00",
   "destaque": {
     "codigo": "COMPRAS",
     "desconto": "15% OFF",
@@ -14,14 +14,14 @@
       "desconto": "15% OFF",
       "loja": "Mercado Livre",
       "condicao": "15% OFF acima de R$ 159, limite R$ 40 OFF",
-      "hora": "21:00"
+      "hora": "22:30"
     },
     {
       "codigo": "41MELI",
       "desconto": "10% OFF",
       "loja": "Mercado Livre",
       "condicao": "10% OFF acima de R$ 299, limite R$ 80 OFF",
-      "hora": "21:00"
+      "hora": "22:30"
     },
     {
       "codigo": "HSMELI",
@@ -35,49 +35,49 @@
       "desconto": "10% OFF",
       "loja": "Mercado Livre",
       "condicao": "10% OFF acima de R$ 159, limite R$ 40 OFF",
-      "hora": "21:00"
+      "hora": "22:30"
     },
     {
       "codigo": "LVMELI",
       "desconto": "10% OFF",
       "loja": "Mercado Livre",
       "condicao": "10% OFF acima de R$ 89, limite R$ 40 OFF",
-      "hora": "21:00"
+      "hora": "22:30"
     },
     {
       "codigo": "MELI11",
       "desconto": "15% OFF",
       "loja": "Mercado Livre",
       "condicao": "15% OFF acima de R$ 80, limite R$ 30 OFF",
-      "hora": "21:00"
+      "hora": "22:30"
     },
     {
       "codigo": "MELI5L",
       "desconto": "R$ 40 OFF",
       "loja": "Mercado Livre",
       "condicao": "R$ 40 OFF acima de R$ 399",
-      "hora": "21:00"
+      "hora": "22:30"
     },
     {
       "codigo": "MELIJFT",
       "desconto": "20% OFF",
       "loja": "Mercado Livre",
       "condicao": "20% OFF acima de R$ 149, limite R$ 40 OFF",
-      "hora": "21:00"
+      "hora": "22:30"
     },
     {
       "codigo": "MELITD",
       "desconto": "15% OFF",
       "loja": "Mercado Livre",
       "condicao": "15% OFF acima de R$ 89, limite R$ 20 OFF",
-      "hora": "21:00"
+      "hora": "22:30"
     },
     {
       "codigo": "NATALCETAPHIL",
       "desconto": "",
       "loja": "Mercado Livre",
       "condicao": "Cetaphil Loção Hidratante Corporal e Facial para Pele Sensível, Normal a Seca 1L - Hidratação 48h R$ 90,00 em 4x sem…",
-      "hora": "21:00"
+      "hora": "22:30"
     },
     {
       "codigo": "NATALDIVERTIDO",
@@ -91,42 +91,42 @@
       "desconto": "20% OFF",
       "loja": "C&A",
       "condicao": "20% OFF sem mínimo",
-      "hora": "21:00"
+      "hora": "22:30"
     },
     {
       "codigo": "NATALZAF12",
       "desconto": "12% OFF",
       "loja": "KaBuM!",
       "condicao": "12% OFF em Placas de Vídeo seleciondas",
-      "hora": "21:00"
+      "hora": "22:30"
     },
     {
       "codigo": "PRESENTE",
       "desconto": "",
       "loja": "KaBuM!",
       "condicao": "Mouse Gamer Sem Fio Havit Houyi-M4 Pro X, Sensor PAW3311, 22000 Dpi, Com Dock de Carregamento R$ 95 Cupom: PRESENTE…",
-      "hora": "21:00"
+      "hora": "22:30"
     },
     {
       "codigo": "NATAL2026",
       "desconto": "R$30 OFF",
       "loja": "Pague Menos",
       "condicao": "R$30 OFF em R$200",
-      "hora": "21:00"
+      "hora": "22:30"
     },
     {
       "codigo": "C4PRIC0RN10",
       "desconto": "R$ 10,00 OFF",
       "loja": "Shopee",
       "condicao": "R$ 10,00 OFF em R$ 40,00",
-      "hora": "21:00"
+      "hora": "22:30"
     },
     {
       "codigo": "T3RRYN0ST34M4M0S",
       "desconto": "R$ 20,00 OFF",
       "loja": "Shopee",
       "condicao": "R$ 20,00 OFF em R$ 60,00",
-      "hora": "21:00"
+      "hora": "22:30"
     }
   ]
 }
