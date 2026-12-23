@@ -465,6 +465,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 23/12/2026."
     },
     {
+      "id": "jogo-de-cama-casal-padrao-percal-400-fios-pont",
+      "titulo": "Jogo de Cama Casal Padrão Percal 400 Fios Ponto Palito 04 Peças, Antiácaro, Não faz bolinha Toque Extra Macio – Azul",
+      "categoria": "casa",
+      "preco": 72.05,
+      "preco_antigo": 108.99,
+      "desconto": 34,
+      "produto_url": "https://www.amazon.com.br/dp/B0CL7SHVZ7",
+      "link": "https://www.amazon.com.br/dp/B0CL7SHVZ7?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: jogo de lençol casal",
+      "foto": "assets/jogo-de-cama-casal-padrao-percal-400-fios-pont.jpg",
+      "visto_em": "2026-12-23",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 23/12/2026."
+    },
+    {
       "id": "philips-fone-de-ouvido-sem-fio-tws-taq2000bk-0",
       "titulo": "PHILIPS, Fone de Ouvido Sem Fio TWS, TAQ2000BK/00, Bluetooth, Design Aberto Ear-Clip, Com Microfone, Até 28 horas de bat",
       "categoria": "eletronicos",
@@ -492,22 +508,6 @@
       "loja": "Amazon",
       "origem": "busca: fone de ouvido bluetooth",
       "foto": "assets/inava-fone-de-ouvido-bluetooth-bateria-30h-dri.jpg",
-      "visto_em": "2026-12-23",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 23/12/2026."
-    },
-    {
-      "id": "jogo-de-cama-casal-padrao-percal-400-fios-pont",
-      "titulo": "Jogo de Cama Casal Padrão Percal 400 Fios Ponto Palito 04 Peças, Antiácaro, Não faz bolinha Toque Extra Macio – Branco -",
-      "categoria": "casa",
-      "preco": 74.95,
-      "preco_antigo": 108.99,
-      "desconto": 31,
-      "produto_url": "https://www.amazon.com.br/dp/B0CL7VDNRG",
-      "link": "https://www.amazon.com.br/dp/B0CL7VDNRG?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: jogo de lençol casal",
-      "foto": "assets/jogo-de-cama-casal-padrao-percal-400-fios-pont.jpg",
       "visto_em": "2026-12-23",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 23/12/2026."
@@ -559,6 +559,22 @@
       "visto_em": "2026-12-21",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 21/12/2026."
+    },
+    {
+      "id": "fone-de-ouvido-sem-fio-jbl-bluetooth-wave-beam",
+      "titulo": "Fone de Ouvido Sem Fio, JBL, Bluetooth, Wave Beam 2, Intra Auricular, Sem Fio, Resistente À Água e Poeira - Preto",
+      "categoria": "eletronicos",
+      "preco": 269.11,
+      "preco_antigo": 369.0,
+      "desconto": 27,
+      "produto_url": "https://www.amazon.com.br/dp/B0DHL93XCN",
+      "link": "https://www.amazon.com.br/dp/B0DHL93XCN?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: fone de ouvido bluetooth",
+      "foto": "assets/fone-de-ouvido-sem-fio-jbl-bluetooth-wave-beam.jpg",
+      "visto_em": "2026-12-23",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 23/12/2026."
     },
     {
       "id": "eda-chave-de-fenda-jogo-com-5-pecas-excellent",
