@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-23",
-  "atualizado": "2026-12-23T11:53:23-03:00",
+  "atualizado": "2026-12-23T13:57:15-03:00",
   "destaque": {
     "codigo": "COMPRAS",
     "desconto": "15% OFF",
@@ -24,11 +24,18 @@
       "hora": "11:00"
     },
     {
+      "codigo": "BOASFESTAS",
+      "desconto": "",
+      "loja": "Mercado Livre",
+      "condicao": "CLÁSSICO Armani Beauty Perfume Masculino Acqua Di Giò Eau de Toilette 200ml R$ 619,00 parcelado Usem o cupom: BOASFESTAS",
+      "hora": "13:30"
+    },
+    {
       "codigo": "FORTUNAPRAIA",
       "desconto": "",
       "loja": "Mercado Livre",
       "condicao": "Óculos Esportivo Pace Premium Proteção Uv400 Baixa Ciclismo De R$ 199 por R$ 77 Use o Cupom: FORTUNAPRAIA Loja…",
-      "hora": "11:30"
+      "hora": "12:30"
     },
     {
       "codigo": "ICMELI",
@@ -70,7 +77,7 @@
       "desconto": "",
       "loja": "Mercado Livre",
       "condicao": "Perfume Rabanne Lady MiIIion EDP 80ml R$ 489 em 10x Use o Cupom: MELILI Vendido por Loja Oficial no ML",
-      "hora": "11:30"
+      "hora": "13:30"
     },
     {
       "codigo": "MELITD",
@@ -91,7 +98,7 @@
       "desconto": "25% OFF",
       "loja": "C&A",
       "condicao": "25% OFF sem mínimo em",
-      "hora": "11:30"
+      "hora": "13:30"
     },
     {
       "codigo": "MAISPROMO",
@@ -119,7 +126,7 @@
       "desconto": "30% OFF",
       "loja": "Outras lojas",
       "condicao": "30% OFF sem mínimo",
-      "hora": "11:30"
+      "hora": "13:30"
     },
     {
       "codigo": "NATAL2026",
@@ -133,35 +140,42 @@
       "desconto": "R$ 5,00 OFF",
       "loja": "Shopee",
       "condicao": "R$ 5,00 OFF em R$ 25,00",
-      "hora": "11:30"
+      "hora": "13:30"
     },
     {
       "codigo": "5D3Z25UP",
       "desconto": "R$ 5,00 OFF",
       "loja": "Shopee",
       "condicao": "R$ 5,00 OFF em R$ 25,00",
-      "hora": "11:30"
+      "hora": "13:30"
     },
     {
       "codigo": "F1N4LD04N0SH0",
       "desconto": "R$ 70,00 OFF",
       "loja": "Shopee",
       "condicao": "R$ 70,00 OFF em R$ 350,00",
-      "hora": "11:30"
+      "hora": "13:30"
+    },
+    {
+      "codigo": "F3L1ZN4T4LSH0",
+      "desconto": "R$ 20,00 OFF",
+      "loja": "Shopee",
+      "condicao": "R$ 20,00 OFF em R$ 99,00",
+      "hora": "13:30"
     },
     {
       "codigo": "T0PTR3NDYS",
       "desconto": "R$ 20,00 OFF",
       "loja": "Shopee",
       "condicao": "R$ 20,00 OFF em R$ 60,00",
-      "hora": "11:30"
+      "hora": "13:30"
     },
     {
       "codigo": "T3RRYN0ST34M4M0S",
       "desconto": "R$ 20,00 OFF",
       "loja": "Shopee",
       "condicao": "R$ 20,00 OFF em R$ 60,00",
-      "hora": "11:30"
+      "hora": "13:30"
     }
   ]
 }

@@ -321,6 +321,22 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 21/12/2026."
     },
     {
+      "id": "jogo-de-panelas-rochedo-expert-chocolate-5-pec",
+      "titulo": "Jogo de Panelas Rochedo Expert Chocolate 5 peças",
+      "categoria": "cozinha",
+      "preco": 299.0,
+      "preco_antigo": 629.99,
+      "desconto": 53,
+      "produto_url": "https://www.amazon.com.br/dp/B0DKG6MCGF",
+      "link": "https://www.amazon.com.br/dp/B0DKG6MCGF?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: jogo de panelas antiaderente",
+      "foto": "assets/jogo-de-panelas-rochedo-expert-chocolate-5-pec.jpg",
+      "visto_em": "2026-12-23",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 23/12/2026."
+    },
+    {
       "id": "britania-fritadeira-air-fryer-bfr37-revestimen",
       "titulo": "Britânia Fritadeira Air Fryer BFR37 Revestimento Dura Mais 4,2L 1500W 220V 4 litros",
       "categoria": "cozinha",
@@ -446,6 +462,22 @@
       "visto_em": "2026-12-22",
       "destaque": false,
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 22/12/2026."
+    },
+    {
+      "id": "fone-de-ouvido-bluetooth-5-4-com-25h-de-bateri",
+      "titulo": "Fone de Ouvido Bluetooth 5.4,com 25H de Bateria,À Prova d'Água",
+      "categoria": "eletronicos",
+      "preco": 37.05,
+      "preco_antigo": 59.0,
+      "desconto": 37,
+      "produto_url": "https://www.amazon.com.br/dp/B0GWPCR1GG",
+      "link": "https://www.amazon.com.br/dp/B0GWPCR1GG?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: fone de ouvido bluetooth",
+      "foto": "assets/fone-de-ouvido-bluetooth-5-4-com-25h-de-bateri.jpg",
+      "visto_em": "2026-12-23",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 23/12/2026."
     },
     {
       "id": "jbl-tune-530bt-fone-bluetooth-over-ear-sem-fio",
