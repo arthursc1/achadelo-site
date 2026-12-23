@@ -593,6 +593,22 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 22/12/2026."
     },
     {
+      "id": "bettdow-smartwatch-gps-relogio-smartwatch-masc",
+      "titulo": "Bettdow SmartWatch GPS, Relogio Smartwatch Masculino e Feminino, 1,43 polegadas HD AMOLED, chamada Bluetooth, Esportivos",
+      "categoria": "eletronicos",
+      "preco": 305.94,
+      "preco_antigo": 399.0,
+      "desconto": 23,
+      "produto_url": "https://www.amazon.com.br/dp/B0FQJZVD2S",
+      "link": "https://www.amazon.com.br/dp/B0FQJZVD2S?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: smartwatch",
+      "foto": "assets/bettdow-smartwatch-gps-relogio-smartwatch-masc.jpg",
+      "visto_em": "2026-12-23",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 23/12/2026."
+    },
+    {
       "id": "black-decker-furadeira-e-parafusadeira-de-impa",
       "titulo": "BLACK+DECKER Furadeira e Parafusadeira de Impacto à Bateria 20V BCD704C1 110V",
       "categoria": "ferramentas",
