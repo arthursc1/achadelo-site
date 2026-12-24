@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-24",
-  "atualizado": "2026-12-24T11:55:06-03:00",
+  "atualizado": "2026-12-24T14:10:47-03:00",
   "destaque": {
     "codigo": "COMPRAS",
     "desconto": "15% OFF",
@@ -10,95 +10,109 @@
   },
   "cupons": [
     {
+      "codigo": "7WMELI",
+      "desconto": "15% OFF",
+      "loja": "Mercado Livre",
+      "condicao": "15% OFF acima de R$ 299, limite R$ 80 OFF",
+      "hora": "14:00"
+    },
+    {
       "codigo": "AFILIADOSVW10",
       "desconto": "10% OFF",
       "loja": "Mercado Livre",
       "condicao": "10% OFF acima de R$ 100, limite R$ 30 OFF",
-      "hora": "11:30"
+      "hora": "14:00"
     },
     {
       "codigo": "FORTUNAPRAIA",
       "desconto": "",
       "loja": "Mercado Livre",
       "condicao": "Óculos De Sol Steampunk Alok Quadrado Original Uv400 Premium R$ 62 á Vista Cupom: FORTUNAPRAIA",
-      "hora": "11:30"
+      "hora": "13:30"
     },
     {
       "codigo": "IDMELI356",
       "desconto": "10% OFF",
       "loja": "Mercado Livre",
       "condicao": "10% OFF acima de R$ 149, limite R$ 40 OFF",
-      "hora": "11:30"
+      "hora": "14:00"
+    },
+    {
+      "codigo": "MELI8J",
+      "desconto": "15% OFF",
+      "loja": "Mercado Livre",
+      "condicao": "15% OFF acima de R$ 159, limite R$ 40 OFF",
+      "hora": "14:00"
     },
     {
       "codigo": "MELI8W",
       "desconto": "R$ 40 OFF",
       "loja": "Mercado Livre",
       "condicao": "R$ 40 OFF acima de R$ 399",
-      "hora": "11:30"
+      "hora": "14:00"
     },
     {
       "codigo": "MELIJS",
       "desconto": "15% OFF",
       "loja": "Mercado Livre",
       "condicao": "15% OFF acima de R$ 89, limite R$ 40 OFF",
-      "hora": "11:30"
+      "hora": "14:00"
     },
     {
       "codigo": "JEANS",
       "desconto": "25% OFF",
       "loja": "C&A",
       "condicao": "25% OFF sem mínimo em",
-      "hora": "11:30"
+      "hora": "12:00"
     },
     {
       "codigo": "AGORAVAI",
       "desconto": "",
       "loja": "KaBuM!",
       "condicao": "Volante Logitech PRO WHEEL para Xbox Series X|S, Xbox One e PC 941-000193 R$ 4.979 Cupom: AGORAVAI",
-      "hora": "11:30"
+      "hora": "14:00"
     },
     {
       "codigo": "AMDNATALINO",
       "desconto": "",
       "loja": "KaBuM!",
       "condicao": "Processador AMD Ryzen 5 7600X3D, 4.1GHz (4.7GHz Max Turbo), Cache 96MB, 6 Núcleos, 12 Threads, AM5, Com Vídeo…",
-      "hora": "11:30"
+      "hora": "14:00"
     },
     {
       "codigo": "BOTAFORA",
       "desconto": "40% OFF",
       "loja": "KaBuM!",
       "condicao": "40% OFF em Jogos selecionados",
-      "hora": "11:30"
+      "hora": "12:30"
     },
     {
       "codigo": "INTELNOEL",
       "desconto": "",
       "loja": "KaBuM!",
       "condicao": "Processador Intel Core Ultra 5 225, 3.3GHz (4.9GHz Turbo), Cache 20MB, 10 Núcleos, 10 Threads, LGA 1851, Com Vídeo…",
-      "hora": "11:30"
+      "hora": "14:00"
     },
     {
       "codigo": "KORUJAO12",
       "desconto": "12% OFF",
       "loja": "KaBuM!",
       "condicao": "12% OFF em placas de vídeos selecionadas",
-      "hora": "11:30"
+      "hora": "14:00"
     },
     {
       "codigo": "NATALZF12",
       "desconto": "12% OFF",
       "loja": "KaBuM!",
       "condicao": "12% OFF em Placas de Vídeo selecionadas",
-      "hora": "11:30"
+      "hora": "14:00"
     },
     {
       "codigo": "PRESENTE",
       "desconto": "",
       "loja": "KaBuM!",
-      "condicao": "Suporte de Monitor KABUM! essentials + KBM! GAMING SME100, Articulado, Monitores de 13 a 32 polegadas KESME100PT R$…",
-      "hora": "11:30"
+      "condicao": "Water Cooler Asus Lc 360 ARGB, 360mm, AMD e INTEL, Preto R$ 303 Cupom: PRESENTE",
+      "hora": "14:00"
     },
     {
       "codigo": "QUERO30",
@@ -112,7 +126,7 @@
       "desconto": "R$ 20,00 OFF",
       "loja": "Shopee",
       "condicao": "R$ 20,00 OFF em R$ 99,00",
-      "hora": "11:30"
+      "hora": "14:00"
     },
     {
       "codigo": "5D3Z25UP",
@@ -126,7 +140,7 @@
       "desconto": "R$ 20,00 OFF",
       "loja": "Shopee",
       "condicao": "R$ 20,00 OFF em R$ 99,00",
-      "hora": "11:30"
+      "hora": "14:00"
     },
     {
       "codigo": "T0PTR3NDYS",
