@@ -482,6 +482,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 23/12/2026."
     },
     {
+      "id": "smartwatch-feminino-1-83-full-touch-assistente",
+      "titulo": "SmartWatch Feminino 1.83\" Full Touch, Assistente de voz Alexa, IP68 a Prova d'Agua, Ligagoes Bluetooth, 100+ Modos Espor",
+      "categoria": "eletronicos",
+      "preco": 89.35,
+      "preco_antigo": 139.0,
+      "desconto": 36,
+      "produto_url": "https://www.amazon.com.br/dp/B0HRLCRMFS",
+      "link": "https://www.amazon.com.br/dp/B0HRLCRMFS?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: smartwatch",
+      "foto": "assets/smartwatch-feminino-1-83-full-touch-assistente.jpg",
+      "visto_em": "2026-12-24",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 24/12/2026."
+    },
+    {
       "id": "acrimet-organizador-modular-de-gavetas-transpa",
       "titulo": "Acrimet Organizador Modular de Gavetas Transparente, Kit com 4 Potes",
       "categoria": "casa",
