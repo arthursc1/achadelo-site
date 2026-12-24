@@ -418,6 +418,22 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 22/12/2026."
     },
     {
+      "id": "inava-headphone-bluethooth-25h-audio-hi-res-he",
+      "titulo": "INAVA Headphone Bluethooth, 25h, Áudio Hi-Res, Headset com Microfone, ENC, Fone de Ouvido Bluetooth, Suitable for Travel",
+      "categoria": "eletronicos",
+      "preco": 79.98,
+      "preco_antigo": 129.9,
+      "desconto": 38,
+      "produto_url": "https://www.amazon.com.br/dp/B0GQZCKB11",
+      "link": "https://www.amazon.com.br/dp/B0GQZCKB11?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: fone de ouvido bluetooth",
+      "foto": "assets/inava-headphone-bluethooth-25h-audio-hi-res-he.jpg",
+      "visto_em": "2026-12-24",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 24/12/2026."
+    },
+    {
       "id": "fone-de-ouvido-sem-fio-jbl-bluetooth-wave-beam",
       "titulo": "Fone de Ouvido Sem Fio, JBL, Bluetooth, Wave Beam 2, Intra Auricular, Sem Fio, Resistente À Água e Poeira - Preto",
       "categoria": "eletronicos",
