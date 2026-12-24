@@ -355,6 +355,22 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 24/12/2026."
     },
     {
+      "id": "ou-organizador-multiuso-para-armarios-branco-l",
+      "titulo": "Ou Organizador Multiuso para Armários Branco Linha Level",
+      "categoria": "casa",
+      "preco": 19.99,
+      "preco_antigo": 37.9,
+      "desconto": 47,
+      "produto_url": "https://www.amazon.com.br/dp/B084RCTKWM",
+      "link": "https://www.amazon.com.br/dp/B084RCTKWM?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: organizador de armario",
+      "foto": "assets/ou-organizador-multiuso-para-armarios-branco-l.jpg",
+      "visto_em": "2026-12-24",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 24/12/2026."
+    },
+    {
       "id": "fone-de-ouvido-sem-fio-jbl-bluetooth-wave-buds",
       "titulo": "Fone de Ouvido Sem Fio, JBL, Bluetooth, Wave Buds 2, Intra Auricular, Sem Fio, Resistente À Água e Poeira - Preto",
       "categoria": "eletronicos",
