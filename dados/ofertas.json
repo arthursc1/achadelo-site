@@ -306,6 +306,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 24/12/2026."
     },
     {
+      "id": "britania-fritadeira-air-fryer-bfr37-revestimen",
+      "titulo": "Britânia Fritadeira Air Fryer BFR37 Revestimento Dura Mais 4,2L 1500W 220V 4 litros",
+      "categoria": "cozinha",
+      "preco": 189.9,
+      "preco_antigo": 405.82,
+      "desconto": 53,
+      "produto_url": "https://www.amazon.com.br/dp/B0CQKKRWMQ",
+      "link": "https://www.amazon.com.br/dp/B0CQKKRWMQ?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: air fryer",
+      "foto": "assets/britania-fritadeira-air-fryer-bfr37-revestimen.jpg",
+      "visto_em": "2026-12-24",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 24/12/2026."
+    },
+    {
       "id": "jogo-de-panelas-rochedo-expert-chocolate-5-pec",
       "titulo": "Jogo de Panelas Rochedo Expert Chocolate 5 peças",
       "categoria": "cozinha",
@@ -655,6 +671,22 @@
       "visto_em": "2026-12-23",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 23/12/2026."
+    },
+    {
+      "id": "smartwatch-homens-feminino-1-83-full-touch-ip6",
+      "titulo": "SmartWatch Homens Feminino 1.83\" Full Touch,IP68 a Prova d'Agua, Ligagoes Bluetooth, 110+ Modos Esportivos,Notificagoes ",
+      "categoria": "eletronicos",
+      "preco": 153.42,
+      "preco_antigo": 199.99,
+      "desconto": 23,
+      "produto_url": "https://www.amazon.com.br/dp/B0HF87XV1H",
+      "link": "https://www.amazon.com.br/dp/B0HF87XV1H?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: smartwatch",
+      "foto": "assets/smartwatch-homens-feminino-1-83-full-touch-ip6.jpg",
+      "visto_em": "2026-12-24",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 24/12/2026."
     },
     {
       "id": "bettdow-smartwatch-gps-relogio-smartwatch-masc",
