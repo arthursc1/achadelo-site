@@ -355,6 +355,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 24/12/2026."
     },
     {
+      "id": "acrimet-organizador-modular-de-gavetas-transpa",
+      "titulo": "Acrimet Organizador Modular de Gavetas Transparente, Kit com 10 Potes",
+      "categoria": "casa",
+      "preco": 44.9,
+      "preco_antigo": 82.62,
+      "desconto": 46,
+      "produto_url": "https://www.amazon.com.br/dp/B0CPTD7WH3",
+      "link": "https://www.amazon.com.br/dp/B0CPTD7WH3?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: organizador de armario",
+      "foto": "assets/acrimet-organizador-modular-de-gavetas-transpa.jpg",
+      "visto_em": "2026-12-25",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 25/12/2026."
+    },
+    {
       "id": "fone-de-ouvido-sem-fio-jbl-bluetooth-wave-buds",
       "titulo": "Fone de Ouvido Sem Fio, JBL, Bluetooth, Wave Buds 2, Intra Auricular, Sem Fio, Resistente À Água e Poeira - Preto",
       "categoria": "eletronicos",
@@ -419,6 +435,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 24/12/2026."
     },
     {
+      "id": "iowodo-smartwatch-com-gps-e-ia-da-gpt-1-83-hd-",
+      "titulo": "IOWODO Smartwatch com GPS e IA (DA GPT) - 1.83\" HD, Bateria 600mAh, Lanterna LED, 100+ Modos Esportivos, Chamadas Blueto",
+      "categoria": "eletronicos",
+      "preco": 379.05,
+      "preco_antigo": 599.0,
+      "desconto": 37,
+      "produto_url": "https://www.amazon.com.br/dp/B0HSXQK4CZ",
+      "link": "https://www.amazon.com.br/dp/B0HSXQK4CZ?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: smartwatch",
+      "foto": "assets/iowodo-smartwatch-com-gps-e-ia-da-gpt-1-83-hd-.jpg",
+      "visto_em": "2026-12-25",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 25/12/2026."
+    },
+    {
       "id": "fone-de-ouvido-sem-fio-jbl-bluetooth-wave-beam",
       "titulo": "Fone de Ouvido Sem Fio, JBL, Bluetooth, Wave Beam 2, Intra Auricular, Sem Fio, Resistente À Água e Poeira - Preto",
       "categoria": "eletronicos",
@@ -481,22 +513,6 @@
       "visto_em": "2026-12-24",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 24/12/2026."
-    },
-    {
-      "id": "acrimet-organizador-modular-de-gavetas-transpa",
-      "titulo": "Acrimet Organizador Modular de Gavetas Transparente, Kit com 4 Potes",
-      "categoria": "casa",
-      "preco": 29.0,
-      "preco_antigo": 44.99,
-      "desconto": 36,
-      "produto_url": "https://www.amazon.com.br/dp/B0947B49P7",
-      "link": "https://www.amazon.com.br/dp/B0947B49P7?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: organizador de armario",
-      "foto": "assets/acrimet-organizador-modular-de-gavetas-transpa.jpg",
-      "visto_em": "2026-12-24",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 24/12/2026."
     },
     {
       "id": "jbl-tune-530bt-fone-bluetooth-over-ear-sem-fio",
