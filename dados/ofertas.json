@@ -195,6 +195,22 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 26/12/2026."
     },
     {
+      "id": "jogo-lencol-casal-3-pecas-400-fios-100-algodao",
+      "titulo": "Jogo Lençol Casal 3 Peças 400 Fios 100% Algodão Premium (Bege)",
+      "categoria": "casa",
+      "preco": 53.19,
+      "preco_antigo": 129.0,
+      "desconto": 59,
+      "produto_url": "https://www.amazon.com.br/dp/B0C1LL2LYW",
+      "link": "https://www.amazon.com.br/dp/B0C1LL2LYW?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: jogo de lençol casal",
+      "foto": "assets/jogo-lencol-casal-3-pecas-400-fios-100-algodao.jpg",
+      "visto_em": "2026-12-26",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 26/12/2026."
+    },
+    {
       "id": "samsung-galaxy-watch8-smartwatch-40mm-bt-galax",
       "titulo": "Samsung Galaxy Watch8 Smartwatch 40mm BT, Galaxy AI - Grafite",
       "categoria": "eletronicos",
@@ -241,6 +257,22 @@
       "visto_em": "2026-12-26",
       "destaque": false,
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 26/12/2026."
+    },
+    {
+      "id": "fone-de-ouvido-bluetooth-philco-anc-50h-rose-g",
+      "titulo": "Fone de Ouvido Bluetooth Philco ANC 50h Rose Gold PFO09G",
+      "categoria": "eletronicos",
+      "preco": 84.55,
+      "preco_antigo": 189.0,
+      "desconto": 55,
+      "produto_url": "https://www.amazon.com.br/dp/B0H27H2Q8Z",
+      "link": "https://www.amazon.com.br/dp/B0H27H2Q8Z?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: fone de ouvido bluetooth",
+      "foto": "assets/fone-de-ouvido-bluetooth-philco-anc-50h-rose-g.jpg",
+      "visto_em": "2026-12-26",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 26/12/2026."
     },
     {
       "id": "house-organizer-jogo-de-panelas-antiaderente-c",
