@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-25",
+  "atualizado": "2026-12-26",
   "aviso": "Cada oferta precisa de: título, categoria, preço, preço antigo, desconto, foto, loja, link de afiliado real e a data em que o preço foi conferido. A categoria precisa estar na lista permitida pelo programa do Mercado Livre (ver docs/programas/mercadolivre.md).",
   "categorias": [
     {
@@ -50,6 +50,22 @@
       "visto_em": "2026-12-25",
       "destaque": false,
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 25/12/2026."
+    },
+    {
+      "id": "fritadeira-diamondtech-oster-6l-com-visor-tran",
+      "titulo": "Fritadeira DiamondTech Oster 6L com Visor Transparente - 220V",
+      "categoria": "cozinha",
+      "preco": 336.41,
+      "preco_antigo": 999.0,
+      "desconto": 66,
+      "produto_url": "https://www.amazon.com.br/dp/B0DKY6272P",
+      "link": "https://www.amazon.com.br/dp/B0DKY6272P?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: air fryer",
+      "foto": "assets/fritadeira-diamondtech-oster-6l-com-visor-tran.jpg",
+      "visto_em": "2026-12-26",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 26/12/2026."
     },
     {
       "id": "smartwatch-samsung-galaxy-fit3-display-1-6-gra",
@@ -179,22 +195,6 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 25/12/2026."
     },
     {
-      "id": "jogo-lencol-casal-3-pecas-400-fios-100-algodao",
-      "titulo": "Jogo Lençol Casal 3 Peças 400 Fios 100% Algodão Premium (Bege)",
-      "categoria": "casa",
-      "preco": 53.19,
-      "preco_antigo": 129.0,
-      "desconto": 59,
-      "produto_url": "https://www.amazon.com.br/dp/B0C1LL2LYW",
-      "link": "https://www.amazon.com.br/dp/B0C1LL2LYW?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: jogo de lençol casal",
-      "foto": "assets/jogo-lencol-casal-3-pecas-400-fios-100-algodao.jpg",
-      "visto_em": "2026-12-23",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 23/12/2026."
-    },
-    {
       "id": "air-fryer-oven-philco-11l-8-funcoes-visor-1800",
       "titulo": "Air Fryer Oven Philco 11L 8 Funções Visor 1800W PAF11B 127V",
       "categoria": "cozinha",
@@ -209,38 +209,6 @@
       "visto_em": "2026-12-25",
       "destaque": false,
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 25/12/2026."
-    },
-    {
-      "id": "samsung-galaxy-watch8-smartwatch-40mm-bt-galax",
-      "titulo": "Samsung Galaxy Watch8 Smartwatch 40mm BT, Galaxy AI - Grafite",
-      "categoria": "eletronicos",
-      "preco": 995.85,
-      "preco_antigo": 2399.0,
-      "desconto": 58,
-      "produto_url": "https://www.amazon.com.br/dp/B0FDX5NC1G",
-      "link": "https://www.amazon.com.br/dp/B0FDX5NC1G?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: smartwatch",
-      "foto": "assets/samsung-galaxy-watch8-smartwatch-40mm-bt-galax.jpg",
-      "visto_em": "2026-12-23",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 23/12/2026."
-    },
-    {
-      "id": "smartwatch-samsung-galaxy-fit3-display-1-6-pra",
-      "titulo": "Smartwatch Samsung Galaxy Fit3 Display 1.6\" Prata",
-      "categoria": "eletronicos",
-      "preco": 236.55,
-      "preco_antigo": 549.0,
-      "desconto": 57,
-      "produto_url": "https://www.amazon.com.br/dp/B0CVCG6S9C",
-      "link": "https://www.amazon.com.br/dp/B0CVCG6S9C?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: smartwatch",
-      "foto": "assets/smartwatch-samsung-galaxy-fit3-display-1-6-pra.jpg",
-      "visto_em": "2026-12-23",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 23/12/2026."
     },
     {
       "id": "house-organizer-jogo-de-panelas-antiaderente-c",
@@ -289,22 +257,6 @@
       "visto_em": "2026-12-24",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 24/12/2026."
-    },
-    {
-      "id": "jogo-de-panelas-rochedo-expert-chocolate-5-pec",
-      "titulo": "Jogo de Panelas Rochedo Expert Chocolate 5 peças",
-      "categoria": "cozinha",
-      "preco": 299.0,
-      "preco_antigo": 629.99,
-      "desconto": 53,
-      "produto_url": "https://www.amazon.com.br/dp/B0DKG6MCGF",
-      "link": "https://www.amazon.com.br/dp/B0DKG6MCGF?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: jogo de panelas antiaderente",
-      "foto": "assets/jogo-de-panelas-rochedo-expert-chocolate-5-pec.jpg",
-      "visto_em": "2026-12-23",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 23/12/2026."
     },
     {
       "id": "wap-parafusadeira-e-furadeira-com-impacto-a-ba",
@@ -371,20 +323,20 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 24/12/2026."
     },
     {
-      "id": "soundcore-p30i-da-anker-anc-fone-de-ouvido-blu",
-      "titulo": "soundcore P30i da Anker, ANC Fone de Ouvido Bluetooth 5.4 Sem Fio, TWS",
-      "categoria": "eletronicos",
-      "preco": 198.55,
-      "preco_antigo": 369.0,
+      "id": "acrimet-organizador-modular-de-gavetas-transpa",
+      "titulo": "Acrimet Organizador Modular de Gavetas Transparente, Kit com 10 Potes",
+      "categoria": "casa",
+      "preco": 44.9,
+      "preco_antigo": 82.62,
       "desconto": 46,
-      "produto_url": "https://www.amazon.com.br/dp/B0CRTYZG5C",
-      "link": "https://www.amazon.com.br/dp/B0CRTYZG5C?tag=achadelo-20",
+      "produto_url": "https://www.amazon.com.br/dp/B0CPTD7WH3",
+      "link": "https://www.amazon.com.br/dp/B0CPTD7WH3?tag=achadelo-20",
       "loja": "Amazon",
-      "origem": "busca: fone de ouvido bluetooth",
-      "foto": "assets/soundcore-p30i-da-anker-anc-fone-de-ouvido-blu.jpg",
-      "visto_em": "2026-12-23",
+      "origem": "busca: organizador de armario",
+      "foto": "assets/acrimet-organizador-modular-de-gavetas-transpa.jpg",
+      "visto_em": "2026-12-26",
       "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 23/12/2026."
+      "observacao": "Link de associado do Achadelo. Preço conferido em 26/12/2026."
     },
     {
       "id": "soundcore-p20i-da-anker-fone-de-ouvido-bluetoo",
@@ -467,38 +419,6 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 24/12/2026."
     },
     {
-      "id": "fone-de-ouvido-bluetooth-5-4-com-25h-de-bateri",
-      "titulo": "Fone de Ouvido Bluetooth 5.4,com 25H de Bateria,À Prova d'Água",
-      "categoria": "eletronicos",
-      "preco": 37.05,
-      "preco_antigo": 59.0,
-      "desconto": 37,
-      "produto_url": "https://www.amazon.com.br/dp/B0GWPCR1GG",
-      "link": "https://www.amazon.com.br/dp/B0GWPCR1GG?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: fone de ouvido bluetooth",
-      "foto": "assets/fone-de-ouvido-bluetooth-5-4-com-25h-de-bateri.jpg",
-      "visto_em": "2026-12-23",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 23/12/2026."
-    },
-    {
-      "id": "acrimet-organizador-modular-de-gavetas-transpa",
-      "titulo": "Acrimet Organizador Modular de Gavetas Transparente, Kit com 4 Potes",
-      "categoria": "casa",
-      "preco": 29.0,
-      "preco_antigo": 44.99,
-      "desconto": 36,
-      "produto_url": "https://www.amazon.com.br/dp/B0947B49P7",
-      "link": "https://www.amazon.com.br/dp/B0947B49P7?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: organizador de armario",
-      "foto": "assets/acrimet-organizador-modular-de-gavetas-transpa.jpg",
-      "visto_em": "2026-12-25",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 25/12/2026."
-    },
-    {
       "id": "smartwatch-feminino-1-83-full-touch-assistente",
       "titulo": "SmartWatch Feminino 1.83\" Full Touch, Assistente de voz Alexa, IP68 a Prova d'Agua, Ligagoes Bluetooth, 100+ Modos Espor",
       "categoria": "eletronicos",
@@ -513,38 +433,6 @@
       "visto_em": "2026-12-24",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 24/12/2026."
-    },
-    {
-      "id": "jbl-tune-530bt-fone-bluetooth-over-ear-sem-fio",
-      "titulo": "JBL Tune 530BT Fone Bluetooth Over-Ear Sem Fio Preto",
-      "categoria": "eletronicos",
-      "preco": 189.9,
-      "preco_antigo": 299.0,
-      "desconto": 36,
-      "produto_url": "https://www.amazon.com.br/dp/B0GM1LSHQF",
-      "link": "https://www.amazon.com.br/dp/B0GM1LSHQF?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: fone de ouvido bluetooth",
-      "foto": "assets/jbl-tune-530bt-fone-bluetooth-over-ear-sem-fio.jpg",
-      "visto_em": "2026-12-23",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 23/12/2026."
-    },
-    {
-      "id": "songmics-organizador-de-armario-prateleira-de-",
-      "titulo": "SONGMICS Organizador de Armário, Prateleira de 2 Níveis para Debaixo da Pia com Gavetas Deslizantes, Empilhável para Coz",
-      "categoria": "casa",
-      "preco": 70.3,
-      "preco_antigo": 110.33,
-      "desconto": 36,
-      "produto_url": "https://www.amazon.com.br/dp/B0CPSSG11V",
-      "link": "https://www.amazon.com.br/dp/B0CPSSG11V?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: organizador de armario",
-      "foto": "assets/songmics-organizador-de-armario-prateleira-de-.jpg",
-      "visto_em": "2026-12-23",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 23/12/2026."
     },
     {
       "id": "jogo-de-cama-casal-padrao-percal-400-fios-pont",
@@ -563,22 +451,6 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 25/12/2026."
     },
     {
-      "id": "inava-fone-de-ouvido-bluetooth-bateria-30h-dri",
-      "titulo": "INAVA Fone de Ouvido Bluetooth,Bateria 30H,Drivers Duplos, 6 Microfones Chamadas Nitidas AI, Som Hi-Res,Fones de Ouvido ",
-      "categoria": "eletronicos",
-      "preco": 40.7,
-      "preco_antigo": 59.98,
-      "desconto": 32,
-      "produto_url": "https://www.amazon.com.br/dp/B0G2H3HP8S",
-      "link": "https://www.amazon.com.br/dp/B0G2H3HP8S?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: fone de ouvido bluetooth",
-      "foto": "assets/inava-fone-de-ouvido-bluetooth-bateria-30h-dri.jpg",
-      "visto_em": "2026-12-23",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 23/12/2026."
-    },
-    {
       "id": "fone-de-ouvido-bluetooth-5-4-ipx5-a-prova-d-ag",
       "titulo": "Fone de Ouvido Bluetooth 5.4, IPX5 à Prova D'Água, 45h de Bateria, Com Microfone Embutido. Design Esportivo Ergonômico I",
       "categoria": "eletronicos",
@@ -593,38 +465,6 @@
       "visto_em": "2026-12-25",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 25/12/2026."
-    },
-    {
-      "id": "fone-bluetooth-redmi-buds-6-play-xiaomi-preto-",
-      "titulo": "Fone Bluetooth Redmi Buds 6 Play Xiaomi, Preto (XM812PRE)",
-      "categoria": "eletronicos",
-      "preco": 111.15,
-      "preco_antigo": 159.99,
-      "desconto": 31,
-      "produto_url": "https://www.amazon.com.br/dp/B0DXS78MFF",
-      "link": "https://www.amazon.com.br/dp/B0DXS78MFF?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: fone de ouvido bluetooth",
-      "foto": "assets/fone-bluetooth-redmi-buds-6-play-xiaomi-preto-.jpg",
-      "visto_em": "2026-12-23",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 23/12/2026."
-    },
-    {
-      "id": "black-decker-furadeira-e-parafusadeira-de-impa",
-      "titulo": "BLACK+DECKER Furadeira e Parafusadeira de Impacto à Bateria 20V BCD704C1 110V",
-      "categoria": "ferramentas",
-      "preco": 354.82,
-      "preco_antigo": 499.0,
-      "desconto": 29,
-      "produto_url": "https://www.amazon.com.br/dp/B083ZZ1RV2",
-      "link": "https://www.amazon.com.br/dp/B083ZZ1RV2?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: furadeira sem fio",
-      "foto": "assets/black-decker-furadeira-e-parafusadeira-de-impa.jpg",
-      "visto_em": "2026-12-23",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 23/12/2026."
     },
     {
       "id": "philips-fone-de-ouvido-sem-fio-tws-taq2000bk-0",
@@ -675,22 +515,6 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 24/12/2026."
     },
     {
-      "id": "smartwatch-feminino-redondo-1-43-amoled-ultra-",
-      "titulo": "Smartwatch Feminino Redondo, 1,43\" AMOLED Ultra Fino, 2 Pulseiras, FV12-D",
-      "categoria": "eletronicos",
-      "preco": 273.59,
-      "preco_antigo": 359.99,
-      "desconto": 24,
-      "produto_url": "https://www.amazon.com.br/dp/B0HFM1R9MR",
-      "link": "https://www.amazon.com.br/dp/B0HFM1R9MR?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: smartwatch",
-      "foto": "assets/smartwatch-feminino-redondo-1-43-amoled-ultra-.jpg",
-      "visto_em": "2026-12-23",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 23/12/2026."
-    },
-    {
       "id": "smartwatch-homens-feminino-1-83-full-touch-ip6",
       "titulo": "SmartWatch Homens Feminino 1.83\" Full Touch,IP68 a Prova d'Agua, Ligagoes Bluetooth, 110+ Modos Esportivos,Notificagoes ",
       "categoria": "eletronicos",
@@ -705,38 +529,6 @@
       "visto_em": "2026-12-24",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 24/12/2026."
-    },
-    {
-      "id": "bettdow-smartwatch-gps-relogio-smartwatch-masc",
-      "titulo": "Bettdow SmartWatch GPS, Relogio Smartwatch Masculino e Feminino, 1,43 polegadas HD AMOLED, chamada Bluetooth, Esportivos",
-      "categoria": "eletronicos",
-      "preco": 305.94,
-      "preco_antigo": 399.0,
-      "desconto": 23,
-      "produto_url": "https://www.amazon.com.br/dp/B0FQJZVD2S",
-      "link": "https://www.amazon.com.br/dp/B0FQJZVD2S?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: smartwatch",
-      "foto": "assets/bettdow-smartwatch-gps-relogio-smartwatch-masc.jpg",
-      "visto_em": "2026-12-23",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 23/12/2026."
-    },
-    {
-      "id": "amazfit-bip-max-smart-watch-2-07-amoled-displa",
-      "titulo": "Amazfit Bip max Smart Watch 2.07\" AMOLED Display, 50mm, 20-Day Battery, GPS, Water-Resistant, 4GB Storage, Offline Maps,",
-      "categoria": "eletronicos",
-      "preco": 518.39,
-      "preco_antigo": 659.0,
-      "desconto": 21,
-      "produto_url": "https://www.amazon.com.br/dp/B0GY26RL13",
-      "link": "https://www.amazon.com.br/dp/B0GY26RL13?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: smartwatch",
-      "foto": "assets/amazfit-bip-max-smart-watch-2-07-amoled-displa.jpg",
-      "visto_em": "2026-12-23",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 23/12/2026."
     },
     {
       "id": "smartwatch-relogio-inteligente-gps-3atm-grau-m",
@@ -769,22 +561,6 @@
       "visto_em": "2026-12-25",
       "destaque": false,
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 25/12/2026."
-    },
-    {
-      "id": "bettdow-smartwatch-relogio-smartwatch-com-ecra",
-      "titulo": "Bettdow SmartWatch, relogio smartwatch com Ecrã tátil e Alexa, à prova d'água IP68, relogio feminino e masculino, com 10",
-      "categoria": "eletronicos",
-      "preco": 134.46,
-      "preco_antigo": 149.0,
-      "desconto": 10,
-      "produto_url": "https://www.amazon.com.br/dp/B0DNHGQHMY",
-      "link": "https://www.amazon.com.br/dp/B0DNHGQHMY?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: smartwatch",
-      "foto": "assets/bettdow-smartwatch-relogio-smartwatch-com-ecra.jpg",
-      "visto_em": "2026-12-23",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 23/12/2026."
     }
   ]
 }
