@@ -195,6 +195,22 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 25/12/2026."
     },
     {
+      "id": "samsung-galaxy-watch8-smartwatch-40mm-bt-galax",
+      "titulo": "Samsung Galaxy Watch8 Smartwatch 40mm BT, Galaxy AI - Grafite",
+      "categoria": "eletronicos",
+      "preco": 995.86,
+      "preco_antigo": 2399.0,
+      "desconto": 58,
+      "produto_url": "https://www.amazon.com.br/dp/B0FDX5NC1G",
+      "link": "https://www.amazon.com.br/dp/B0FDX5NC1G?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: smartwatch",
+      "foto": "assets/samsung-galaxy-watch8-smartwatch-40mm-bt-galax.jpg",
+      "visto_em": "2026-12-26",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 26/12/2026."
+    },
+    {
       "id": "air-fryer-oven-philco-11l-8-funcoes-visor-1800",
       "titulo": "Air Fryer Oven Philco 11L 8 Funções Visor 1800W PAF11B 127V",
       "categoria": "cozinha",
@@ -212,19 +228,19 @@
     },
     {
       "id": "house-organizer-jogo-de-panelas-antiaderente-c",
-      "titulo": "House Organizer Jogo de Panelas Antiaderente com Tampas de Vidro e Utensílios – 10 Peças (Marrom)",
+      "titulo": "House Organizer Jogo de Panelas Antiaderente com Tampas de Vidro e Utensílios – 10 Peças (Vanilla)",
       "categoria": "cozinha",
-      "preco": 178.59,
+      "preco": 180.47,
       "preco_antigo": 399.99,
       "desconto": 55,
-      "produto_url": "https://www.amazon.com.br/dp/B0FQRMD19D",
-      "link": "https://www.amazon.com.br/dp/B0FQRMD19D?tag=achadelo-20",
+      "produto_url": "https://www.amazon.com.br/dp/B0FP8VT6G7",
+      "link": "https://www.amazon.com.br/dp/B0FP8VT6G7?tag=achadelo-20",
       "loja": "Amazon",
       "origem": "busca: jogo de panelas antiaderente",
       "foto": "assets/house-organizer-jogo-de-panelas-antiaderente-c.jpg",
-      "visto_em": "2026-12-25",
+      "visto_em": "2026-12-26",
       "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 25/12/2026."
+      "observacao": "Link de associado do Achadelo. Preço conferido em 26/12/2026."
     },
     {
       "id": "furadeira-de-impacto-gsb-13-re-m-750w-127v-em-",
@@ -417,6 +433,22 @@
       "visto_em": "2026-12-24",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 24/12/2026."
+    },
+    {
+      "id": "songmics-organizador-de-armario-prateleira-de-",
+      "titulo": "SONGMICS Organizador de Armário, Prateleira de 2 Níveis para Debaixo da Pia com Gavetas Deslizantes, Empilhável para Coz",
+      "categoria": "casa",
+      "preco": 70.3,
+      "preco_antigo": 110.33,
+      "desconto": 36,
+      "produto_url": "https://www.amazon.com.br/dp/B0CPSSG11V",
+      "link": "https://www.amazon.com.br/dp/B0CPSSG11V?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: organizador de armario",
+      "foto": "assets/songmics-organizador-de-armario-prateleira-de-.jpg",
+      "visto_em": "2026-12-26",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 26/12/2026."
     },
     {
       "id": "smartwatch-feminino-1-83-full-touch-assistente",
