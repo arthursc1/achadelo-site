@@ -355,22 +355,6 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 26/12/2026."
     },
     {
-      "id": "acrimet-organizador-modular-de-gavetas-transpa",
-      "titulo": "Acrimet Organizador Modular de Gavetas Transparente, Kit com 10 Potes",
-      "categoria": "casa",
-      "preco": 44.9,
-      "preco_antigo": 82.62,
-      "desconto": 46,
-      "produto_url": "https://www.amazon.com.br/dp/B0CPTD7WH3",
-      "link": "https://www.amazon.com.br/dp/B0CPTD7WH3?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: organizador de armario",
-      "foto": "assets/acrimet-organizador-modular-de-gavetas-transpa.jpg",
-      "visto_em": "2026-12-27",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 27/12/2026."
-    },
-    {
       "id": "soundcore-p20i-da-anker-fone-de-ouvido-bluetoo",
       "titulo": "soundcore P20i da Anker, Fone de Ouvido Bluetooth 5.3 Sem Fio, 2 Mics IA",
       "categoria": "eletronicos",
@@ -382,6 +366,22 @@
       "loja": "Amazon",
       "origem": "busca: fone de ouvido bluetooth",
       "foto": "assets/soundcore-p20i-da-anker-fone-de-ouvido-bluetoo.jpg",
+      "visto_em": "2026-12-27",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 27/12/2026."
+    },
+    {
+      "id": "smartwatch-huawei-band-10-caixa-de-polimeros-d",
+      "titulo": "Smartwatch, HUAWEI Band 10, Caixa de Polímeros Duráveis, Análise do Sono em Nível Profissional, Assistente de Bem-estar ",
+      "categoria": "eletronicos",
+      "preco": 217.55,
+      "preco_antigo": 359.0,
+      "desconto": 39,
+      "produto_url": "https://www.amazon.com.br/dp/B0DWFQCY3V",
+      "link": "https://www.amazon.com.br/dp/B0DWFQCY3V?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: smartwatch",
+      "foto": "assets/smartwatch-huawei-band-10-caixa-de-polimeros-d.jpg",
       "visto_em": "2026-12-27",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 27/12/2026."
@@ -417,6 +417,22 @@
       "visto_em": "2026-12-25",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 25/12/2026."
+    },
+    {
+      "id": "acrimet-organizador-modular-de-gavetas-transpa",
+      "titulo": "Acrimet Organizador Modular de Gavetas Transparente, Kit com 4 Potes",
+      "categoria": "casa",
+      "preco": 29.0,
+      "preco_antigo": 44.99,
+      "desconto": 36,
+      "produto_url": "https://www.amazon.com.br/dp/B0947B49P7",
+      "link": "https://www.amazon.com.br/dp/B0947B49P7?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: organizador de armario",
+      "foto": "assets/acrimet-organizador-modular-de-gavetas-transpa.jpg",
+      "visto_em": "2026-12-27",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 27/12/2026."
     },
     {
       "id": "jbl-tune-530bt-fone-bluetooth-over-ear-sem-fio",
