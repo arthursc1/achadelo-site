@@ -275,6 +275,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 27/12/2026."
     },
     {
+      "id": "kit-jogo-de-ferramentas-46-pecas-com-catraca-e",
+      "titulo": "Kit Jogo de Ferramentas 46 Peças com Catraca e Soquetes em Aço Resistente",
+      "categoria": "ferramentas",
+      "preco": 27.99,
+      "preco_antigo": 59.99,
+      "desconto": 53,
+      "produto_url": "https://www.amazon.com.br/dp/B0GNWNZPD3",
+      "link": "https://www.amazon.com.br/dp/B0GNWNZPD3?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: kit de chaves e ferramentas",
+      "foto": "assets/kit-jogo-de-ferramentas-46-pecas-com-catraca-e.jpg",
+      "visto_em": "2026-12-27",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 27/12/2026."
+    },
+    {
       "id": "britania-fritadeira-air-fryer-bfr37-revestimen",
       "titulo": "Britânia Fritadeira Air Fryer BFR37 Revestimento Dura Mais 4,2L 1500W 220V 4 litros",
       "categoria": "cozinha",
