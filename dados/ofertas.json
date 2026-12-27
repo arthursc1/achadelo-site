@@ -211,6 +211,22 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 27/12/2026."
     },
     {
+      "id": "parafusadeira-e-furadeira-de-impacto-wap-k21-i",
+      "titulo": "Parafusadeira e Furadeira de Impacto WAP K21 ID02, 21V, 45 Nm",
+      "categoria": "ferramentas",
+      "preco": 193.03,
+      "preco_antigo": 449.9,
+      "desconto": 57,
+      "produto_url": "https://www.amazon.com.br/dp/B0DQLSG6YK",
+      "link": "https://www.amazon.com.br/dp/B0DQLSG6YK?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: furadeira sem fio",
+      "foto": "assets/parafusadeira-e-furadeira-de-impacto-wap-k21-i.jpg",
+      "visto_em": "2026-12-27",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 27/12/2026."
+    },
+    {
       "id": "smartwatch-samsung-galaxy-fit3-display-1-6-ros",
       "titulo": "Smartwatch Samsung Galaxy Fit3 Display 1.6\" Rosé",
       "categoria": "eletronicos",
@@ -382,6 +398,22 @@
       "loja": "Amazon",
       "origem": "busca: smartwatch",
       "foto": "assets/smartwatch-huawei-band-10-caixa-de-polimeros-d.jpg",
+      "visto_em": "2026-12-27",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 27/12/2026."
+    },
+    {
+      "id": "inava-headphone-bluethooth-25h-audio-hi-res-he",
+      "titulo": "INAVA Headphone Bluethooth, 25h, Áudio Hi-Res, Headset com Microfone, ENC, Fone de Ouvido Bluetooth, Suitable for Travel",
+      "categoria": "eletronicos",
+      "preco": 79.98,
+      "preco_antigo": 129.9,
+      "desconto": 38,
+      "produto_url": "https://www.amazon.com.br/dp/B0GQZCKB11",
+      "link": "https://www.amazon.com.br/dp/B0GQZCKB11?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: fone de ouvido bluetooth",
+      "foto": "assets/inava-headphone-bluethooth-25h-audio-hi-res-he.jpg",
       "visto_em": "2026-12-27",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 27/12/2026."
