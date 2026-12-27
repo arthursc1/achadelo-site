@@ -1,6 +1,6 @@
 {
-  "dia": "2026-12-26",
-  "atualizado": "2026-12-26T22:58:22-03:00",
+  "dia": "2026-12-27",
+  "atualizado": "2026-12-27T01:14:42-03:00",
   "destaque": {
     "codigo": "COMPRAS",
     "desconto": "15% OFF",
@@ -14,98 +14,98 @@
       "desconto": "15% OFF",
       "loja": "Mercado Livre",
       "condicao": "15% OFF acima de R$ 299, limite R$ 80 OFF",
-      "hora": "22:30"
+      "hora": "01:00"
     },
     {
       "codigo": "MELI8J",
       "desconto": "15% OFF",
       "loja": "Mercado Livre",
       "condicao": "15% OFF acima de R$ 159, limite R$ 40 OFF",
-      "hora": "22:30"
+      "hora": "01:00"
     },
     {
       "codigo": "MELI8W",
       "desconto": "R$ 40 OFF",
       "loja": "Mercado Livre",
       "condicao": "R$ 40 OFF acima de R$ 399",
-      "hora": "22:30"
+      "hora": "01:00"
     },
     {
       "codigo": "MELIWE",
       "desconto": "10% OFF",
       "loja": "Mercado Livre",
       "condicao": "10% OFF acima de R$ 89, limite R$ 40 OFF",
-      "hora": "22:30"
+      "hora": "01:00"
     },
     {
       "codigo": "PROMOCERTA",
       "desconto": "",
       "loja": "Mercado Livre",
       "condicao": "Soprador Elétrico Turbo Sem Fio – 21 V, com 2 baterias R$ 67 à vista Use o Cupom: PROMOCERTA ou ESPECIALMELI",
-      "hora": "22:30"
+      "hora": "01:00"
     },
     {
       "codigo": "AMDNATALINO",
       "desconto": "",
       "loja": "KaBuM!",
       "condicao": "Processador AMD Ryzen 5 7600X3D, 4.1GHz (4.7GHz Max Turbo), Cache 96MB, 6 Núcleos, 12 Threads, AM5, Com Vídeo…",
-      "hora": "22:30"
+      "hora": "01:00"
     },
     {
       "codigo": "INTELNOEL",
       "desconto": "",
       "loja": "KaBuM!",
       "condicao": "Processador Intel Core Ultra 5 225, 3.3GHz (4.9GHz Turbo), Cache 20MB, 10 Núcleos, 10 Threads, LGA 1851, Com Vídeo…",
-      "hora": "22:30"
+      "hora": "01:00"
     },
     {
       "codigo": "KORUJAO12",
       "desconto": "12% OFF",
       "loja": "KaBuM!",
       "condicao": "12% OFF em placas de vídeos selecionadas",
-      "hora": "22:30"
+      "hora": "01:00"
     },
     {
       "codigo": "NATALZF12",
       "desconto": "12% OFF",
       "loja": "KaBuM!",
       "condicao": "12% OFF em Placas de Vídeo selecionadas",
-      "hora": "22:30"
+      "hora": "01:00"
     },
     {
       "codigo": "PRESENTE",
       "desconto": "",
       "loja": "KaBuM!",
       "condicao": "Water Cooler Asus Lc 360 ARGB, 360mm, AMD e INTEL, Preto R$ 303 Cupom: PRESENTE",
-      "hora": "22:30"
+      "hora": "01:00"
     },
     {
       "codigo": "EXTRA",
       "desconto": "70% OFF",
       "loja": "Outras lojas",
       "condicao": "70% OFF em Saldos + 30% OFF",
-      "hora": "22:30"
+      "hora": "01:00"
     },
     {
       "codigo": "QUERO30",
       "desconto": "70% OFF",
       "loja": "Outras lojas",
       "condicao": "70% OFF em Saldos + 30% OFF EXTRA!",
-      "hora": "22:30"
+      "hora": "01:00"
     },
     {
       "codigo": "ANONOVO2027",
       "desconto": "R$25 OFF",
       "loja": "Pague Menos",
       "condicao": "R$25 OFF em R$150",
-      "hora": "22:30"
+      "hora": "01:00"
     },
     {
       "codigo": "N4T4L3SP3C14L",
       "desconto": "R$ 15,00 OFF",
       "loja": "Shopee",
       "condicao": "R$ 15,00 OFF em R$ 75,00",
-      "hora": "22:30"
+      "hora": "01:00"
     }
   ]
 }
