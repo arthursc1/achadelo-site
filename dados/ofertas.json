@@ -116,22 +116,6 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 27/12/2026."
     },
     {
-      "id": "vonder-parafusadeira-furadeira-com-impacto-a-b",
-      "titulo": "Vonder, Parafusadeira/Furadeira com Impacto a Bateria PFV 238I, 20V, Bivolt, 2 Velocidades, 42 N.m, com Maleta e Acessór",
-      "categoria": "ferramentas",
-      "preco": 218.83,
-      "preco_antigo": 543.78,
-      "desconto": 60,
-      "produto_url": "https://www.amazon.com.br/dp/B0DLXVM1SZ",
-      "link": "https://www.amazon.com.br/dp/B0DLXVM1SZ?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: furadeira sem fio",
-      "foto": "assets/vonder-parafusadeira-furadeira-com-impacto-a-b.jpg",
-      "visto_em": "2026-12-27",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 27/12/2026."
-    },
-    {
       "id": "vonder-parafusadeira-furadeira-a-bateria-pfv-2",
       "titulo": "Vonder, Parafusadeira/Furadeira a Bateria PFV 238, 20V, Bivolt, Velocidade Variável, com Maleta e Acessórios, Amarelo",
       "categoria": "ferramentas",
@@ -302,6 +286,22 @@
       "loja": "Amazon",
       "origem": "busca: kit de chaves e ferramentas",
       "foto": "assets/kit-jogo-de-ferramentas-46-pecas-com-catraca-e.jpg",
+      "visto_em": "2026-12-27",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 27/12/2026."
+    },
+    {
+      "id": "vonder-parafusadeira-furadeira-com-impacto-a-b",
+      "titulo": "Vonder, Parafusadeira/Furadeira com Impacto a Bateria PFV 120I, 12V, Bivolt, 2 Velocidades, com Maleta e Acessórios",
+      "categoria": "ferramentas",
+      "preco": 158.9,
+      "preco_antigo": 325.06,
+      "desconto": 51,
+      "produto_url": "https://www.amazon.com.br/dp/B09VJPP4R4",
+      "link": "https://www.amazon.com.br/dp/B09VJPP4R4?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: furadeira sem fio",
+      "foto": "assets/vonder-parafusadeira-furadeira-com-impacto-a-b.jpg",
       "visto_em": "2026-12-27",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 27/12/2026."
