@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-27",
+  "atualizado": "2026-12-28",
   "aviso": "Cada oferta precisa de: título, categoria, preço, preço antigo, desconto, foto, loja, link de afiliado real e a data em que o preço foi conferido. A categoria precisa estar na lista permitida pelo programa do Mercado Livre (ver docs/programas/mercadolivre.md).",
   "categorias": [
     {
@@ -228,19 +228,19 @@
     },
     {
       "id": "house-organizer-jogo-de-panelas-antiaderente-c",
-      "titulo": "House Organizer Jogo de Panelas Antiaderente com Tampas de Vidro e Utensílios – 10 Peças (Marrom)",
+      "titulo": "House Organizer Jogo de Panelas Antiaderente com Tampas de Vidro e Utensílios – 10 Peças (Vanilla)",
       "categoria": "cozinha",
-      "preco": 178.59,
+      "preco": 180.47,
       "preco_antigo": 399.99,
       "desconto": 55,
-      "produto_url": "https://www.amazon.com.br/dp/B0FQRMD19D",
-      "link": "https://www.amazon.com.br/dp/B0FQRMD19D?tag=achadelo-20",
+      "produto_url": "https://www.amazon.com.br/dp/B0FP8VT6G7",
+      "link": "https://www.amazon.com.br/dp/B0FP8VT6G7?tag=achadelo-20",
       "loja": "Amazon",
       "origem": "busca: jogo de panelas antiaderente",
       "foto": "assets/house-organizer-jogo-de-panelas-antiaderente-c.jpg",
-      "visto_em": "2026-12-27",
+      "visto_em": "2026-12-28",
       "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 27/12/2026."
+      "observacao": "Link de associado do Achadelo. Preço conferido em 28/12/2026."
     },
     {
       "id": "fone-de-ouvido-bluetooth-philco-anc-50h-rose-g",
@@ -307,38 +307,6 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 27/12/2026."
     },
     {
-      "id": "britania-fritadeira-air-fryer-bfr37-revestimen",
-      "titulo": "Britânia Fritadeira Air Fryer BFR37 Revestimento Dura Mais 4,2L 1500W 220V 4 litros",
-      "categoria": "cozinha",
-      "preco": 199.4,
-      "preco_antigo": 405.82,
-      "desconto": 51,
-      "produto_url": "https://www.amazon.com.br/dp/B0CQKKRWMQ",
-      "link": "https://www.amazon.com.br/dp/B0CQKKRWMQ?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: air fryer",
-      "foto": "assets/britania-fritadeira-air-fryer-bfr37-revestimen.jpg",
-      "visto_em": "2026-12-25",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 25/12/2026."
-    },
-    {
-      "id": "fone-de-ouvido-sem-fio-jbl-bluetooth-wave-buds",
-      "titulo": "Fone de Ouvido Sem Fio, JBL, Bluetooth, Wave Buds 2, Intra Auricular, Sem Fio, Resistente À Água e Poeira - Preto",
-      "categoria": "eletronicos",
-      "preco": 235.0,
-      "preco_antigo": 466.66,
-      "desconto": 50,
-      "produto_url": "https://www.amazon.com.br/dp/B0DHL63KWK",
-      "link": "https://www.amazon.com.br/dp/B0DHL63KWK?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: fone de ouvido bluetooth",
-      "foto": "assets/fone-de-ouvido-sem-fio-jbl-bluetooth-wave-buds.jpg",
-      "visto_em": "2026-12-25",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 25/12/2026."
-    },
-    {
       "id": "wap-parafusadeira-e-furadeira-com-impacto-a-ba",
       "titulo": "WAP Parafusadeira e Furadeira com Impacto à Bateria 3/8\" 21V K21-ID01, com Maleta Organizadora, Torque 21 Níveis, Bivolt",
       "categoria": "ferramentas",
@@ -387,6 +355,22 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 27/12/2026."
     },
     {
+      "id": "acrimet-organizador-modular-de-gavetas-transpa",
+      "titulo": "Acrimet Organizador Modular de Gavetas Transparente, Kit com 10 Potes",
+      "categoria": "casa",
+      "preco": 44.9,
+      "preco_antigo": 82.62,
+      "desconto": 46,
+      "produto_url": "https://www.amazon.com.br/dp/B0CPTD7WH3",
+      "link": "https://www.amazon.com.br/dp/B0CPTD7WH3?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: organizador de armario",
+      "foto": "assets/acrimet-organizador-modular-de-gavetas-transpa.jpg",
+      "visto_em": "2026-12-28",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 28/12/2026."
+    },
+    {
       "id": "soundcore-p30i-da-anker-anc-fone-de-ouvido-blu",
       "titulo": "soundcore P30i da Anker, ANC Fone de Ouvido Bluetooth 5.4 Sem Fio, TWS",
       "categoria": "eletronicos",
@@ -417,6 +401,22 @@
       "visto_em": "2026-12-27",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 27/12/2026."
+    },
+    {
+      "id": "vonder-parafusadeira-furadeira-a-bateria-pfv-1",
+      "titulo": "Vonder, Parafusadeira/Furadeira a Bateria PFV 120, 12V, Bivolt, 650 RPM, Amarelo, com Maleta e Acessórios",
+      "categoria": "ferramentas",
+      "preco": 156.0,
+      "preco_antigo": 268.34,
+      "desconto": 42,
+      "produto_url": "https://www.amazon.com.br/dp/B09TB998J3",
+      "link": "https://www.amazon.com.br/dp/B09TB998J3?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: furadeira sem fio",
+      "foto": "assets/vonder-parafusadeira-furadeira-a-bateria-pfv-1.jpg",
+      "visto_em": "2026-12-28",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 28/12/2026."
     },
     {
       "id": "smartwatch-huawei-band-10-caixa-de-polimeros-d",
@@ -483,20 +483,20 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 26/12/2026."
     },
     {
-      "id": "iowodo-smartwatch-com-gps-e-ia-da-gpt-1-83-hd-",
-      "titulo": "IOWODO Smartwatch com GPS e IA (DA GPT) - 1.83\" HD, Bateria 600mAh, Lanterna LED, 100+ Modos Esportivos, Chamadas Blueto",
+      "id": "jbl-tune-530bt-fone-bluetooth-over-ear-sem-fio",
+      "titulo": "JBL Tune 530BT Fone Bluetooth Over-Ear Sem Fio Preto",
       "categoria": "eletronicos",
-      "preco": 379.05,
-      "preco_antigo": 599.0,
-      "desconto": 37,
-      "produto_url": "https://www.amazon.com.br/dp/B0HSXQK4CZ",
-      "link": "https://www.amazon.com.br/dp/B0HSXQK4CZ?tag=achadelo-20",
+      "preco": 189.9,
+      "preco_antigo": 299.0,
+      "desconto": 36,
+      "produto_url": "https://www.amazon.com.br/dp/B0GM1LSHQF",
+      "link": "https://www.amazon.com.br/dp/B0GM1LSHQF?tag=achadelo-20",
       "loja": "Amazon",
-      "origem": "busca: smartwatch",
-      "foto": "assets/iowodo-smartwatch-com-gps-e-ia-da-gpt-1-83-hd-.jpg",
-      "visto_em": "2026-12-25",
+      "origem": "busca: fone de ouvido bluetooth",
+      "foto": "assets/jbl-tune-530bt-fone-bluetooth-over-ear-sem-fio.jpg",
+      "visto_em": "2026-12-28",
       "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 25/12/2026."
+      "observacao": "Link de associado do Achadelo. Preço conferido em 28/12/2026."
     },
     {
       "id": "smartwatch-feminino-1-83-full-touch-assistente",
@@ -510,38 +510,6 @@
       "loja": "Amazon",
       "origem": "busca: smartwatch",
       "foto": "assets/smartwatch-feminino-1-83-full-touch-assistente.jpg",
-      "visto_em": "2026-12-27",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 27/12/2026."
-    },
-    {
-      "id": "jbl-tune-530bt-fone-bluetooth-over-ear-sem-fio",
-      "titulo": "JBL Tune 530BT Fone Bluetooth Over-Ear Sem Fio Bege",
-      "categoria": "eletronicos",
-      "preco": 189.9,
-      "preco_antigo": 299.0,
-      "desconto": 36,
-      "produto_url": "https://www.amazon.com.br/dp/B0GM19N68Z",
-      "link": "https://www.amazon.com.br/dp/B0GM19N68Z?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: fone de ouvido bluetooth",
-      "foto": "assets/jbl-tune-530bt-fone-bluetooth-over-ear-sem-fio.jpg",
-      "visto_em": "2026-12-27",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 27/12/2026."
-    },
-    {
-      "id": "acrimet-organizador-modular-de-gavetas-transpa",
-      "titulo": "Acrimet Organizador Modular de Gavetas Transparente, Kit com 4 Potes",
-      "categoria": "casa",
-      "preco": 29.0,
-      "preco_antigo": 44.99,
-      "desconto": 36,
-      "produto_url": "https://www.amazon.com.br/dp/B0947B49P7",
-      "link": "https://www.amazon.com.br/dp/B0947B49P7?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: organizador de armario",
-      "foto": "assets/acrimet-organizador-modular-de-gavetas-transpa.jpg",
       "visto_em": "2026-12-27",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 27/12/2026."
@@ -593,38 +561,6 @@
       "visto_em": "2026-12-26",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 26/12/2026."
-    },
-    {
-      "id": "fone-de-ouvido-bluetooth-5-4-ipx5-a-prova-d-ag",
-      "titulo": "Fone de Ouvido Bluetooth 5.4, IPX5 à Prova D'Água, 45h de Bateria, Com Microfone Embutido. Design Esportivo Ergonômico I",
-      "categoria": "eletronicos",
-      "preco": 75.99,
-      "preco_antigo": 109.9,
-      "desconto": 31,
-      "produto_url": "https://www.amazon.com.br/dp/B0FDB9Z96L",
-      "link": "https://www.amazon.com.br/dp/B0FDB9Z96L?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: fone de ouvido bluetooth",
-      "foto": "assets/fone-de-ouvido-bluetooth-5-4-ipx5-a-prova-d-ag.jpg",
-      "visto_em": "2026-12-25",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 25/12/2026."
-    },
-    {
-      "id": "philips-fone-de-ouvido-sem-fio-tws-taq2000bk-0",
-      "titulo": "PHILIPS, Fone de Ouvido Sem Fio TWS, TAQ2000BK/00, Bluetooth, Design Aberto Ear-Clip, Com Microfone, Até 28 horas de bat",
-      "categoria": "eletronicos",
-      "preco": 131.57,
-      "preco_antigo": 184.0,
-      "desconto": 28,
-      "produto_url": "https://www.amazon.com.br/dp/B0FBH7YK3Y",
-      "link": "https://www.amazon.com.br/dp/B0FBH7YK3Y?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: fone de ouvido bluetooth",
-      "foto": "assets/philips-fone-de-ouvido-sem-fio-tws-taq2000bk-0.jpg",
-      "visto_em": "2026-12-25",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 25/12/2026."
     },
     {
       "id": "eda-chave-de-fenda-jogo-com-5-pecas-excellent",
