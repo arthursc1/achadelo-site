@@ -292,6 +292,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 27/12/2026."
     },
     {
+      "id": "fone-de-ouvido-sem-fio-jbl-bluetooth-wave-buds",
+      "titulo": "Fone de Ouvido Sem Fio, JBL, Bluetooth, Wave Buds 2, Intra Auricular, Sem Fio, Resistente À Água e Poeira - Preto",
+      "categoria": "eletronicos",
+      "preco": 235.0,
+      "preco_antigo": 466.66,
+      "desconto": 50,
+      "produto_url": "https://www.amazon.com.br/dp/B0DHL63KWK",
+      "link": "https://www.amazon.com.br/dp/B0DHL63KWK?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: fone de ouvido bluetooth",
+      "foto": "assets/fone-de-ouvido-sem-fio-jbl-bluetooth-wave-buds.jpg",
+      "visto_em": "2026-12-28",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 28/12/2026."
+    },
+    {
       "id": "wap-parafusadeira-e-furadeira-com-impacto-a-ba",
       "titulo": "WAP Parafusadeira e Furadeira com Impacto à Bateria 3/8\" 21V K21-ID01, com Maleta Organizadora, Torque 21 Níveis, Bivolt",
       "categoria": "ferramentas",
@@ -399,6 +415,22 @@
       "loja": "Amazon",
       "origem": "busca: furadeira sem fio",
       "foto": "assets/vonder-parafusadeira-furadeira-a-bateria-pfv-1.jpg",
+      "visto_em": "2026-12-28",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 28/12/2026."
+    },
+    {
+      "id": "sparta-maleta-de-ferramentas-kit-com-129-pecas",
+      "titulo": "Sparta Maleta de ferramentas kit com 129 peças",
+      "categoria": "ferramentas",
+      "preco": 84.53,
+      "preco_antigo": 140.45,
+      "desconto": 40,
+      "produto_url": "https://www.amazon.com.br/dp/B076N2S8FV",
+      "link": "https://www.amazon.com.br/dp/B076N2S8FV?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: kit de chaves e ferramentas",
+      "foto": "assets/sparta-maleta-de-ferramentas-kit-com-129-pecas.jpg",
       "visto_em": "2026-12-28",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 28/12/2026."
@@ -516,22 +548,6 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 26/12/2026."
     },
     {
-      "id": "jogo-de-cama-casal-padrao-percal-400-fios-pont",
-      "titulo": "Jogo de Cama Casal Padrão Percal 400 Fios Ponto Palito 04 Peças, Antiácaro, Não faz bolinha Toque Extra Macio – Azul",
-      "categoria": "casa",
-      "preco": 72.05,
-      "preco_antigo": 108.99,
-      "desconto": 34,
-      "produto_url": "https://www.amazon.com.br/dp/B0CL7SHVZ7",
-      "link": "https://www.amazon.com.br/dp/B0CL7SHVZ7?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: jogo de lençol casal",
-      "foto": "assets/jogo-de-cama-casal-padrao-percal-400-fios-pont.jpg",
-      "visto_em": "2026-12-26",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 26/12/2026."
-    },
-    {
       "id": "inava-fone-de-ouvido-bluetooth-bateria-30h-dri",
       "titulo": "INAVA Fone de Ouvido Bluetooth,Bateria 30H,Drivers Duplos, 6 Microfones Chamadas Nitidas AI, Som Hi-Res,Fones de Ouvido ",
       "categoria": "eletronicos",
@@ -546,6 +562,22 @@
       "visto_em": "2026-12-26",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 26/12/2026."
+    },
+    {
+      "id": "jogo-de-cama-casal-padrao-percal-400-fios-pont",
+      "titulo": "Jogo de Cama Casal Padrão Percal 400 Fios Ponto Palito 04 Peças, Antiácaro, Não faz bolinha Toque Extra Macio – Branco",
+      "categoria": "casa",
+      "preco": 80.05,
+      "preco_antigo": 108.99,
+      "desconto": 27,
+      "produto_url": "https://www.amazon.com.br/dp/B0CL8DPD31",
+      "link": "https://www.amazon.com.br/dp/B0CL8DPD31?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: jogo de lençol casal",
+      "foto": "assets/jogo-de-cama-casal-padrao-percal-400-fios-pont.jpg",
+      "visto_em": "2026-12-28",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 28/12/2026."
     },
     {
       "id": "eda-chave-de-fenda-jogo-com-5-pecas-excellent",
