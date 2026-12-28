@@ -228,6 +228,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 28/12/2026."
     },
     {
+      "id": "furadeira-de-impacto-gsb-13-re-m-750w-127v-em-",
+      "titulo": "Furadeira de Impacto GSB 13 RE-M 750W 127V em maleta Bosch",
+      "categoria": "ferramentas",
+      "preco": 399.9,
+      "preco_antigo": 882.0,
+      "desconto": 55,
+      "produto_url": "https://www.amazon.com.br/dp/B0C51C4ZTZ",
+      "link": "https://www.amazon.com.br/dp/B0C51C4ZTZ?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: furadeira sem fio",
+      "foto": "assets/furadeira-de-impacto-gsb-13-re-m-750w-127v-em-.jpg",
+      "visto_em": "2026-12-28",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 28/12/2026."
+    },
+    {
       "id": "fone-de-ouvido-bluetooth-philco-anc-50h-rose-g",
       "titulo": "Fone de Ouvido Bluetooth Philco ANC 50h Rose Gold PFO09G",
       "categoria": "eletronicos",
@@ -770,22 +786,6 @@
       "visto_em": "2026-12-26",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 26/12/2026."
-    },
-    {
-      "id": "smartwatch-relogio-inteligente-gps-3atm-grau-m",
-      "titulo": "Smartwatch Relógio Inteligente GPS 3ATM Grau Militar Água Lanterna 540mAh",
-      "categoria": "eletronicos",
-      "preco": 166.96,
-      "preco_antigo": 209.89,
-      "desconto": 20,
-      "produto_url": "https://www.amazon.com.br/dp/B0GKNST4D1",
-      "link": "https://www.amazon.com.br/dp/B0GKNST4D1?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: smartwatch",
-      "foto": "assets/smartwatch-relogio-inteligente-gps-3atm-grau-m.jpg",
-      "visto_em": "2026-12-27",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 27/12/2026."
     },
     {
       "id": "philco-fritadeira-air-fryer-12l-pt-pfr2200p-22",
