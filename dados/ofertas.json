@@ -21,21 +21,6 @@
   ],
   "ofertas": [
     {
-      "id": "lg-ultragear-monitor-gamer-27-ips-144hz-na",
-      "titulo": "LG UltraGear Monitor Gamer 27\" IPS, 144Hz Nativo, 1ms (MBR), Full HD (1920x1080), HDR10, NVIDIA G-SYNC, AMD FreeSync, Preto - 27G411B",
-      "categoria": "eletronicos",
-      "preco": 106.69,
-      "preco_antigo": 1099.0,
-      "desconto": 90,
-      "foto": "assets/lg-ultragear-monitor-gamer-27-ips-144hz-na.jpg",
-      "loja": "Mercado Livre",
-      "link": "https://meli.la/1d7PN3e",
-      "produto_url": "https://www.mercadolivre.com.br/lg-ultragear-monitor-gamer-27-ips-144hz-nativo-1ms-mbr-full-hd-1920x1080-hdr10-nvidia-g-sync-amd-freesync-preto-27g411b/p/MLB79391475?sid=bookmarks",
-      "visto_em": "2026-12-27",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 27/12/2026."
-    },
-    {
       "id": "wap-parafusadeira-e-furadeira-de-impacto-wf-12",
       "titulo": "WAP Parafusadeira e Furadeira de Impacto WF 12K4.2 3/8\" 12V",
       "categoria": "ferramentas",
@@ -68,22 +53,6 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 27/12/2026."
     },
     {
-      "id": "smartwatch-samsung-galaxy-fit3-display-1-6-gra",
-      "titulo": "Smartwatch Samsung Galaxy Fit3 Display 1.6\" Grafite",
-      "categoria": "eletronicos",
-      "preco": 198.55,
-      "preco_antigo": 549.0,
-      "desconto": 64,
-      "produto_url": "https://www.amazon.com.br/dp/B0CVCLGV1W",
-      "link": "https://www.amazon.com.br/dp/B0CVCLGV1W?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: smartwatch",
-      "foto": "assets/smartwatch-samsung-galaxy-fit3-display-1-6-gra.jpg",
-      "visto_em": "2026-12-27",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 27/12/2026."
-    },
-    {
       "id": "wap-parafusadeira-e-furadeira-a-bateria-12v-bp",
       "titulo": "WAP Parafusadeira e Furadeira à Bateria 12V BPF-12K3, Kit de 13 Acessórios e Maleta, Empunhadura Emborrachada, Bivolt",
       "categoria": "ferramentas",
@@ -111,6 +80,22 @@
       "loja": "Amazon",
       "origem": "busca: air fryer",
       "foto": "assets/mondial-fritadeira-air-fryer-forno-oven-12l-pr.jpg",
+      "visto_em": "2026-12-27",
+      "destaque": false,
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 27/12/2026."
+    },
+    {
+      "id": "smartwatch-samsung-galaxy-fit3-display-1-6-gra",
+      "titulo": "Smartwatch Samsung Galaxy Fit3 Display 1.6\" Grafite",
+      "categoria": "eletronicos",
+      "preco": 198.55,
+      "preco_antigo": 549.0,
+      "desconto": 64,
+      "produto_url": "https://www.amazon.com.br/dp/B0CVCLGV1W",
+      "link": "https://www.amazon.com.br/dp/B0CVCLGV1W?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: smartwatch",
+      "foto": "assets/smartwatch-samsung-galaxy-fit3-display-1-6-gra.jpg",
       "visto_em": "2026-12-27",
       "destaque": false,
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 27/12/2026."
@@ -179,22 +164,6 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 26/12/2026."
     },
     {
-      "id": "smartwatch-samsung-galaxy-fit3-display-1-6-pra",
-      "titulo": "Smartwatch Samsung Galaxy Fit3 Display 1.6\" Prata",
-      "categoria": "eletronicos",
-      "preco": 236.55,
-      "preco_antigo": 549.0,
-      "desconto": 57,
-      "produto_url": "https://www.amazon.com.br/dp/B0CVCG6S9C",
-      "link": "https://www.amazon.com.br/dp/B0CVCG6S9C?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: smartwatch",
-      "foto": "assets/smartwatch-samsung-galaxy-fit3-display-1-6-pra.jpg",
-      "visto_em": "2026-12-27",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 27/12/2026."
-    },
-    {
       "id": "parafusadeira-e-furadeira-de-impacto-wap-k21-i",
       "titulo": "Parafusadeira e Furadeira de Impacto WAP K21 ID02, 21V, 45 Nm",
       "categoria": "ferramentas",
@@ -209,6 +178,22 @@
       "visto_em": "2026-12-27",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 27/12/2026."
+    },
+    {
+      "id": "smartwatch-samsung-galaxy-fit3-display-1-6-pra",
+      "titulo": "Smartwatch Samsung Galaxy Fit3 Display 1.6\" Prata",
+      "categoria": "eletronicos",
+      "preco": 236.55,
+      "preco_antigo": 549.0,
+      "desconto": 57,
+      "produto_url": "https://www.amazon.com.br/dp/B0CVCG6S9C",
+      "link": "https://www.amazon.com.br/dp/B0CVCG6S9C?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: smartwatch",
+      "foto": "assets/smartwatch-samsung-galaxy-fit3-display-1-6-pra.jpg",
+      "visto_em": "2026-12-27",
+      "destaque": false,
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 27/12/2026."
     },
     {
       "id": "smartwatch-samsung-galaxy-fit3-display-1-6-ros",
