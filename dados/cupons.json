@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-29",
-  "atualizado": "2026-12-29T01:19:35-03:00",
+  "atualizado": "2026-12-29T03:35:13-03:00",
   "destaque": {
     "codigo": "COMPRAS",
     "desconto": "15% OFF",
@@ -14,21 +14,21 @@
       "desconto": "10% OFF",
       "loja": "Mercado Livre",
       "condicao": "10% OFF acima de R$ 129, limite R$ 60 OFF",
-      "hora": "01:00"
+      "hora": "03:30"
     },
     {
       "codigo": "MELIN27",
       "desconto": "R$ 120 OFF",
       "loja": "Mercado Livre",
       "condicao": "R$ 120 OFF acima de R$ 999",
-      "hora": "01:00"
+      "hora": "03:30"
     },
     {
       "codigo": "MELIOI",
       "desconto": "10% OFF",
       "loja": "Mercado Livre",
       "condicao": "10% OFF acima de R$ 159, limite R$ 40 OFF",
-      "hora": "01:00"
+      "hora": "03:30"
     },
     {
       "codigo": "MILIKBS",
@@ -49,49 +49,49 @@
       "desconto": "R$ 100 OFF",
       "loja": "Magalu",
       "condicao": "R$ 100 OFF em R$ 1200",
-      "hora": "01:00"
+      "hora": "03:30"
     },
     {
       "codigo": "MAGA200",
       "desconto": "R$ 200 OFF",
       "loja": "Magalu",
       "condicao": "R$ 200 OFF em R$ 2200",
-      "hora": "01:00"
+      "hora": "03:30"
     },
     {
       "codigo": "MAGA300",
       "desconto": "R$ 300 OFF",
       "loja": "Magalu",
       "condicao": "R$ 300 OFF em R$ 3200",
-      "hora": "01:00"
+      "hora": "03:30"
     },
     {
       "codigo": "EXTRA",
       "desconto": "70% OFF",
       "loja": "Outras lojas",
       "condicao": "70% OFF em Saldos + 30% OFF",
-      "hora": "01:00"
+      "hora": "03:30"
     },
     {
       "codigo": "QUERO30",
       "desconto": "70% OFF",
       "loja": "Outras lojas",
       "condicao": "70% OFF em Saldos + 30% OFF EXTRA!",
-      "hora": "01:00"
+      "hora": "03:30"
     },
     {
       "codigo": "ANONOVO2027",
       "desconto": "R$25 OFF",
       "loja": "Pague Menos",
       "condicao": "R$25 OFF em R$150",
-      "hora": "01:00"
+      "hora": "03:30"
     },
     {
       "codigo": "4FFD3Z3MBR0",
       "desconto": "R$ 5,00 OFF",
       "loja": "Shopee",
       "condicao": "R$ 5,00 OFF em R$ 25,00",
-      "hora": "01:00"
+      "hora": "03:30"
     },
     {
       "codigo": "N4T4L3SP3C14L",
