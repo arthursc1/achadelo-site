@@ -196,6 +196,22 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 27/12/2026."
     },
     {
+      "id": "house-organizer-jogo-de-panelas-antiaderente-c",
+      "titulo": "House Organizer Jogo de Panelas Antiaderente com Tampas de Vidro e Utensílios – 10 Peças (Vanilla)",
+      "categoria": "cozinha",
+      "preco": 180.47,
+      "preco_antigo": 399.99,
+      "desconto": 55,
+      "produto_url": "https://www.amazon.com.br/dp/B0FP8VT6G7",
+      "link": "https://www.amazon.com.br/dp/B0FP8VT6G7?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: jogo de panelas antiaderente",
+      "foto": "assets/house-organizer-jogo-de-panelas-antiaderente-c.jpg",
+      "visto_em": "2026-12-29",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 29/12/2026."
+    },
+    {
       "id": "furadeira-de-impacto-gsb-13-re-m-750w-127v-em-",
       "titulo": "Furadeira de Impacto GSB 13 RE-M 750W 127V em maleta Bosch",
       "categoria": "ferramentas",
@@ -226,22 +242,6 @@
       "visto_em": "2026-12-27",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 27/12/2026."
-    },
-    {
-      "id": "house-organizer-jogo-de-panelas-antiaderente-c",
-      "titulo": "House Organizer Jogo de Panelas Antiaderente com Tampas de Vidro e Utensílios – 10 Peças (Ivory)",
-      "categoria": "cozinha",
-      "preco": 188.09,
-      "preco_antigo": 399.99,
-      "desconto": 53,
-      "produto_url": "https://www.amazon.com.br/dp/B0FZ13M2R2",
-      "link": "https://www.amazon.com.br/dp/B0FZ13M2R2?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: jogo de panelas antiaderente",
-      "foto": "assets/house-organizer-jogo-de-panelas-antiaderente-c.jpg",
-      "visto_em": "2026-12-29",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 29/12/2026."
     },
     {
       "id": "jogo-de-panelas-rochedo-expert-chocolate-5-pec",
@@ -356,6 +356,22 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 29/12/2026."
     },
     {
+      "id": "samsung-galaxy-buds-core-fone-de-ouvido-sem-fi",
+      "titulo": "Samsung Galaxy Buds Core, Fone de Ouvido, sem fio, cancelamento de ruído, interprete inteligente",
+      "categoria": "eletronicos",
+      "preco": 199.4,
+      "preco_antigo": 399.0,
+      "desconto": 50,
+      "produto_url": "https://www.amazon.com.br/dp/B0FP8KDP36",
+      "link": "https://www.amazon.com.br/dp/B0FP8KDP36?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: fone de ouvido bluetooth",
+      "foto": "assets/samsung-galaxy-buds-core-fone-de-ouvido-sem-fi.jpg",
+      "visto_em": "2026-12-29",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 29/12/2026."
+    },
+    {
       "id": "britania-fritadeira-air-fryer-bfr37-revestimen",
       "titulo": "Britânia Fritadeira Air Fryer BFR37 Revestimento Dura Mais 4,2L 1500W 220V 4 litros",
       "categoria": "cozinha",
@@ -399,22 +415,6 @@
       "loja": "Amazon",
       "origem": "busca: air fryer",
       "foto": "assets/philips-walita-fritadeira-airfryer-serie-2000-.jpg",
-      "visto_em": "2026-12-29",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 29/12/2026."
-    },
-    {
-      "id": "soundcore-p30i-da-anker-anc-fone-de-ouvido-blu",
-      "titulo": "soundcore P30i da Anker, ANC Fone de Ouvido Bluetooth 5.4 Sem Fio, TWS",
-      "categoria": "eletronicos",
-      "preco": 198.55,
-      "preco_antigo": 369.0,
-      "desconto": 46,
-      "produto_url": "https://www.amazon.com.br/dp/B0CRTYZG5C",
-      "link": "https://www.amazon.com.br/dp/B0CRTYZG5C?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: fone de ouvido bluetooth",
-      "foto": "assets/soundcore-p30i-da-anker-anc-fone-de-ouvido-blu.jpg",
       "visto_em": "2026-12-29",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 29/12/2026."
