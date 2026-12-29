@@ -1,6 +1,6 @@
 {
-  "dia": "2026-12-28",
-  "atualizado": "2026-12-28T23:05:51-03:00",
+  "dia": "2026-12-29",
+  "atualizado": "2026-12-29T01:19:35-03:00",
   "destaque": {
     "codigo": "COMPRAS",
     "desconto": "15% OFF",
@@ -14,91 +14,91 @@
       "desconto": "10% OFF",
       "loja": "Mercado Livre",
       "condicao": "10% OFF acima de R$ 129, limite R$ 60 OFF",
-      "hora": "23:00"
+      "hora": "01:00"
     },
     {
       "codigo": "MELIN27",
       "desconto": "R$ 120 OFF",
       "loja": "Mercado Livre",
       "condicao": "R$ 120 OFF acima de R$ 999",
-      "hora": "23:00"
+      "hora": "01:00"
     },
     {
       "codigo": "MELIOI",
       "desconto": "10% OFF",
       "loja": "Mercado Livre",
       "condicao": "10% OFF acima de R$ 159, limite R$ 40 OFF",
-      "hora": "23:00"
+      "hora": "01:00"
     },
     {
       "codigo": "MILIKBS",
       "desconto": "",
       "loja": "Mercado Livre",
       "condicao": "Teclado Mecânico Sem Fio Attack Shark X85pro 75% Tela Tft R$ 283 Cupom: MILIKBS",
-      "hora": "23:00"
+      "hora": "00:00"
     },
     {
       "codigo": "VADSJYE",
       "desconto": "",
       "loja": "Mercado Livre",
       "condicao": "Monitor gamer Aoc Série B30 21.5'' Full Hd Gaming 120hz 1ms 22b30hm23 cor preto R$ 374 10X Sem Juros Cupom: VADSJYE",
-      "hora": "23:00"
+      "hora": "00:00"
     },
     {
       "codigo": "MAGA100",
       "desconto": "R$ 100 OFF",
       "loja": "Magalu",
       "condicao": "R$ 100 OFF em R$ 1200",
-      "hora": "23:00"
+      "hora": "01:00"
     },
     {
       "codigo": "MAGA200",
       "desconto": "R$ 200 OFF",
       "loja": "Magalu",
       "condicao": "R$ 200 OFF em R$ 2200",
-      "hora": "23:00"
+      "hora": "01:00"
     },
     {
       "codigo": "MAGA300",
       "desconto": "R$ 300 OFF",
       "loja": "Magalu",
       "condicao": "R$ 300 OFF em R$ 3200",
-      "hora": "23:00"
+      "hora": "01:00"
     },
     {
       "codigo": "EXTRA",
       "desconto": "70% OFF",
       "loja": "Outras lojas",
       "condicao": "70% OFF em Saldos + 30% OFF",
-      "hora": "23:00"
+      "hora": "01:00"
     },
     {
       "codigo": "QUERO30",
       "desconto": "70% OFF",
       "loja": "Outras lojas",
       "condicao": "70% OFF em Saldos + 30% OFF EXTRA!",
-      "hora": "23:00"
+      "hora": "01:00"
     },
     {
       "codigo": "ANONOVO2027",
       "desconto": "R$25 OFF",
       "loja": "Pague Menos",
       "condicao": "R$25 OFF em R$150",
-      "hora": "23:00"
+      "hora": "01:00"
     },
     {
       "codigo": "4FFD3Z3MBR0",
       "desconto": "R$ 5,00 OFF",
       "loja": "Shopee",
       "condicao": "R$ 5,00 OFF em R$ 25,00",
-      "hora": "23:00"
+      "hora": "01:00"
     },
     {
       "codigo": "N4T4L3SP3C14L",
       "desconto": "R$ 15,00 OFF",
       "loja": "Shopee",
       "condicao": "R$ 15,00 OFF em R$ 75,00",
-      "hora": "23:00"
+      "hora": "00:00"
     }
   ]
 }
