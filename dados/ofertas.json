@@ -356,6 +356,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 27/12/2026."
     },
     {
+      "id": "philips-walita-fritadeira-airfryer-serie-2000-",
+      "titulo": "Philips Walita Fritadeira Airfryer Série 2000 6,2L, Painel Touch, 110V",
+      "categoria": "cozinha",
+      "preco": 370.98,
+      "preco_antigo": 699.9,
+      "desconto": 47,
+      "produto_url": "https://www.amazon.com.br/dp/B0D98VWP2V",
+      "link": "https://www.amazon.com.br/dp/B0D98VWP2V?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: air fryer",
+      "foto": "assets/philips-walita-fritadeira-airfryer-serie-2000-.jpg",
+      "visto_em": "2026-12-29",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 29/12/2026."
+    },
+    {
       "id": "soundcore-p30i-da-anker-anc-fone-de-ouvido-blu",
       "titulo": "soundcore P30i da Anker, ANC Fone de Ouvido Bluetooth 5.4 Sem Fio, TWS",
       "categoria": "eletronicos",
