@@ -117,6 +117,22 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 29/12/2026."
     },
     {
+      "id": "kit-6-potes-de-vidro-retangulares-370ml-com-ta",
+      "titulo": "Kit 6 Potes de Vidro Retangulares 370ml com Tampa Hermética, Vedação em Silicone e Travas Laterais, para Marmitas, Alime",
+      "categoria": "cozinha",
+      "preco": 42.13,
+      "preco_antigo": 104.9,
+      "desconto": 60,
+      "produto_url": "https://www.amazon.com.br/dp/B0H5FQW778",
+      "link": "https://www.amazon.com.br/dp/B0H5FQW778?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: kit potes de vidro",
+      "foto": "assets/kit-6-potes-de-vidro-retangulares-370ml-com-ta.jpg",
+      "visto_em": "2026-12-29",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 29/12/2026."
+    },
+    {
       "id": "parafusadeira-furadeira-de-impacto-12v-sem",
       "titulo": "Parafusadeira Furadeira De Impacto 12V Sem Fio Epsilon EPS-8579 com Bateria Carregador",
       "categoria": "ferramentas",
