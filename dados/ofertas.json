@@ -196,6 +196,22 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 27/12/2026."
     },
     {
+      "id": "fone-de-ouvido-bluetooth-philco-anc-50h-rose-g",
+      "titulo": "Fone de Ouvido Bluetooth Philco ANC 50h Rose Gold PFO09G",
+      "categoria": "eletronicos",
+      "preco": 84.55,
+      "preco_antigo": 189.0,
+      "desconto": 55,
+      "produto_url": "https://www.amazon.com.br/dp/B0H27H2Q8Z",
+      "link": "https://www.amazon.com.br/dp/B0H27H2Q8Z?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: fone de ouvido bluetooth",
+      "foto": "assets/fone-de-ouvido-bluetooth-philco-anc-50h-rose-g.jpg",
+      "visto_em": "2026-12-29",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 29/12/2026."
+    },
+    {
       "id": "furadeira-de-impacto-gsb-13-re-m-750w-127v-em-",
       "titulo": "Furadeira de Impacto GSB 13 RE-M 750W 127V em maleta Bosch",
       "categoria": "ferramentas",
