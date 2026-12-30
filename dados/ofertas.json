@@ -32,9 +32,9 @@
       "loja": "Amazon",
       "origem": "busca: air fryer",
       "foto": "assets/fritadeira-diamondtech-oster-6l-com-visor-tran.jpg",
-      "visto_em": "2026-12-29",
+      "visto_em": "2026-12-30",
       "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 29/12/2026."
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 30/12/2026."
     },
     {
       "id": "wap-parafusadeira-e-furadeira-de-impacto-wf-12",
@@ -48,9 +48,25 @@
       "loja": "Amazon",
       "origem": "busca: furadeira sem fio",
       "foto": "assets/wap-parafusadeira-e-furadeira-de-impacto-wf-12.jpg",
-      "visto_em": "2026-12-29",
+      "visto_em": "2026-12-30",
       "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 29/12/2026."
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 30/12/2026."
+    },
+    {
+      "id": "smartwatch-samsung-galaxy-fit3-display-1-6-gra",
+      "titulo": "Smartwatch Samsung Galaxy Fit3 Display 1.6\" Grafite",
+      "categoria": "eletronicos",
+      "preco": 189.05,
+      "preco_antigo": 549.0,
+      "desconto": 66,
+      "produto_url": "https://www.amazon.com.br/dp/B0CVCLGV1W",
+      "link": "https://www.amazon.com.br/dp/B0CVCLGV1W?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: smartwatch",
+      "foto": "assets/smartwatch-samsung-galaxy-fit3-display-1-6-gra.jpg",
+      "visto_em": "2026-12-30",
+      "destaque": false,
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 30/12/2026."
     },
     {
       "id": "mondial-fritadeira-air-fryer-forno-oven-12l-pr",
@@ -64,41 +80,9 @@
       "loja": "Amazon",
       "origem": "busca: air fryer",
       "foto": "assets/mondial-fritadeira-air-fryer-forno-oven-12l-pr.jpg",
-      "visto_em": "2026-12-29",
+      "visto_em": "2026-12-30",
       "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 29/12/2026."
-    },
-    {
-      "id": "wap-parafusadeira-e-furadeira-a-bateria-12v-bp",
-      "titulo": "WAP Parafusadeira e Furadeira à Bateria 12V BPF-12K3, Kit de 13 Acessórios e Maleta, Empunhadura Emborrachada, Bivolt",
-      "categoria": "ferramentas",
-      "preco": 129.89,
-      "preco_antigo": 359.9,
-      "desconto": 64,
-      "produto_url": "https://www.amazon.com.br/dp/B09V1SM8QB",
-      "link": "https://www.amazon.com.br/dp/B09V1SM8QB?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: furadeira sem fio",
-      "foto": "assets/wap-parafusadeira-e-furadeira-a-bateria-12v-bp.jpg",
-      "visto_em": "2026-12-29",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 29/12/2026."
-    },
-    {
-      "id": "smartwatch-samsung-galaxy-fit3-display-1-6-gra",
-      "titulo": "Smartwatch Samsung Galaxy Fit3 Display 1.6\" Grafite",
-      "categoria": "eletronicos",
-      "preco": 198.55,
-      "preco_antigo": 549.0,
-      "desconto": 64,
-      "produto_url": "https://www.amazon.com.br/dp/B0CVCLGV1W",
-      "link": "https://www.amazon.com.br/dp/B0CVCLGV1W?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: smartwatch",
-      "foto": "assets/smartwatch-samsung-galaxy-fit3-display-1-6-gra.jpg",
-      "visto_em": "2026-12-29",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 29/12/2026."
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 30/12/2026."
     },
     {
       "id": "vonder-parafusadeira-furadeira-a-bateria-pfv-2",
@@ -112,9 +96,9 @@
       "loja": "Amazon",
       "origem": "busca: furadeira sem fio",
       "foto": "assets/vonder-parafusadeira-furadeira-a-bateria-pfv-2.jpg",
-      "visto_em": "2026-12-29",
+      "visto_em": "2026-12-30",
       "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 29/12/2026."
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 30/12/2026."
     },
     {
       "id": "vonder-parafusadeira-furadeira-com-impacto-a-b",
@@ -130,7 +114,7 @@
       "foto": "assets/vonder-parafusadeira-furadeira-com-impacto-a-b.jpg",
       "visto_em": "2026-12-30",
       "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 30/12/2026."
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 30/12/2026."
     },
     {
       "id": "kit-6-potes-de-vidro-retangulares-370ml-com-ta",
@@ -144,9 +128,25 @@
       "loja": "Amazon",
       "origem": "busca: kit potes de vidro",
       "foto": "assets/kit-6-potes-de-vidro-retangulares-370ml-com-ta.jpg",
-      "visto_em": "2026-12-29",
+      "visto_em": "2026-12-30",
       "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 29/12/2026."
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 30/12/2026."
+    },
+    {
+      "id": "wap-parafusadeira-e-furadeira-a-bateria-12v-bp",
+      "titulo": "WAP Parafusadeira e Furadeira à Bateria 12V BPF-12K3, Kit de 13 Acessórios e Maleta, Empunhadura Emborrachada, Bivolt",
+      "categoria": "ferramentas",
+      "preco": 144.5,
+      "preco_antigo": 359.9,
+      "desconto": 60,
+      "produto_url": "https://www.amazon.com.br/dp/B09V1SM8QB",
+      "link": "https://www.amazon.com.br/dp/B09V1SM8QB?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: furadeira sem fio",
+      "foto": "assets/wap-parafusadeira-e-furadeira-a-bateria-12v-bp.jpg",
+      "visto_em": "2026-12-30",
+      "destaque": false,
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 30/12/2026."
     },
     {
       "id": "parafusadeira-furadeira-de-impacto-12v-sem",
@@ -159,9 +159,9 @@
       "loja": "Mercado Livre",
       "link": "https://meli.la/1KRZX9z",
       "produto_url": "https://www.mercadolivre.com.br/parafusadeira-furadeira-de-impacto-12v-sem-fio-epsilon-eps-8579-com-bateria-carregador/p/MLB79105879",
-      "visto_em": "2026-12-29",
+      "visto_em": "2026-12-30",
       "destaque": true,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 29/12/2026."
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 30/12/2026."
     },
     {
       "id": "jogo-lencol-casal-3-pecas-400-fios-100-algodao",
@@ -207,22 +207,6 @@
       "loja": "Amazon",
       "origem": "busca: smartwatch",
       "foto": "assets/smartwatch-samsung-galaxy-fit3-display-1-6-ros.jpg",
-      "visto_em": "2026-12-30",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 30/12/2026."
-    },
-    {
-      "id": "house-organizer-jogo-de-panelas-antiaderente-c",
-      "titulo": "House Organizer Jogo de Panelas Antiaderente com Tampas de Vidro e Utensílios – 10 Peças (Vanilla)",
-      "categoria": "cozinha",
-      "preco": 180.47,
-      "preco_antigo": 399.99,
-      "desconto": 55,
-      "produto_url": "https://www.amazon.com.br/dp/B0FP8VT6G7",
-      "link": "https://www.amazon.com.br/dp/B0FP8VT6G7?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: jogo de panelas antiaderente",
-      "foto": "assets/house-organizer-jogo-de-panelas-antiaderente-c.jpg",
       "visto_em": "2026-12-30",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 30/12/2026."
@@ -276,22 +260,6 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 29/12/2026."
     },
     {
-      "id": "fone-de-ouvido-bluetooth-philco-anc-50h-rose-g",
-      "titulo": "Fone de Ouvido Bluetooth Philco ANC 50h Rose Gold PFO09G",
-      "categoria": "eletronicos",
-      "preco": 89.0,
-      "preco_antigo": 189.0,
-      "desconto": 53,
-      "produto_url": "https://www.amazon.com.br/dp/B0H27H2Q8Z",
-      "link": "https://www.amazon.com.br/dp/B0H27H2Q8Z?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: fone de ouvido bluetooth",
-      "foto": "assets/fone-de-ouvido-bluetooth-philco-anc-50h-rose-g.jpg",
-      "visto_em": "2026-12-29",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 29/12/2026."
-    },
-    {
       "id": "air-fryer-oven-philco-11l-8-funcoes-visor-1800",
       "titulo": "Air Fryer Oven Philco 11L 8 Funções Visor 1800W PAF11B 127V",
       "categoria": "cozinha",
@@ -308,20 +276,20 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 29/12/2026."
     },
     {
-      "id": "smartwatch-samsung-galaxy-fit3-display-1-6-pra",
-      "titulo": "Smartwatch Samsung Galaxy Fit3 Display 1.6\" Prata",
-      "categoria": "eletronicos",
-      "preco": 265.9,
-      "preco_antigo": 549.0,
-      "desconto": 52,
-      "produto_url": "https://www.amazon.com.br/dp/B0CVCG6S9C",
-      "link": "https://www.amazon.com.br/dp/B0CVCG6S9C?tag=achadelo-20",
+      "id": "house-organizer-jogo-de-panelas-antiaderente-c",
+      "titulo": "House Organizer Jogo de Panelas Antiaderente com Tampas de Vidro e Utensílios – 10 Peças (Vanilla)",
+      "categoria": "cozinha",
+      "preco": 199.49,
+      "preco_antigo": 399.99,
+      "desconto": 50,
+      "produto_url": "https://www.amazon.com.br/dp/B0FP8VT6G7",
+      "link": "https://www.amazon.com.br/dp/B0FP8VT6G7?tag=achadelo-20",
       "loja": "Amazon",
-      "origem": "busca: smartwatch",
-      "foto": "assets/smartwatch-samsung-galaxy-fit3-display-1-6-pra.jpg",
-      "visto_em": "2026-12-29",
+      "origem": "busca: jogo de panelas antiaderente",
+      "foto": "assets/house-organizer-jogo-de-panelas-antiaderente-c.jpg",
+      "visto_em": "2026-12-30",
       "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 29/12/2026."
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 30/12/2026."
     },
     {
       "id": "fone-de-ouvido-sem-fio-jbl-bluetooth-wave-buds",
@@ -354,6 +322,22 @@
       "visto_em": "2026-12-29",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 29/12/2026."
+    },
+    {
+      "id": "smartwatch-samsung-galaxy-fit3-display-1-6-pra",
+      "titulo": "Smartwatch Samsung Galaxy Fit3 Display 1.6\" Prata",
+      "categoria": "eletronicos",
+      "preco": 282.1,
+      "preco_antigo": 549.0,
+      "desconto": 49,
+      "produto_url": "https://www.amazon.com.br/dp/B0CVCG6S9C",
+      "link": "https://www.amazon.com.br/dp/B0CVCG6S9C?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: smartwatch",
+      "foto": "assets/smartwatch-samsung-galaxy-fit3-display-1-6-pra.jpg",
+      "visto_em": "2026-12-30",
+      "destaque": false,
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 30/12/2026."
     },
     {
       "id": "britania-fritadeira-air-fryer-bfr37-revestimen",
@@ -439,33 +423,17 @@
       "id": "vonder-parafusadeira-furadeira-a-bateria-pfv-1",
       "titulo": "Vonder, Parafusadeira/Furadeira a Bateria PFV 120, 12V, Bivolt, 650 RPM, Amarelo, com Maleta e Acessórios",
       "categoria": "ferramentas",
-      "preco": 156.0,
+      "preco": 159.0,
       "preco_antigo": 268.34,
-      "desconto": 42,
+      "desconto": 41,
       "produto_url": "https://www.amazon.com.br/dp/B09TB998J3",
       "link": "https://www.amazon.com.br/dp/B09TB998J3?tag=achadelo-20",
       "loja": "Amazon",
       "origem": "busca: furadeira sem fio",
       "foto": "assets/vonder-parafusadeira-furadeira-a-bateria-pfv-1.jpg",
-      "visto_em": "2026-12-28",
+      "visto_em": "2026-12-30",
       "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 28/12/2026."
-    },
-    {
-      "id": "sparta-maleta-de-ferramentas-kit-com-129-pecas",
-      "titulo": "Sparta Maleta de ferramentas kit com 129 peças",
-      "categoria": "ferramentas",
-      "preco": 84.53,
-      "preco_antigo": 140.45,
-      "desconto": 40,
-      "produto_url": "https://www.amazon.com.br/dp/B076N2S8FV",
-      "link": "https://www.amazon.com.br/dp/B076N2S8FV?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: kit de chaves e ferramentas",
-      "foto": "assets/sparta-maleta-de-ferramentas-kit-com-129-pecas.jpg",
-      "visto_em": "2026-12-28",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 28/12/2026."
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 30/12/2026."
     },
     {
       "id": "jogo-de-soquete-kit-com-46-pecas-ferramentas-c",
@@ -482,6 +450,22 @@
       "visto_em": "2026-12-28",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 28/12/2026."
+    },
+    {
+      "id": "sparta-maleta-de-ferramentas-kit-com-129-pecas",
+      "titulo": "Sparta Maleta de ferramentas kit com 129 peças",
+      "categoria": "ferramentas",
+      "preco": 87.5,
+      "preco_antigo": 140.45,
+      "desconto": 38,
+      "produto_url": "https://www.amazon.com.br/dp/B076N2S8FV",
+      "link": "https://www.amazon.com.br/dp/B076N2S8FV?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: kit de chaves e ferramentas",
+      "foto": "assets/sparta-maleta-de-ferramentas-kit-com-129-pecas.jpg",
+      "visto_em": "2026-12-30",
+      "destaque": false,
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 30/12/2026."
     },
     {
       "id": "stels-jogo-de-ferramentas-57-pecas-1-4-aco-cro",
@@ -503,17 +487,17 @@
       "id": "jbl-tune-530bt-fone-bluetooth-over-ear-sem-fio",
       "titulo": "JBL Tune 530BT Fone Bluetooth Over-Ear Sem Fio Bege",
       "categoria": "eletronicos",
-      "preco": 189.9,
+      "preco": 198.2,
       "preco_antigo": 299.0,
-      "desconto": 36,
+      "desconto": 34,
       "produto_url": "https://www.amazon.com.br/dp/B0GM19N68Z",
       "link": "https://www.amazon.com.br/dp/B0GM19N68Z?tag=achadelo-20",
       "loja": "Amazon",
       "origem": "busca: fone de ouvido bluetooth",
       "foto": "assets/jbl-tune-530bt-fone-bluetooth-over-ear-sem-fio.jpg",
-      "visto_em": "2026-12-29",
+      "visto_em": "2026-12-30",
       "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 29/12/2026."
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 30/12/2026."
     },
     {
       "id": "mtx-jogo-de-chaves-torx-hexagonais-longas-com-",
@@ -546,6 +530,22 @@
       "visto_em": "2026-12-28",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 28/12/2026."
+    },
+    {
+      "id": "fone-de-ouvido-bluetooth-philco-anc-50h-rose-g",
+      "titulo": "Fone de Ouvido Bluetooth Philco ANC 50h Rose Gold PFO09G",
+      "categoria": "eletronicos",
+      "preco": 130.91,
+      "preco_antigo": 189.0,
+      "desconto": 31,
+      "produto_url": "https://www.amazon.com.br/dp/B0H27H2Q8Z",
+      "link": "https://www.amazon.com.br/dp/B0H27H2Q8Z?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: fone de ouvido bluetooth",
+      "foto": "assets/fone-de-ouvido-bluetooth-philco-anc-50h-rose-g.jpg",
+      "visto_em": "2026-12-30",
+      "destaque": false,
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 30/12/2026."
     },
     {
       "id": "bosch-parafusadeira-furadeira-impacto-gsb-18v-",
@@ -599,17 +599,17 @@
       "id": "fone-de-ouvido-sem-fio-jbl-bluetooth-wave-beam",
       "titulo": "Fone de Ouvido Sem Fio, JBL, Bluetooth, Wave Beam 2, Intra Auricular, Sem Fio, Resistente À Água e Poeira - Preto",
       "categoria": "eletronicos",
-      "preco": 265.0,
+      "preco": 269.1,
       "preco_antigo": 369.0,
-      "desconto": 28,
+      "desconto": 27,
       "produto_url": "https://www.amazon.com.br/dp/B0DHL93XCN",
       "link": "https://www.amazon.com.br/dp/B0DHL93XCN?tag=achadelo-20",
       "loja": "Amazon",
       "origem": "busca: fone de ouvido bluetooth",
       "foto": "assets/fone-de-ouvido-sem-fio-jbl-bluetooth-wave-beam.jpg",
-      "visto_em": "2026-12-29",
+      "visto_em": "2026-12-30",
       "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 29/12/2026."
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 30/12/2026."
     },
     {
       "id": "inava-headphone-bluethooth-25h-audio-hi-res-he",
@@ -639,9 +639,9 @@
       "loja": "Amazon",
       "origem": "busca: kit de chaves e ferramentas",
       "foto": "assets/eda-chave-de-fenda-jogo-com-5-pecas-excellent.jpg",
-      "visto_em": "2026-12-29",
+      "visto_em": "2026-12-30",
       "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 29/12/2026."
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 30/12/2026."
     },
     {
       "id": "huawei-watch-6-smartwatch-esim-preto-46-mm",
@@ -674,22 +674,6 @@
       "visto_em": "2026-12-28",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 28/12/2026."
-    },
-    {
-      "id": "bettdow-smartwatch-relogio-smartwatch-feminino",
-      "titulo": "Bettdow SmartWatch, Relogio Smartwatch Feminino, 1.27\" Ecrã tátil, à prova d'água IP68, 100+ Modos Esportivos, chamada B",
-      "categoria": "eletronicos",
-      "preco": 227.05,
-      "preco_antigo": 239.0,
-      "desconto": 5,
-      "produto_url": "https://www.amazon.com.br/dp/B0FQK37HM1",
-      "link": "https://www.amazon.com.br/dp/B0FQK37HM1?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: smartwatch",
-      "foto": "assets/bettdow-smartwatch-relogio-smartwatch-feminino.jpg",
-      "visto_em": "2026-12-29",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 29/12/2026."
     }
   ]
 }
