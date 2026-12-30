@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-30",
-  "atualizado": "2026-12-30T16:47:51-03:00",
+  "atualizado": "2026-12-30T17:23:35-03:00",
   "destaque": {
     "codigo": "COMPRAS",
     "desconto": "15% OFF",
@@ -28,7 +28,7 @@
       "desconto": "R$ 120 OFF",
       "loja": "Mercado Livre",
       "condicao": "R$ 120 OFF acima de R$ 999",
-      "hora": "16:30"
+      "hora": "17:00"
     },
     {
       "codigo": "MELIOI",
@@ -42,63 +42,63 @@
       "desconto": "22% OFF",
       "loja": "Mercado Livre",
       "condicao": "22% OFF em R$ 1, Limite de R$ 500 OFF",
-      "hora": "16:30"
+      "hora": "17:00"
     },
     {
       "codigo": "PRECOESPECIAL30",
       "desconto": "30% OFF",
       "loja": "Mercado Livre",
       "condicao": "30% OFF em R$ 1, Limite de R$ 500 OFF",
-      "hora": "16:30"
+      "hora": "17:00"
     },
     {
       "codigo": "QUEROPROMOS20",
       "desconto": "20% OFF",
       "loja": "Mercado Livre",
       "condicao": "20% OFF em R$ 1, Limite de R$ 500 OFF",
-      "hora": "16:30"
+      "hora": "17:00"
     },
     {
       "codigo": "MAGA100",
       "desconto": "R$ 100 OFF",
       "loja": "Magalu",
       "condicao": "R$ 100 OFF em R$ 1000",
-      "hora": "16:30"
+      "hora": "17:00"
     },
     {
       "codigo": "MAGA200",
       "desconto": "R$ 200 OFF",
       "loja": "Magalu",
       "condicao": "R$ 200 OFF em R$ 2000",
-      "hora": "16:30"
+      "hora": "17:00"
     },
     {
       "codigo": "MAGA300",
       "desconto": "R$ 300 OFF",
       "loja": "Magalu",
       "condicao": "R$ 300 OFF em R$ 3000",
-      "hora": "16:30"
+      "hora": "17:00"
     },
     {
       "codigo": "LIQUIDACEA",
       "desconto": "50% OFF",
       "loja": "C&A",
       "condicao": "50% OFF + Cupom de 20% OFF na finalização",
-      "hora": "16:30"
+      "hora": "17:00"
     },
     {
       "codigo": "ZAFANOVO12",
       "desconto": "12% OFF",
       "loja": "KaBuM!",
       "condicao": "12% OFF em Placas de Vídeo selecionadas",
-      "hora": "16:30"
+      "hora": "17:00"
     },
     {
       "codigo": "4FFD3Z3MBR0",
       "desconto": "R$ 5,00 OFF",
       "loja": "Shopee",
       "condicao": "R$ 5,00 OFF em R$ 25,00",
-      "hora": "16:30"
+      "hora": "17:00"
     }
   ]
 }
