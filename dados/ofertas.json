@@ -420,6 +420,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 29/12/2026."
     },
     {
+      "id": "kit-com-5-potes-de-vidro-gato-panda-640-ml-ret",
+      "titulo": "Kit com 5 Potes de Vidro Gato Panda, 640 ml, Retangular, com Tampa Hermética, Azul",
+      "categoria": "cozinha",
+      "preco": 58.17,
+      "preco_antigo": 99.0,
+      "desconto": 41,
+      "produto_url": "https://www.amazon.com.br/dp/B08CPW5BR2",
+      "link": "https://www.amazon.com.br/dp/B08CPW5BR2?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: kit potes de vidro",
+      "foto": "assets/kit-com-5-potes-de-vidro-gato-panda-640-ml-ret.jpg",
+      "visto_em": "2026-12-30",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 30/12/2026."
+    },
+    {
       "id": "vonder-parafusadeira-furadeira-a-bateria-pfv-1",
       "titulo": "Vonder, Parafusadeira/Furadeira a Bateria PFV 120, 12V, Bivolt, 650 RPM, Amarelo, com Maleta e Acessórios",
       "categoria": "ferramentas",
