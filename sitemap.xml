@@ -44,6 +44,18 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://achadelo.com.br/oferta/philips-walita-fritadeira-airfryer-serie-2000-/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://achadelo.com.br/oferta/acrimet-organizador-modular-de-gavetas-transpa/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://achadelo.com.br/oferta/wap-parafusadeira-e-furadeira-de-impacto-wf-12/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
@@ -93,12 +105,6 @@
   </url>
   <url>
     <loc>https://achadelo.com.br/oferta/smartwatch-samsung-galaxy-fit3-display-1-6-gra/</loc>
-    <lastmod>2026-12-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://achadelo.com.br/oferta/philips-walita-fritadeira-airfryer-serie-2000-/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -182,12 +188,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://achadelo.com.br/oferta/acrimet-organizador-modular-de-gavetas-transpa/</loc>
-    <lastmod>2026-12-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://achadelo.com.br/oferta/samsung-galaxy-watch8-smartwatch-40mm-bt-galax/</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
@@ -250,48 +250,6 @@
   <url>
     <loc>https://achadelo.com.br/oferta/air-fryer-oven-philco-11l-8-funcoes-visor-1800/</loc>
     <lastmod>2026-12-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://achadelo.com.br/oferta/stels-jogo-de-ferramentas-57-pecas-1-4-aco-cro/</loc>
-    <lastmod>2026-12-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://achadelo.com.br/oferta/relogio-inteligente-com-tela-grande-de-2-01-bl/</loc>
-    <lastmod>2026-12-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://achadelo.com.br/oferta/jogo-de-soquete-kit-com-46-pecas-ferramentas-c/</loc>
-    <lastmod>2026-12-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://achadelo.com.br/oferta/jogo-de-cama-casal-padrao-percal-400-fios-pont/</loc>
-    <lastmod>2026-12-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://achadelo.com.br/oferta/furadeira-de-impacto-gsb-13-re-m-750w-127v-em-/</loc>
-    <lastmod>2026-12-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://achadelo.com.br/oferta/fone-de-ouvido-bluetooth-5-4-ipx5-a-prova-d-ag/</loc>
-    <lastmod>2026-12-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://achadelo.com.br/oferta/bosch-parafusadeira-furadeira-impacto-gsb-18v-/</loc>
-    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
