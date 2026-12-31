@@ -165,19 +165,19 @@
     },
     {
       "id": "jogo-lencol-casal-3-pecas-400-fios-100-algodao",
-      "titulo": "Jogo Lençol Casal 3 Peças 400 Fios 100% Algodão Premium (Bege)",
+      "titulo": "Jogo Lençol Casal 3 Peças 400 Fios 100% Algodão Premium (Palha)",
       "categoria": "casa",
       "preco": 53.19,
       "preco_antigo": 129.0,
       "desconto": 59,
-      "produto_url": "https://www.amazon.com.br/dp/B0C1LL2LYW",
-      "link": "https://www.amazon.com.br/dp/B0C1LL2LYW?tag=achadelo-20",
+      "produto_url": "https://www.amazon.com.br/dp/B0C1LLWBVS",
+      "link": "https://www.amazon.com.br/dp/B0C1LLWBVS?tag=achadelo-20",
       "loja": "Amazon",
       "origem": "busca: jogo de lençol casal",
       "foto": "assets/jogo-lencol-casal-3-pecas-400-fios-100-algodao.jpg",
-      "visto_em": "2026-12-30",
+      "visto_em": "2026-12-31",
       "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 30/12/2026."
+      "observacao": "Link de associado do Achadelo. Preço conferido em 31/12/2026."
     },
     {
       "id": "samsung-galaxy-watch8-smartwatch-40mm-bt-galax",
@@ -533,19 +533,19 @@
     },
     {
       "id": "jbl-tune-530bt-fone-bluetooth-over-ear-sem-fio",
-      "titulo": "JBL Tune 530BT Fone Bluetooth Over-Ear Sem Fio Bege",
+      "titulo": "JBL Tune 530BT Fone Bluetooth Over-Ear Sem Fio Preto",
       "categoria": "eletronicos",
-      "preco": 198.2,
+      "preco": 196.0,
       "preco_antigo": 299.0,
       "desconto": 34,
-      "produto_url": "https://www.amazon.com.br/dp/B0GM19N68Z",
-      "link": "https://www.amazon.com.br/dp/B0GM19N68Z?tag=achadelo-20",
+      "produto_url": "https://www.amazon.com.br/dp/B0GM1LSHQF",
+      "link": "https://www.amazon.com.br/dp/B0GM1LSHQF?tag=achadelo-20",
       "loja": "Amazon",
       "origem": "busca: fone de ouvido bluetooth",
       "foto": "assets/jbl-tune-530bt-fone-bluetooth-over-ear-sem-fio.jpg",
-      "visto_em": "2026-12-30",
+      "visto_em": "2026-12-31",
       "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 30/12/2026."
+      "observacao": "Link de associado do Achadelo. Preço conferido em 31/12/2026."
     },
     {
       "id": "mtx-jogo-de-chaves-torx-hexagonais-longas-com-",
@@ -562,6 +562,22 @@
       "visto_em": "2026-12-29",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 29/12/2026."
+    },
+    {
+      "id": "tramontina-jogo-de-panelas-turim-em-aluminio-c",
+      "titulo": "Tramontina Jogo de Panelas Turim em Alumínio com Revestimento em Antiaderente Starflon Max Preto 10 Peças",
+      "categoria": "cozinha",
+      "preco": 388.57,
+      "preco_antigo": 581.27,
+      "desconto": 33,
+      "produto_url": "https://www.amazon.com.br/dp/B0CDR1SKHR",
+      "link": "https://www.amazon.com.br/dp/B0CDR1SKHR?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: jogo de panelas antiaderente",
+      "foto": "assets/tramontina-jogo-de-panelas-turim-em-aluminio-c.jpg",
+      "visto_em": "2026-12-31",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 31/12/2026."
     },
     {
       "id": "fone-de-ouvido-bluetooth-philco-anc-50h-rose-g",
