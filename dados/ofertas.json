@@ -500,6 +500,38 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 31/12/2026."
     },
     {
+      "id": "philips-walita-fritadeira-airfryer-forno-serie",
+      "titulo": "Philips Walita Fritadeira Airfryer Forno Série 5000, 220V",
+      "categoria": "cozinha",
+      "preco": 599.9,
+      "preco_antigo": 999.9,
+      "desconto": 40,
+      "produto_url": "https://www.amazon.com.br/dp/B0DD1M9WJT",
+      "link": "https://www.amazon.com.br/dp/B0DD1M9WJT?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: air fryer",
+      "foto": "assets/philips-walita-fritadeira-airfryer-forno-serie.jpg",
+      "visto_em": "2026-12-31",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 31/12/2026."
+    },
+    {
+      "id": "fone-de-ouvido-bluetooth-5-4-com-25h-de-bateri",
+      "titulo": "Fone de Ouvido Bluetooth 5.4,com 25H de Bateria,À Prova d'Água",
+      "categoria": "eletronicos",
+      "preco": 35.2,
+      "preco_antigo": 59.0,
+      "desconto": 40,
+      "produto_url": "https://www.amazon.com.br/dp/B0GWLYYTW6",
+      "link": "https://www.amazon.com.br/dp/B0GWLYYTW6?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: fone de ouvido bluetooth",
+      "foto": "assets/fone-de-ouvido-bluetooth-5-4-com-25h-de-bateri.jpg",
+      "visto_em": "2026-12-31",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 31/12/2026."
+    },
+    {
       "id": "smartwatch-huawei-band-10-caixa-de-polimeros-d",
       "titulo": "Smartwatch, HUAWEI Band 10, Caixa de Polímeros Duráveis, Análise do Sono em Nível Profissional, Assistente de Bem-estar ",
       "categoria": "eletronicos",
