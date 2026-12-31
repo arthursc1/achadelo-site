@@ -468,6 +468,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 30/12/2026."
     },
     {
+      "id": "air-fryer-britania-4-2l-silverstone-1500w-bfr3",
+      "titulo": "Air Fryer Britânia 4,2L Silverstone 1500W BFR36A 127V",
+      "categoria": "cozinha",
+      "preco": 198.55,
+      "preco_antigo": 331.5,
+      "desconto": 40,
+      "produto_url": "https://www.amazon.com.br/dp/B0FSG7GZDY",
+      "link": "https://www.amazon.com.br/dp/B0FSG7GZDY?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: air fryer",
+      "foto": "assets/air-fryer-britania-4-2l-silverstone-1500w-bfr3.jpg",
+      "visto_em": "2026-12-31",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 31/12/2026."
+    },
+    {
       "id": "smartwatch-huawei-band-10-caixa-de-polimeros-d",
       "titulo": "Smartwatch, HUAWEI Band 10, Caixa de Polímeros Duráveis, Análise do Sono em Nível Profissional, Assistente de Bem-estar ",
       "categoria": "eletronicos",
@@ -690,6 +706,22 @@
       "visto_em": "2026-12-29",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 29/12/2026."
+    },
+    {
+      "id": "bettdow-smartwatch-gps-fb041-relogio-smartwatc",
+      "titulo": "Bettdow Smartwatch GPS FB041, Relogio Smartwatch Feminino e Masculino,Tela HD de 1,85\", Alexa, 100 Esportes,3ATM à rova ",
+      "categoria": "eletronicos",
+      "preco": 184.3,
+      "preco_antigo": 239.0,
+      "desconto": 23,
+      "produto_url": "https://www.amazon.com.br/dp/B0FY6H3HVR",
+      "link": "https://www.amazon.com.br/dp/B0FY6H3HVR?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: smartwatch",
+      "foto": "assets/bettdow-smartwatch-gps-fb041-relogio-smartwatc.jpg",
+      "visto_em": "2026-12-31",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 31/12/2026."
     }
   ]
 }
