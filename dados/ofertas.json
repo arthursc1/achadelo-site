@@ -372,6 +372,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 29/12/2026."
     },
     {
+      "id": "fritadeira-air-fryer-oven-electrolux-por-rita-",
+      "titulo": "Fritadeira Air Fryer Oven Electrolux por Rita Lobo, 127 volts, 12L",
+      "categoria": "cozinha",
+      "preco": 494.1,
+      "preco_antigo": 879.9,
+      "desconto": 44,
+      "produto_url": "https://www.amazon.com.br/dp/B0FRH96P1G",
+      "link": "https://www.amazon.com.br/dp/B0FRH96P1G?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: air fryer",
+      "foto": "assets/fritadeira-air-fryer-oven-electrolux-por-rita-.jpg",
+      "visto_em": "2026-12-31",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 31/12/2026."
+    },
+    {
       "id": "acrimet-organizador-modular-de-gavetas-transpa",
       "titulo": "Acrimet Organizador Modular de Gavetas Transparente, Kit com 4 Potes",
       "categoria": "casa",
@@ -447,6 +463,22 @@
       "loja": "Amazon",
       "origem": "busca: air fryer",
       "foto": "assets/air-fryer-britania-4-2l-silverstone-1500w-bfr3.jpg",
+      "visto_em": "2026-12-31",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 31/12/2026."
+    },
+    {
+      "id": "smartwatch-huawei-band-10-caixa-de-polimeros-d",
+      "titulo": "Smartwatch, HUAWEI Band 10, Caixa de Polímeros Duráveis, Análise do Sono em Nível Profissional, Assistente de Bem-estar ",
+      "categoria": "eletronicos",
+      "preco": 217.55,
+      "preco_antigo": 359.0,
+      "desconto": 39,
+      "produto_url": "https://www.amazon.com.br/dp/B0DWFQCY3V",
+      "link": "https://www.amazon.com.br/dp/B0DWFQCY3V?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: smartwatch",
+      "foto": "assets/smartwatch-huawei-band-10-caixa-de-polimeros-d.jpg",
       "visto_em": "2026-12-31",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 31/12/2026."
