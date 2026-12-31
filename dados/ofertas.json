@@ -516,6 +516,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 31/12/2026."
     },
     {
+      "id": "jogo-de-panelas-ceramic-life-smart-plus-8-peca",
+      "titulo": "Jogo de Panelas Ceramic Life Smart Plus 8 Peças Vanilla Brinox",
+      "categoria": "cozinha",
+      "preco": 519.0,
+      "preco_antigo": 799.9,
+      "desconto": 35,
+      "produto_url": "https://www.amazon.com.br/dp/B07C4NLYSH",
+      "link": "https://www.amazon.com.br/dp/B07C4NLYSH?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: jogo de panelas antiaderente",
+      "foto": "assets/jogo-de-panelas-ceramic-life-smart-plus-8-peca.jpg",
+      "visto_em": "2026-12-31",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 31/12/2026."
+    },
+    {
       "id": "jbl-tune-530bt-fone-bluetooth-over-ear-sem-fio",
       "titulo": "JBL Tune 530BT Fone Bluetooth Over-Ear Sem Fio Bege",
       "categoria": "eletronicos",
