@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-30",
-  "atualizado": "2026-12-30T21:45:35-03:00",
+  "atualizado": "2026-12-30T23:56:26-03:00",
   "destaque": {
     "codigo": "COMPRAS",
     "desconto": "15% OFF",
@@ -14,63 +14,63 @@
       "desconto": "R$ 120 OFF",
       "loja": "Mercado Livre",
       "condicao": "R$ 120 OFF acima de R$ 999",
-      "hora": "21:30"
+      "hora": "23:30"
     },
     {
       "codigo": "PRECINHO22",
       "desconto": "22% OFF",
       "loja": "Mercado Livre",
       "condicao": "22% OFF em R$ 1, Limite de R$ 500 OFF",
-      "hora": "21:30"
+      "hora": "23:30"
     },
     {
       "codigo": "PRECOESPECIAL30",
       "desconto": "30% OFF",
       "loja": "Mercado Livre",
       "condicao": "30% OFF em R$ 1, Limite de R$ 500 OFF",
-      "hora": "21:30"
+      "hora": "23:30"
     },
     {
       "codigo": "QUEROPROMOS20",
       "desconto": "20% OFF",
       "loja": "Mercado Livre",
       "condicao": "20% OFF em R$ 1, Limite de R$ 500 OFF",
-      "hora": "21:30"
+      "hora": "23:30"
     },
     {
       "codigo": "MAGA100",
       "desconto": "R$ 100 OFF",
       "loja": "Magalu",
       "condicao": "R$ 100 OFF em R$ 1000",
-      "hora": "21:30"
+      "hora": "23:30"
     },
     {
       "codigo": "MAGA200",
       "desconto": "R$ 200 OFF",
       "loja": "Magalu",
       "condicao": "R$ 200 OFF em R$ 2000",
-      "hora": "21:30"
+      "hora": "23:30"
     },
     {
       "codigo": "MAGA300",
       "desconto": "R$ 300 OFF",
       "loja": "Magalu",
       "condicao": "R$ 300 OFF em R$ 3000",
-      "hora": "21:30"
+      "hora": "23:30"
     },
     {
       "codigo": "LIQUIDACEA",
       "desconto": "50% OFF",
       "loja": "C&A",
       "condicao": "50% OFF + Cupom de 20% OFF na finalização",
-      "hora": "21:30"
+      "hora": "23:30"
     },
     {
       "codigo": "KORUJAO",
       "desconto": "",
       "loja": "KaBuM!",
       "condicao": "Fonte Husky Sledger 650W, 80 Plus Bronze, Cybenetics Bronze, PFC ativo R$ 215 Cupom: KORUJAO",
-      "hora": "21:30"
+      "hora": "23:30"
     },
     {
       "codigo": "ZAFANOVO12",
@@ -84,7 +84,7 @@
       "desconto": "R$ 5,00 OFF",
       "loja": "Shopee",
       "condicao": "R$ 5,00 OFF em R$ 25,00",
-      "hora": "21:30"
+      "hora": "23:30"
     }
   ]
 }
