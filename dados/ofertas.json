@@ -324,6 +324,22 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 30/12/2026."
     },
     {
+      "id": "furadeira-e-parafusadeira-sem-fio-48v-com-2-ba",
+      "titulo": "Furadeira e Parafusadeira Sem Fio 48V com 2 Baterias Recarregáveis, Maleta e Kit de Acessórios, Controle de Torque, Velo",
+      "categoria": "ferramentas",
+      "preco": 104.5,
+      "preco_antigo": 199.99,
+      "desconto": 48,
+      "produto_url": "https://www.amazon.com.br/dp/B0GMYQN74L",
+      "link": "https://www.amazon.com.br/dp/B0GMYQN74L?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: furadeira sem fio",
+      "foto": "assets/furadeira-e-parafusadeira-sem-fio-48v-com-2-ba.jpg",
+      "visto_em": "2027-01-01",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 01/01/2027."
+    },
+    {
       "id": "britania-fritadeira-air-fryer-bfr37-revestimen",
       "titulo": "Britânia Fritadeira Air Fryer BFR37 Revestimento Dura Mais 4,2L 1500W 127V 4 litros",
       "categoria": "cozinha",
@@ -706,6 +722,22 @@
       "visto_em": "2026-12-31",
       "destaque": false,
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 31/12/2026."
+    },
+    {
+      "id": "bettdow-smartwatch-relogio-smartwatch-feminino",
+      "titulo": "Bettdow SmartWatch, relogio smartwatch feminino com 1.83\" Ecrã tátil, à prova d'água IP67, Recebimento de Notificações, ",
+      "categoria": "eletronicos",
+      "preco": 93.97,
+      "preco_antigo": 129.0,
+      "desconto": 27,
+      "produto_url": "https://www.amazon.com.br/dp/B0GHNM1PPR",
+      "link": "https://www.amazon.com.br/dp/B0GHNM1PPR?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: smartwatch",
+      "foto": "assets/bettdow-smartwatch-relogio-smartwatch-feminino.jpg",
+      "visto_em": "2027-01-01",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 01/01/2027."
     },
     {
       "id": "eda-chave-de-fenda-jogo-com-5-pecas-excellent",
