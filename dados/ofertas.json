@@ -500,6 +500,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 30/12/2026."
     },
     {
+      "id": "jogo-de-soquete-kit-com-46-pecas-ferramentas-c",
+      "titulo": "Jogo de Soquete Kit com 46 peças Ferramentas Chave Catraca Conjunto de Soquetes Métricos Sextavadas Chave Allen Torx e B",
+      "categoria": "ferramentas",
+      "preco": 29.9,
+      "preco_antigo": 49.9,
+      "desconto": 40,
+      "produto_url": "https://www.amazon.com.br/dp/B0FKKS1PFG",
+      "link": "https://www.amazon.com.br/dp/B0FKKS1PFG?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: kit de chaves e ferramentas",
+      "foto": "assets/jogo-de-soquete-kit-com-46-pecas-ferramentas-c.jpg",
+      "visto_em": "2027-01-01",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 01/01/2027."
+    },
+    {
       "id": "air-fryer-britania-4-2l-silverstone-1500w-bfr3",
       "titulo": "Air Fryer Britânia 4,2L Silverstone 1500W BFR36A 127V",
       "categoria": "cozinha",
@@ -610,6 +626,22 @@
       "visto_em": "2026-12-31",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 31/12/2026."
+    },
+    {
+      "id": "air-fryer-philco-4l-revestimento-redstone-1500",
+      "titulo": "Air Fryer Philco 4L Revestimento Redstone 1500W PAF40A 220V",
+      "categoria": "cozinha",
+      "preco": 236.55,
+      "preco_antigo": 357.0,
+      "desconto": 34,
+      "produto_url": "https://www.amazon.com.br/dp/B0DY3G3MJW",
+      "link": "https://www.amazon.com.br/dp/B0DY3G3MJW?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: air fryer",
+      "foto": "assets/air-fryer-philco-4l-revestimento-redstone-1500.jpg",
+      "visto_em": "2027-01-01",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 01/01/2027."
     },
     {
       "id": "jbl-tune-530bt-fone-bluetooth-over-ear-sem-fio",
@@ -770,6 +802,22 @@
       "visto_em": "2026-12-31",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 31/12/2026."
+    },
+    {
+      "id": "huawei-watch-6-smartwatch-esim-preto-46-mm",
+      "titulo": "HUAWEI Watch 6 Smartwatch, eSIM, preto, 46 mm",
+      "categoria": "eletronicos",
+      "preco": 2373.1,
+      "preco_antigo": 2999.0,
+      "desconto": 21,
+      "produto_url": "https://www.amazon.com.br/dp/B0HCZ6VR7K",
+      "link": "https://www.amazon.com.br/dp/B0HCZ6VR7K?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: smartwatch",
+      "foto": "assets/huawei-watch-6-smartwatch-esim-preto-46-mm.jpg",
+      "visto_em": "2027-01-01",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 01/01/2027."
     }
   ]
 }
