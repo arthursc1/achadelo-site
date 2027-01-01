@@ -117,22 +117,6 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 31/12/2026."
     },
     {
-      "id": "vonder-parafusadeira-furadeira-com-impacto-a-b",
-      "titulo": "Vonder, Parafusadeira/Furadeira com Impacto a Bateria PFV 238I, 20V, Bivolt, 2 Velocidades, 42 N.m, com Maleta e Acessór",
-      "categoria": "ferramentas",
-      "preco": 202.39,
-      "preco_antigo": 543.78,
-      "desconto": 63,
-      "produto_url": "https://www.amazon.com.br/dp/B0DLXVM1SZ",
-      "link": "https://www.amazon.com.br/dp/B0DLXVM1SZ?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: furadeira sem fio",
-      "foto": "assets/vonder-parafusadeira-furadeira-com-impacto-a-b.jpg",
-      "visto_em": "2026-12-31",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 31/12/2026."
-    },
-    {
       "id": "wap-parafusadeira-e-furadeira-a-bateria-12v-bp",
       "titulo": "WAP Parafusadeira e Furadeira à Bateria 12V BPF-12K3, Kit de 13 Acessórios e Maleta, Empunhadura Emborrachada, Bivolt",
       "categoria": "ferramentas",
@@ -228,6 +212,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 01/01/2027."
     },
     {
+      "id": "vonder-parafusadeira-furadeira-com-impacto-a-b",
+      "titulo": "Vonder, Parafusadeira/Furadeira com Impacto a Bateria PFV 120I, 12V, Bivolt, 2 Velocidades, com Maleta e Acessórios",
+      "categoria": "ferramentas",
+      "preco": 149.99,
+      "preco_antigo": 325.06,
+      "desconto": 54,
+      "produto_url": "https://www.amazon.com.br/dp/B09VJPP4R4",
+      "link": "https://www.amazon.com.br/dp/B09VJPP4R4?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: furadeira sem fio",
+      "foto": "assets/vonder-parafusadeira-furadeira-com-impacto-a-b.jpg",
+      "visto_em": "2027-01-01",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 01/01/2027."
+    },
+    {
       "id": "jogo-de-cama-casal-percal-400-fios-ponto-palit",
       "titulo": "Jogo de Cama Casal Percal 400 Fios Ponto Palito 04 Peças, Antiácaro, Anti-pilling com Toque Macio - Cinza",
       "categoria": "casa",
@@ -255,6 +255,22 @@
       "loja": "Amazon",
       "origem": "busca: jogo de panelas antiaderente",
       "foto": "assets/jogo-de-panelas-rochedo-expert-chocolate-5-pec.jpg",
+      "visto_em": "2027-01-01",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 01/01/2027."
+    },
+    {
+      "id": "fone-de-ouvido-sem-fio-jbl-bluetooth-wave-buds",
+      "titulo": "Fone de Ouvido Sem Fio, JBL, Bluetooth, Wave Buds 2, Intra Auricular, Sem Fio, Resistente À Água e Poeira - Preto",
+      "categoria": "eletronicos",
+      "preco": 235.0,
+      "preco_antigo": 466.66,
+      "desconto": 50,
+      "produto_url": "https://www.amazon.com.br/dp/B0DHL63KWK",
+      "link": "https://www.amazon.com.br/dp/B0DHL63KWK?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: fone de ouvido bluetooth",
+      "foto": "assets/fone-de-ouvido-sem-fio-jbl-bluetooth-wave-buds.jpg",
       "visto_em": "2027-01-01",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 01/01/2027."
@@ -340,17 +356,17 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 01/01/2027."
     },
     {
-      "id": "acrimet-organizador-modular-de-gavetas-transpa",
-      "titulo": "Acrimet Organizador Modular de Gavetas Transparente, Kit com 10 Potes",
-      "categoria": "casa",
-      "preco": 44.9,
-      "preco_antigo": 82.62,
-      "desconto": 46,
-      "produto_url": "https://www.amazon.com.br/dp/B0CPTD7WH3",
-      "link": "https://www.amazon.com.br/dp/B0CPTD7WH3?tag=achadelo-20",
+      "id": "philips-walita-fritadeira-airfryer-serie-1000-",
+      "titulo": "Philips Walita Fritadeira Airfryer Série 1000 4,2L, Preta, 110V",
+      "categoria": "cozinha",
+      "preco": 299.9,
+      "preco_antigo": 549.9,
+      "desconto": 45,
+      "produto_url": "https://www.amazon.com.br/dp/B0F6YRL42F",
+      "link": "https://www.amazon.com.br/dp/B0F6YRL42F?tag=achadelo-20",
       "loja": "Amazon",
-      "origem": "busca: organizador de armario",
-      "foto": "assets/acrimet-organizador-modular-de-gavetas-transpa.jpg",
+      "origem": "busca: air fryer",
+      "foto": "assets/philips-walita-fritadeira-airfryer-serie-1000-.jpg",
       "visto_em": "2027-01-01",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 01/01/2027."
@@ -386,6 +402,22 @@
       "visto_em": "2026-12-31",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 31/12/2026."
+    },
+    {
+      "id": "acrimet-organizador-modular-de-gavetas-transpa",
+      "titulo": "Acrimet Organizador Modular de Gavetas Transparente, Kit com 4 Potes",
+      "categoria": "casa",
+      "preco": 25.45,
+      "preco_antigo": 44.99,
+      "desconto": 43,
+      "produto_url": "https://www.amazon.com.br/dp/B0947B49P7",
+      "link": "https://www.amazon.com.br/dp/B0947B49P7?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: organizador de armario",
+      "foto": "assets/acrimet-organizador-modular-de-gavetas-transpa.jpg",
+      "visto_em": "2027-01-01",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 01/01/2027."
     },
     {
       "id": "soundcore-p20i-da-anker-fone-de-ouvido-bluetoo",
@@ -530,22 +562,6 @@
       "visto_em": "2026-12-31",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 31/12/2026."
-    },
-    {
-      "id": "philips-walita-fritadeira-airfryer-serie-1000-",
-      "titulo": "Philips Walita Fritadeira Airfryer Série 1000 XL 6,2L, Preta, 110V",
-      "categoria": "cozinha",
-      "preco": 360.06,
-      "preco_antigo": 549.9,
-      "desconto": 35,
-      "produto_url": "https://www.amazon.com.br/dp/B0D98VK8PP",
-      "link": "https://www.amazon.com.br/dp/B0D98VK8PP?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: air fryer",
-      "foto": "assets/philips-walita-fritadeira-airfryer-serie-1000-.jpg",
-      "visto_em": "2027-01-01",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 01/01/2027."
     },
     {
       "id": "jogo-de-panelas-ceramic-life-smart-plus-8-peca",
