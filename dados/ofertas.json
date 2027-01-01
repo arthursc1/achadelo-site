@@ -260,6 +260,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 01/01/2027."
     },
     {
+      "id": "wap-parafusadeira-e-furadeira-com-impacto-a-ba",
+      "titulo": "WAP Parafusadeira e Furadeira com Impacto à Bateria 3/8\" 21V K21-ID01, com Maleta Organizadora, Torque 21 Níveis, Bivolt",
+      "categoria": "ferramentas",
+      "preco": 225.89,
+      "preco_antigo": 449.9,
+      "desconto": 50,
+      "produto_url": "https://www.amazon.com.br/dp/B0CLF2RGNL",
+      "link": "https://www.amazon.com.br/dp/B0CLF2RGNL?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: furadeira sem fio",
+      "foto": "assets/wap-parafusadeira-e-furadeira-com-impacto-a-ba.jpg",
+      "visto_em": "2027-01-01",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 01/01/2027."
+    },
+    {
       "id": "fone-de-ouvido-sem-fio-jbl-bluetooth-wave-buds",
       "titulo": "Fone de Ouvido Sem Fio, JBL, Bluetooth, Wave Buds 2, Intra Auricular, Sem Fio, Resistente À Água e Poeira - Preto",
       "categoria": "eletronicos",
@@ -642,6 +658,22 @@
       "visto_em": "2026-12-30",
       "destaque": false,
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 30/12/2026."
+    },
+    {
+      "id": "philips-fone-de-ouvido-sem-fio-tws-taq2000bk-0",
+      "titulo": "PHILIPS, Fone de Ouvido Sem Fio TWS, TAQ2000BK/00, Bluetooth, Design Aberto Ear-Clip, Com Microfone, Até 28 horas de bat",
+      "categoria": "eletronicos",
+      "preco": 129.97,
+      "preco_antigo": 184.0,
+      "desconto": 29,
+      "produto_url": "https://www.amazon.com.br/dp/B0FBH7YK3Y",
+      "link": "https://www.amazon.com.br/dp/B0FBH7YK3Y?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: fone de ouvido bluetooth",
+      "foto": "assets/philips-fone-de-ouvido-sem-fio-tws-taq2000bk-0.jpg",
+      "visto_em": "2027-01-01",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 01/01/2027."
     },
     {
       "id": "fone-de-ouvido-sem-fio-jbl-bluetooth-wave-beam",
