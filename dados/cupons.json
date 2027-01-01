@@ -1,6 +1,6 @@
 {
   "dia": "2026-12-31",
-  "atualizado": "2026-12-31T21:38:24-03:00",
+  "atualizado": "2026-12-31T23:51:37-03:00",
   "destaque": {
     "codigo": "COMPRAS",
     "desconto": "15% OFF",
@@ -14,182 +14,182 @@
       "desconto": "22% OFF",
       "loja": "Mercado Livre",
       "condicao": "22% OFF em R$ 1, Limite de R$ 500 OFF",
-      "hora": "21:30"
+      "hora": "23:00"
     },
     {
       "codigo": "PRECOESPECIAL30",
       "desconto": "30% OFF",
       "loja": "Mercado Livre",
       "condicao": "30% OFF em R$ 1, Limite de R$ 500 OFF",
-      "hora": "21:30"
+      "hora": "23:00"
     },
     {
       "codigo": "QUEROPROMOS20",
       "desconto": "20% OFF",
       "loja": "Mercado Livre",
       "condicao": "20% OFF em R$ 1, Limite de R$ 500 OFF",
-      "hora": "21:30"
+      "hora": "23:00"
     },
     {
       "codigo": "LARAPP20",
       "desconto": "20% OFF",
       "loja": "Amazon",
       "condicao": "20% OFF em Lar (Só no App)",
-      "hora": "21:30"
+      "hora": "23:30"
     },
     {
       "codigo": "LARAPP30",
       "desconto": "30% OFF",
       "loja": "Amazon",
       "condicao": "30% OFF em Lar (Só no App)",
-      "hora": "21:30"
+      "hora": "23:30"
     },
     {
       "codigo": "LARPRIME20",
       "desconto": "20% OFF",
       "loja": "Amazon",
       "condicao": "20% OFF em Lar",
-      "hora": "21:30"
+      "hora": "23:30"
     },
     {
       "codigo": "LARPRIME30",
       "desconto": "30% OFF",
       "loja": "Amazon",
       "condicao": "30% OFF em Lar",
-      "hora": "21:30"
+      "hora": "23:30"
     },
     {
       "codigo": "MERCADO10P",
       "desconto": "30% OFF",
       "loja": "Amazon",
       "condicao": "30% OFF em Lar: LARPRIME30",
-      "hora": "21:30"
+      "hora": "23:30"
     },
     {
       "codigo": "MERCADOP20",
       "desconto": "20% OFF",
       "loja": "Amazon",
       "condicao": "20% OFF em Mercado",
-      "hora": "21:30"
+      "hora": "23:30"
     },
     {
       "codigo": "MERCADOP30",
       "desconto": "30% OFF",
       "loja": "Amazon",
       "condicao": "30% OFF em Mercado",
-      "hora": "21:30"
+      "hora": "23:30"
     },
     {
       "codigo": "TECP30",
       "desconto": "30% OFF",
       "loja": "Amazon",
       "condicao": "30% OFF em Eletrônicos",
-      "hora": "21:30"
+      "hora": "23:30"
     },
     {
       "codigo": "MAGA100",
       "desconto": "R$ 100 OFF",
       "loja": "Magalu",
       "condicao": "R$ 100 OFF em R$ 1000",
-      "hora": "21:30"
+      "hora": "23:30"
     },
     {
       "codigo": "MAGA200",
       "desconto": "R$ 200 OFF",
       "loja": "Magalu",
       "condicao": "R$ 200 OFF em R$ 2000",
-      "hora": "21:30"
+      "hora": "23:30"
     },
     {
       "codigo": "MAGA300",
       "desconto": "R$ 300 OFF",
       "loja": "Magalu",
       "condicao": "R$ 300 OFF em R$ 3000",
-      "hora": "21:30"
+      "hora": "23:30"
     },
     {
       "codigo": "11AE01",
       "desconto": "R$ 12 OFF",
       "loja": "AliExpress",
       "condicao": "R$ 12 OFF em R$ 100",
-      "hora": "21:30"
+      "hora": "23:30"
     },
     {
       "codigo": "11AE02",
       "desconto": "R$ 20 OFF",
       "loja": "AliExpress",
       "condicao": "R$ 20 OFF em R$ 160",
-      "hora": "21:30"
+      "hora": "23:30"
     },
     {
       "codigo": "11AE03",
       "desconto": "R$ 35 OFF",
       "loja": "AliExpress",
       "condicao": "R$ 35 OFF em R$ 285",
-      "hora": "21:30"
+      "hora": "23:30"
     },
     {
       "codigo": "11AE04",
       "desconto": "R$ 96 OFF",
       "loja": "AliExpress",
       "condicao": "R$ 96 OFF em R$ 760",
-      "hora": "21:30"
+      "hora": "23:30"
     },
     {
       "codigo": "11AE05",
       "desconto": "R$ 175 OFF",
       "loja": "AliExpress",
       "condicao": "R$ 175 OFF em R$ 1.400",
-      "hora": "21:30"
+      "hora": "23:30"
     },
     {
       "codigo": "11AE06",
       "desconto": "R$ 260 OFF",
       "loja": "AliExpress",
       "condicao": "R$ 260 OFF em R$ 2.100",
-      "hora": "21:30"
+      "hora": "23:30"
     },
     {
       "codigo": "11AE07",
       "desconto": "R$ 345 OFF",
       "loja": "AliExpress",
       "condicao": "R$ 345 OFF em R$ 2.800",
-      "hora": "21:30"
+      "hora": "23:30"
     },
     {
       "codigo": "11AE08",
       "desconto": "R$ 460 OFF",
       "loja": "AliExpress",
       "condicao": "R$ 460 OFF em R$ 4.100",
-      "hora": "21:30"
+      "hora": "23:30"
     },
     {
       "codigo": "LIQUIDACEA",
       "desconto": "50% OFF",
       "loja": "C&A",
       "condicao": "50% OFF + Cupom de 20% OFF na finalização",
-      "hora": "21:30"
+      "hora": "23:30"
     },
     {
       "codigo": "KORUJAO",
       "desconto": "",
       "loja": "KaBuM!",
       "condicao": "Fonte Husky Sledger 650W, 80 Plus Bronze, Cybenetics Bronze, PFC ativo R$ 215 Cupom: KORUJAO",
-      "hora": "21:30"
+      "hora": "23:30"
     },
     {
       "codigo": "4FFD3Z3MBR0",
       "desconto": "R$ 5,00 OFF",
       "loja": "Shopee",
       "condicao": "R$ 5,00 OFF em R$ 25,00",
-      "hora": "21:30"
+      "hora": "23:00"
     },
     {
       "codigo": "4N0N0V0N4SH0",
       "desconto": "R$ 15,00 OFF",
       "loja": "Shopee",
       "condicao": "R$ 15,00 OFF em R$ 75,00",
-      "hora": "21:30"
+      "hora": "23:30"
     }
   ]
 }
