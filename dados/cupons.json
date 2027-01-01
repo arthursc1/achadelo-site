@@ -1,6 +1,6 @@
 {
   "dia": "2027-01-01",
-  "atualizado": "2027-01-01T09:22:28-03:00",
+  "atualizado": "2027-01-01T11:00:16-03:00",
   "destaque": {
     "codigo": "COMPRAS",
     "desconto": "15% OFF",
@@ -91,63 +91,63 @@
       "desconto": "R$ 12 OFF",
       "loja": "AliExpress",
       "condicao": "R$ 12 OFF em R$ 100",
-      "hora": "09:00"
+      "hora": "11:00"
     },
     {
       "codigo": "11AE02",
       "desconto": "R$ 20 OFF",
       "loja": "AliExpress",
       "condicao": "R$ 20 OFF em R$ 160",
-      "hora": "09:00"
+      "hora": "11:00"
     },
     {
       "codigo": "11AE03",
       "desconto": "R$ 35 OFF",
       "loja": "AliExpress",
       "condicao": "R$ 35 OFF em R$ 285",
-      "hora": "09:00"
+      "hora": "11:00"
     },
     {
       "codigo": "11AE04",
       "desconto": "R$ 96 OFF",
       "loja": "AliExpress",
       "condicao": "R$ 96 OFF em R$ 760",
-      "hora": "09:00"
+      "hora": "11:00"
     },
     {
       "codigo": "11AE05",
       "desconto": "R$ 175 OFF",
       "loja": "AliExpress",
       "condicao": "R$ 175 OFF em R$ 1.400",
-      "hora": "09:00"
+      "hora": "11:00"
     },
     {
       "codigo": "11AE06",
       "desconto": "R$ 260 OFF",
       "loja": "AliExpress",
       "condicao": "R$ 260 OFF em R$ 2.100",
-      "hora": "09:00"
+      "hora": "11:00"
     },
     {
       "codigo": "11AE07",
       "desconto": "R$ 345 OFF",
       "loja": "AliExpress",
       "condicao": "R$ 345 OFF em R$ 2.800",
-      "hora": "09:00"
+      "hora": "11:00"
     },
     {
       "codigo": "11AE08",
       "desconto": "R$ 460 OFF",
       "loja": "AliExpress",
       "condicao": "R$ 460 OFF em R$ 4.100",
-      "hora": "09:00"
+      "hora": "11:00"
     },
     {
       "codigo": "IFPTCSKO",
       "desconto": "",
       "loja": "AliExpress",
-      "condicao": "Mouse Gamer Bluetooth Smailwolf Rs6 Paw3311 2.4G Sem Fio, Recarregável, Leve, Ergonômico R$ 110 Cupom: IFPTCSKO ou…",
-      "hora": "00:30"
+      "condicao": "Fones de Ouvido Sem Fio Baseus Ep10 Pro Anc Bluetooth 6.0 com Cancelamento de Ruído Adaptativo em Tempo Real de…",
+      "hora": "11:00"
     },
     {
       "codigo": "IFPVXCUZ",
@@ -164,6 +164,13 @@
       "hora": "00:00"
     },
     {
+      "codigo": "3N0N0V0AFF",
+      "desconto": "R$ 35,00 OFF",
+      "loja": "Shopee",
+      "condicao": "R$ 35,00 OFF em R$ 170,00",
+      "hora": "11:00"
+    },
+    {
       "codigo": "4N0N0V0N4SH0",
       "desconto": "R$ 15,00 OFF",
       "loja": "Shopee",
@@ -175,14 +182,21 @@
       "desconto": "R$ 200,00 OFF",
       "loja": "Shopee",
       "condicao": "R$ 200,00 OFF em R$ 1.200,00",
-      "hora": "09:00"
+      "hora": "11:00"
     },
     {
       "codigo": "F3L1Z2027SH0P33",
       "desconto": "R$ 10,00 OFF",
       "loja": "Shopee",
       "condicao": "R$ 10,00 OFF em R$ 40,00",
-      "hora": "09:00"
+      "hora": "11:00"
+    },
+    {
+      "codigo": "V3M2027N4SH20",
+      "desconto": "R$ 20,00 OFF",
+      "loja": "Shopee",
+      "condicao": "R$ 20,00 OFF em R$ 99,00",
+      "hora": "11:00"
     }
   ]
 }
