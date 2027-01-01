@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-31",
+  "atualizado": "2027-01-01",
   "aviso": "Cada oferta precisa de: título, categoria, preço, preço antigo, desconto, foto, loja, link de afiliado real e a data em que o preço foi conferido. A categoria precisa estar na lista permitida pelo programa do Mercado Livre (ver docs/programas/mercadolivre.md).",
   "categorias": [
     {
@@ -196,22 +196,6 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 31/12/2026."
     },
     {
-      "id": "samsung-galaxy-watch8-smartwatch-40mm-bt-galax",
-      "titulo": "Samsung Galaxy Watch8 Smartwatch 40mm BT, Galaxy AI - Grafite",
-      "categoria": "eletronicos",
-      "preco": 995.85,
-      "preco_antigo": 2399.0,
-      "desconto": 58,
-      "produto_url": "https://www.amazon.com.br/dp/B0FDX5NC1G",
-      "link": "https://www.amazon.com.br/dp/B0FDX5NC1G?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: smartwatch",
-      "foto": "assets/samsung-galaxy-watch8-smartwatch-40mm-bt-galax.jpg",
-      "visto_em": "2026-12-29",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 29/12/2026."
-    },
-    {
       "id": "jogo-de-cama-casal-percal-400-fios-ponto-palit",
       "titulo": "Jogo de Cama Casal Percal 400 Fios Ponto Palito 04 Peças, Antiácaro, Anti-pilling com Toque Macio - Cinza",
       "categoria": "casa",
@@ -228,38 +212,6 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 30/12/2026."
     },
     {
-      "id": "jogo-de-panelas-rochedo-expert-chocolate-5-pec",
-      "titulo": "Jogo de Panelas Rochedo Expert Chocolate 5 peças",
-      "categoria": "cozinha",
-      "preco": 299.0,
-      "preco_antigo": 629.99,
-      "desconto": 53,
-      "produto_url": "https://www.amazon.com.br/dp/B0DKG6MCGF",
-      "link": "https://www.amazon.com.br/dp/B0DKG6MCGF?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: jogo de panelas antiaderente",
-      "foto": "assets/jogo-de-panelas-rochedo-expert-chocolate-5-pec.jpg",
-      "visto_em": "2026-12-29",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 29/12/2026."
-    },
-    {
-      "id": "air-fryer-oven-philco-11l-8-funcoes-visor-1800",
-      "titulo": "Air Fryer Oven Philco 11L 8 Funções Visor 1800W PAF11B 127V",
-      "categoria": "cozinha",
-      "preco": 332.39,
-      "preco_antigo": 699.0,
-      "desconto": 52,
-      "produto_url": "https://www.amazon.com.br/dp/B0GHZ827S2",
-      "link": "https://www.amazon.com.br/dp/B0GHZ827S2?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: air fryer",
-      "foto": "assets/air-fryer-oven-philco-11l-8-funcoes-visor-1800.jpg",
-      "visto_em": "2026-12-29",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 29/12/2026."
-    },
-    {
       "id": "house-organizer-jogo-de-panelas-antiaderente-c",
       "titulo": "House Organizer Jogo de Panelas Antiaderente com Tampas de Vidro e Utensílios – 10 Peças (Vanilla)",
       "categoria": "cozinha",
@@ -274,38 +226,6 @@
       "visto_em": "2026-12-30",
       "destaque": false,
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 30/12/2026."
-    },
-    {
-      "id": "fone-de-ouvido-sem-fio-jbl-bluetooth-wave-buds",
-      "titulo": "Fone de Ouvido Sem Fio, JBL, Bluetooth, Wave Buds 2, Intra Auricular, Sem Fio, Resistente À Água e Poeira - Preto",
-      "categoria": "eletronicos",
-      "preco": 235.0,
-      "preco_antigo": 466.66,
-      "desconto": 50,
-      "produto_url": "https://www.amazon.com.br/dp/B0DHL63KWK",
-      "link": "https://www.amazon.com.br/dp/B0DHL63KWK?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: fone de ouvido bluetooth",
-      "foto": "assets/fone-de-ouvido-sem-fio-jbl-bluetooth-wave-buds.jpg",
-      "visto_em": "2026-12-29",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 29/12/2026."
-    },
-    {
-      "id": "samsung-galaxy-buds-core-fone-de-ouvido-sem-fi",
-      "titulo": "Samsung Galaxy Buds Core, Fone de Ouvido, sem fio, cancelamento de ruído, interprete inteligente",
-      "categoria": "eletronicos",
-      "preco": 199.4,
-      "preco_antigo": 399.0,
-      "desconto": 50,
-      "produto_url": "https://www.amazon.com.br/dp/B0FP8KDP36",
-      "link": "https://www.amazon.com.br/dp/B0FP8KDP36?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: fone de ouvido bluetooth",
-      "foto": "assets/samsung-galaxy-buds-core-fone-de-ouvido-sem-fi.jpg",
-      "visto_em": "2026-12-29",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 29/12/2026."
     },
     {
       "id": "smartwatch-samsung-galaxy-fit3-display-1-6-pra",
@@ -356,20 +276,36 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 31/12/2026."
     },
     {
-      "id": "philips-walita-fritadeira-airfryer-serie-1000-",
-      "titulo": "Philips Walita Fritadeira Airfryer Série 1000 4,2L, Preta, 110V",
-      "categoria": "cozinha",
-      "preco": 299.9,
-      "preco_antigo": 549.9,
-      "desconto": 45,
-      "produto_url": "https://www.amazon.com.br/dp/B0F6YRL42F",
-      "link": "https://www.amazon.com.br/dp/B0F6YRL42F?tag=achadelo-20",
+      "id": "soundcore-p30i-da-anker-anc-fone-de-ouvido-blu",
+      "titulo": "soundcore P30i da Anker, ANC Fone de Ouvido Bluetooth 5.4 Sem Fio, TWS",
+      "categoria": "eletronicos",
+      "preco": 198.55,
+      "preco_antigo": 369.0,
+      "desconto": 46,
+      "produto_url": "https://www.amazon.com.br/dp/B0CRTR3PMF",
+      "link": "https://www.amazon.com.br/dp/B0CRTR3PMF?tag=achadelo-20",
       "loja": "Amazon",
-      "origem": "busca: air fryer",
-      "foto": "assets/philips-walita-fritadeira-airfryer-serie-1000-.jpg",
-      "visto_em": "2026-12-31",
+      "origem": "busca: fone de ouvido bluetooth",
+      "foto": "assets/soundcore-p30i-da-anker-anc-fone-de-ouvido-blu.jpg",
+      "visto_em": "2027-01-01",
       "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 31/12/2026."
+      "observacao": "Link de associado do Achadelo. Preço conferido em 01/01/2027."
+    },
+    {
+      "id": "acrimet-organizador-modular-de-gavetas-transpa",
+      "titulo": "Acrimet Organizador Modular de Gavetas Transparente, Kit com 10 Potes",
+      "categoria": "casa",
+      "preco": 44.9,
+      "preco_antigo": 82.62,
+      "desconto": 46,
+      "produto_url": "https://www.amazon.com.br/dp/B0CPTD7WH3",
+      "link": "https://www.amazon.com.br/dp/B0CPTD7WH3?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: organizador de armario",
+      "foto": "assets/acrimet-organizador-modular-de-gavetas-transpa.jpg",
+      "visto_em": "2027-01-01",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 01/01/2027."
     },
     {
       "id": "house-organizer-kit-10-potes-de-vidro-hermetic",
@@ -418,38 +354,6 @@
       "visto_em": "2026-12-31",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 31/12/2026."
-    },
-    {
-      "id": "acrimet-organizador-modular-de-gavetas-transpa",
-      "titulo": "Acrimet Organizador Modular de Gavetas Transparente, Kit com 4 Potes",
-      "categoria": "casa",
-      "preco": 25.45,
-      "preco_antigo": 44.99,
-      "desconto": 43,
-      "produto_url": "https://www.amazon.com.br/dp/B0947B49P7",
-      "link": "https://www.amazon.com.br/dp/B0947B49P7?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: organizador de armario",
-      "foto": "assets/acrimet-organizador-modular-de-gavetas-transpa.jpg",
-      "visto_em": "2026-12-31",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 31/12/2026."
-    },
-    {
-      "id": "jogo-de-panelas-ceramic-life-smart-plus-6-peca",
-      "titulo": "Jogo de Panelas Ceramic Life Smart Plus 6 Peças Vanilla Brinox",
-      "categoria": "cozinha",
-      "preco": 401.85,
-      "preco_antigo": 699.9,
-      "desconto": 43,
-      "produto_url": "https://www.amazon.com.br/dp/B07BMZS1BN",
-      "link": "https://www.amazon.com.br/dp/B07BMZS1BN?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: jogo de panelas antiaderente",
-      "foto": "assets/jogo-de-panelas-ceramic-life-smart-plus-6-peca.jpg",
-      "visto_em": "2026-12-29",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 29/12/2026."
     },
     {
       "id": "vonder-parafusadeira-furadeira-a-bateria-pfv-1",
@@ -580,6 +484,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 31/12/2026."
     },
     {
+      "id": "philips-walita-fritadeira-airfryer-serie-1000-",
+      "titulo": "Philips Walita Fritadeira Airfryer Série 1000 XL 6,2L, Preta, 110V",
+      "categoria": "cozinha",
+      "preco": 360.06,
+      "preco_antigo": 549.9,
+      "desconto": 35,
+      "produto_url": "https://www.amazon.com.br/dp/B0D98VK8PP",
+      "link": "https://www.amazon.com.br/dp/B0D98VK8PP?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: air fryer",
+      "foto": "assets/philips-walita-fritadeira-airfryer-serie-1000-.jpg",
+      "visto_em": "2027-01-01",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 01/01/2027."
+    },
+    {
       "id": "jogo-de-panelas-ceramic-life-smart-plus-8-peca",
       "titulo": "Jogo de Panelas Ceramic Life Smart Plus 8 Peças Vanilla Brinox",
       "categoria": "cozinha",
@@ -610,22 +530,6 @@
       "visto_em": "2026-12-31",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 31/12/2026."
-    },
-    {
-      "id": "mtx-jogo-de-chaves-torx-hexagonais-longas-com-",
-      "titulo": "MTX Jogo de Chaves Torx Hexagonais Longas com Acabamento Acetinado, Kit de Chaves Torx de Alta Precisão",
-      "categoria": "ferramentas",
-      "preco": 15.44,
-      "preco_antigo": 23.37,
-      "desconto": 34,
-      "produto_url": "https://www.amazon.com.br/dp/B07F181K6B",
-      "link": "https://www.amazon.com.br/dp/B07F181K6B?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: kit de chaves e ferramentas",
-      "foto": "assets/mtx-jogo-de-chaves-torx-hexagonais-longas-com-.jpg",
-      "visto_em": "2026-12-29",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 29/12/2026."
     },
     {
       "id": "tramontina-jogo-de-panelas-turim-em-aluminio-c",
@@ -676,22 +580,6 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 30/12/2026."
     },
     {
-      "id": "philips-fone-de-ouvido-sem-fio-tws-taq2000bk-0",
-      "titulo": "PHILIPS, Fone de Ouvido Sem Fio TWS, TAQ2000BK/00, Bluetooth, Design Aberto Ear-Clip, Com Microfone, Até 28 horas de bat",
-      "categoria": "eletronicos",
-      "preco": 129.0,
-      "preco_antigo": 184.0,
-      "desconto": 30,
-      "produto_url": "https://www.amazon.com.br/dp/B0FBH7YK3Y",
-      "link": "https://www.amazon.com.br/dp/B0FBH7YK3Y?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: fone de ouvido bluetooth",
-      "foto": "assets/philips-fone-de-ouvido-sem-fio-tws-taq2000bk-0.jpg",
-      "visto_em": "2026-12-29",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 29/12/2026."
-    },
-    {
       "id": "fone-de-ouvido-sem-fio-jbl-bluetooth-wave-beam",
       "titulo": "Fone de Ouvido Sem Fio, JBL, Bluetooth, Wave Beam 2, Intra Auricular, Sem Fio, Resistente À Água e Poeira - Preto",
       "categoria": "eletronicos",
@@ -738,22 +626,6 @@
       "visto_em": "2026-12-31",
       "destaque": false,
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 31/12/2026."
-    },
-    {
-      "id": "huawei-watch-6-smartwatch-esim-preto-46-mm",
-      "titulo": "HUAWEI Watch 6 Smartwatch, eSIM, preto, 46 mm",
-      "categoria": "eletronicos",
-      "preco": 2254.44,
-      "preco_antigo": 2999.0,
-      "desconto": 25,
-      "produto_url": "https://www.amazon.com.br/dp/B0HCZ6VR7K",
-      "link": "https://www.amazon.com.br/dp/B0HCZ6VR7K?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: smartwatch",
-      "foto": "assets/huawei-watch-6-smartwatch-esim-preto-46-mm.jpg",
-      "visto_em": "2026-12-29",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 29/12/2026."
     },
     {
       "id": "bettdow-smartwatch-gps-fb041-relogio-smartwatc",
