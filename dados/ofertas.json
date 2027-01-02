@@ -644,6 +644,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 31/12/2026."
     },
     {
+      "id": "air-fryer-philco-9-5l-visor-glass-redstone-180",
+      "titulo": "Air Fryer Philco 9,5L Visor Glass Redstone 1800W PAF95A 127V",
+      "categoria": "cozinha",
+      "preco": 381.83,
+      "preco_antigo": 579.0,
+      "desconto": 34,
+      "produto_url": "https://www.amazon.com.br/dp/B0GHZ991LG",
+      "link": "https://www.amazon.com.br/dp/B0GHZ991LG?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: air fryer",
+      "foto": "assets/air-fryer-philco-9-5l-visor-glass-redstone-180.jpg",
+      "visto_em": "2027-01-02",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 02/01/2027."
+    },
+    {
       "id": "air-fryer-britania-4-2l-silverstone-1500w-bfr3",
       "titulo": "Air Fryer Britânia 4,2L Silverstone 1500W BFR36A 127V",
       "categoria": "cozinha",
@@ -687,22 +703,6 @@
       "loja": "Amazon",
       "origem": "busca: fone de ouvido bluetooth",
       "foto": "assets/jbl-tune-530bt-fone-bluetooth-over-ear-sem-fio.jpg",
-      "visto_em": "2026-12-31",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 31/12/2026."
-    },
-    {
-      "id": "tramontina-jogo-de-panelas-turim-em-aluminio-c",
-      "titulo": "Tramontina Jogo de Panelas Turim em Alumínio com Revestimento em Antiaderente Starflon Max Preto 10 Peças",
-      "categoria": "cozinha",
-      "preco": 388.57,
-      "preco_antigo": 581.27,
-      "desconto": 33,
-      "produto_url": "https://www.amazon.com.br/dp/B0CDR1SKHR",
-      "link": "https://www.amazon.com.br/dp/B0CDR1SKHR?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: jogo de panelas antiaderente",
-      "foto": "assets/tramontina-jogo-de-panelas-turim-em-aluminio-c.jpg",
       "visto_em": "2026-12-31",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 31/12/2026."
