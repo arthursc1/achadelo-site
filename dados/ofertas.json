@@ -21,22 +21,6 @@
   ],
   "ofertas": [
     {
-      "id": "fritadeira-diamondtech-oster-6l-com-visor-tran",
-      "titulo": "Fritadeira DiamondTech Oster 6L com Visor Transparente - 220V",
-      "categoria": "cozinha",
-      "preco": 314.93,
-      "preco_antigo": 999.0,
-      "desconto": 68,
-      "produto_url": "https://www.amazon.com.br/dp/B0DKY6272P",
-      "link": "https://www.amazon.com.br/dp/B0DKY6272P?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: air fryer",
-      "foto": "assets/fritadeira-diamondtech-oster-6l-com-visor-tran.jpg",
-      "visto_em": "2027-01-01",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 01/01/2027."
-    },
-    {
       "id": "wap-parafusadeira-e-furadeira-de-impacto-wf-12",
       "titulo": "WAP Parafusadeira e Furadeira de Impacto WF 12K4.2 3/8\" 12V",
       "categoria": "ferramentas",
@@ -48,9 +32,25 @@
       "loja": "Amazon",
       "origem": "busca: furadeira sem fio",
       "foto": "assets/wap-parafusadeira-e-furadeira-de-impacto-wf-12.jpg",
-      "visto_em": "2027-01-01",
+      "visto_em": "2027-01-02",
       "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 01/01/2027."
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 02/01/2027."
+    },
+    {
+      "id": "fritadeira-diamondtech-oster-6l-com-visor-tran",
+      "titulo": "Fritadeira DiamondTech Oster 6L com Visor Transparente - 220V",
+      "categoria": "cozinha",
+      "preco": 336.41,
+      "preco_antigo": 999.0,
+      "desconto": 66,
+      "produto_url": "https://www.amazon.com.br/dp/B0DKY6272P",
+      "link": "https://www.amazon.com.br/dp/B0DKY6272P?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: air fryer",
+      "foto": "assets/fritadeira-diamondtech-oster-6l-com-visor-tran.jpg",
+      "visto_em": "2027-01-02",
+      "destaque": false,
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 02/01/2027."
     },
     {
       "id": "mondial-fritadeira-air-fryer-forno-oven-12l-pr",
@@ -64,15 +64,15 @@
       "loja": "Amazon",
       "origem": "busca: air fryer",
       "foto": "assets/mondial-fritadeira-air-fryer-forno-oven-12l-pr.jpg",
-      "visto_em": "2027-01-01",
+      "visto_em": "2027-01-02",
       "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 01/01/2027."
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 02/01/2027."
     },
     {
       "id": "smartwatch-samsung-galaxy-fit3-display-1-6-gra",
       "titulo": "Smartwatch Samsung Galaxy Fit3 Display 1.6\" Grafite",
       "categoria": "eletronicos",
-      "preco": 199.0,
+      "preco": 195.46,
       "preco_antigo": 549.0,
       "desconto": 64,
       "produto_url": "https://www.amazon.com.br/dp/B0CVCLGV1W",
@@ -80,9 +80,9 @@
       "loja": "Amazon",
       "origem": "busca: smartwatch",
       "foto": "assets/smartwatch-samsung-galaxy-fit3-display-1-6-gra.jpg",
-      "visto_em": "2027-01-01",
+      "visto_em": "2027-01-02",
       "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 01/01/2027."
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 02/01/2027."
     },
     {
       "id": "vonder-parafusadeira-furadeira-a-bateria-pfv-2",
@@ -96,9 +96,9 @@
       "loja": "Amazon",
       "origem": "busca: furadeira sem fio",
       "foto": "assets/vonder-parafusadeira-furadeira-a-bateria-pfv-2.jpg",
-      "visto_em": "2027-01-01",
+      "visto_em": "2027-01-02",
       "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 01/01/2027."
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 02/01/2027."
     },
     {
       "id": "smartwatch-samsung-galaxy-fit3-display-1-6-ros",
@@ -112,25 +112,9 @@
       "loja": "Amazon",
       "origem": "busca: smartwatch",
       "foto": "assets/smartwatch-samsung-galaxy-fit3-display-1-6-ros.jpg",
-      "visto_em": "2027-01-01",
+      "visto_em": "2027-01-02",
       "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 01/01/2027."
-    },
-    {
-      "id": "kit-6-potes-de-vidro-retangulares-370ml-com-ta",
-      "titulo": "Kit 6 Potes de Vidro Retangulares 370ml com Tampa Hermética, Vedação em Silicone e Travas Laterais, para Marmitas, Alime",
-      "categoria": "cozinha",
-      "preco": 42.13,
-      "preco_antigo": 104.9,
-      "desconto": 60,
-      "produto_url": "https://www.amazon.com.br/dp/B0H5FQW778",
-      "link": "https://www.amazon.com.br/dp/B0H5FQW778?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: kit potes de vidro",
-      "foto": "assets/kit-6-potes-de-vidro-retangulares-370ml-com-ta.jpg",
-      "visto_em": "2027-01-01",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 01/01/2027."
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 02/01/2027."
     },
     {
       "id": "wap-parafusadeira-e-furadeira-a-bateria-12v-bp",
@@ -144,9 +128,9 @@
       "loja": "Amazon",
       "origem": "busca: furadeira sem fio",
       "foto": "assets/wap-parafusadeira-e-furadeira-a-bateria-12v-bp.jpg",
-      "visto_em": "2027-01-01",
+      "visto_em": "2027-01-02",
       "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 01/01/2027."
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 02/01/2027."
     },
     {
       "id": "parafusadeira-furadeira-de-impacto-12v-sem",
@@ -159,9 +143,25 @@
       "loja": "Mercado Livre",
       "link": "https://meli.la/1KRZX9z",
       "produto_url": "https://www.mercadolivre.com.br/parafusadeira-furadeira-de-impacto-12v-sem-fio-epsilon-eps-8579-com-bateria-carregador/p/MLB79105879",
-      "visto_em": "2027-01-01",
+      "visto_em": "2027-01-02",
       "destaque": true,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 01/01/2027."
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 02/01/2027."
+    },
+    {
+      "id": "kit-6-potes-de-vidro-retangulares-370ml-com-ta",
+      "titulo": "Kit 6 Potes de Vidro Retangulares 370ml com Tampa Hermética, Vedação em Silicone e Travas Laterais, para Marmitas, Alime",
+      "categoria": "cozinha",
+      "preco": 42.13,
+      "preco_antigo": 104.9,
+      "desconto": 60,
+      "produto_url": "https://www.amazon.com.br/dp/B0H5FQW778",
+      "link": "https://www.amazon.com.br/dp/B0H5FQW778?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: kit potes de vidro",
+      "foto": "assets/kit-6-potes-de-vidro-retangulares-370ml-com-ta.jpg",
+      "visto_em": "2027-01-02",
+      "destaque": false,
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 02/01/2027."
     },
     {
       "id": "jogo-lencol-casal-3-pecas-400-fios-100-algodao",
@@ -199,17 +199,17 @@
       "id": "furadeira-de-impacto-gsb-13-re-m-750w-127v-em-",
       "titulo": "Furadeira de Impacto GSB 13 RE-M 750W 127V em maleta Bosch",
       "categoria": "ferramentas",
-      "preco": 382.87,
+      "preco": 399.9,
       "preco_antigo": 882.0,
-      "desconto": 57,
+      "desconto": 55,
       "produto_url": "https://www.amazon.com.br/dp/B0C51C4ZTZ",
       "link": "https://www.amazon.com.br/dp/B0C51C4ZTZ?tag=achadelo-20",
       "loja": "Amazon",
       "origem": "busca: furadeira sem fio",
       "foto": "assets/furadeira-de-impacto-gsb-13-re-m-750w-127v-em-.jpg",
-      "visto_em": "2027-01-01",
+      "visto_em": "2027-01-02",
       "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 01/01/2027."
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 02/01/2027."
     },
     {
       "id": "jogo-de-cama-casal-percal-400-fios-ponto-palit",
@@ -244,22 +244,6 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 01/01/2027."
     },
     {
-      "id": "jogo-de-panelas-rochedo-expert-chocolate-5-pec",
-      "titulo": "Jogo de Panelas Rochedo Expert Chocolate 5 peças",
-      "categoria": "cozinha",
-      "preco": 299.0,
-      "preco_antigo": 629.99,
-      "desconto": 53,
-      "produto_url": "https://www.amazon.com.br/dp/B0DKG6MCGF",
-      "link": "https://www.amazon.com.br/dp/B0DKG6MCGF?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: jogo de panelas antiaderente",
-      "foto": "assets/jogo-de-panelas-rochedo-expert-chocolate-5-pec.jpg",
-      "visto_em": "2027-01-01",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 01/01/2027."
-    },
-    {
       "id": "vonder-parafusadeira-furadeira-a-bateria-pfv-1",
       "titulo": "Vonder, Parafusadeira/Furadeira a Bateria PFV 120, 12V, Bivolt, 650 RPM, Amarelo, com Maleta e Acessórios",
       "categoria": "ferramentas",
@@ -274,6 +258,22 @@
       "visto_em": "2027-01-01",
       "destaque": false,
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 01/01/2027."
+    },
+    {
+      "id": "jogo-de-panelas-rochedo-expert-chocolate-5-pec",
+      "titulo": "Jogo de Panelas Rochedo Expert Chocolate 5 peças",
+      "categoria": "cozinha",
+      "preco": 299.0,
+      "preco_antigo": 629.99,
+      "desconto": 53,
+      "produto_url": "https://www.amazon.com.br/dp/B0DKG6MCGF",
+      "link": "https://www.amazon.com.br/dp/B0DKG6MCGF?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: jogo de panelas antiaderente",
+      "foto": "assets/jogo-de-panelas-rochedo-expert-chocolate-5-pec.jpg",
+      "visto_em": "2027-01-01",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 01/01/2027."
     },
     {
       "id": "house-organizer-jogo-de-panelas-antiaderente-c",
@@ -420,6 +420,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 31/12/2026."
     },
     {
+      "id": "kit-com-5-potes-de-vidro-gato-panda-640-ml-ret",
+      "titulo": "Kit com 5 Potes de Vidro Gato Panda, 640 ml, Retangular, com Tampa Hermética, Azul",
+      "categoria": "cozinha",
+      "preco": 55.09,
+      "preco_antigo": 99.0,
+      "desconto": 44,
+      "produto_url": "https://www.amazon.com.br/dp/B08CPW5BR2",
+      "link": "https://www.amazon.com.br/dp/B08CPW5BR2?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: kit potes de vidro",
+      "foto": "assets/kit-com-5-potes-de-vidro-gato-panda-640-ml-ret.jpg",
+      "visto_em": "2027-01-02",
+      "destaque": false,
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 02/01/2027."
+    },
+    {
       "id": "jogo-de-panelas-ceramic-life-smart-plus-6-peca",
       "titulo": "Jogo de Panelas Ceramic Life Smart Plus 6 Peças Vanilla Brinox",
       "categoria": "cozinha",
@@ -450,22 +466,6 @@
       "visto_em": "2027-01-02",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 02/01/2027."
-    },
-    {
-      "id": "kit-com-5-potes-de-vidro-gato-panda-640-ml-ret",
-      "titulo": "Kit com 5 Potes de Vidro Gato Panda, 640 ml, Retangular, com Tampa Hermética, Azul",
-      "categoria": "cozinha",
-      "preco": 56.08,
-      "preco_antigo": 99.0,
-      "desconto": 43,
-      "produto_url": "https://www.amazon.com.br/dp/B08CPW5BR2",
-      "link": "https://www.amazon.com.br/dp/B08CPW5BR2?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: kit potes de vidro",
-      "foto": "assets/kit-com-5-potes-de-vidro-gato-panda-640-ml-ret.jpg",
-      "visto_em": "2027-01-01",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 01/01/2027."
     },
     {
       "id": "soundcore-p20i-da-anker-fone-de-ouvido-bluetoo",
@@ -676,36 +676,20 @@
       "observacao": "Link de afiliado do Achadelo. Preço conferido em 01/01/2027."
     },
     {
-      "id": "air-fryer-philco-4l-revestimento-redstone-1500",
-      "titulo": "Air Fryer Philco 4L Revestimento Redstone 1500W PAF40A 220V",
-      "categoria": "cozinha",
-      "preco": 236.55,
-      "preco_antigo": 357.0,
-      "desconto": 34,
-      "produto_url": "https://www.amazon.com.br/dp/B0DY3G3MJW",
-      "link": "https://www.amazon.com.br/dp/B0DY3G3MJW?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: air fryer",
-      "foto": "assets/air-fryer-philco-4l-revestimento-redstone-1500.jpg",
-      "visto_em": "2027-01-01",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 01/01/2027."
-    },
-    {
       "id": "jbl-tune-530bt-fone-bluetooth-over-ear-sem-fio",
       "titulo": "JBL Tune 530BT Fone Bluetooth Over-Ear Sem Fio Preto",
       "categoria": "eletronicos",
-      "preco": 196.0,
+      "preco": 203.3,
       "preco_antigo": 299.0,
-      "desconto": 34,
+      "desconto": 32,
       "produto_url": "https://www.amazon.com.br/dp/B0GM1LSHQF",
       "link": "https://www.amazon.com.br/dp/B0GM1LSHQF?tag=achadelo-20",
       "loja": "Amazon",
       "origem": "busca: fone de ouvido bluetooth",
       "foto": "assets/jbl-tune-530bt-fone-bluetooth-over-ear-sem-fio.jpg",
-      "visto_em": "2026-12-31",
+      "visto_em": "2027-01-02",
       "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 31/12/2026."
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 02/01/2027."
     },
     {
       "id": "fone-de-ouvido-bluetooth-5-4-ipx5-a-prova-d-ag",
@@ -722,6 +706,22 @@
       "visto_em": "2026-12-31",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 31/12/2026."
+    },
+    {
+      "id": "air-fryer-philco-4l-revestimento-redstone-1500",
+      "titulo": "Air Fryer Philco 4L Revestimento Redstone 1500W PAF40A 220V",
+      "categoria": "cozinha",
+      "preco": 249.0,
+      "preco_antigo": 357.0,
+      "desconto": 30,
+      "produto_url": "https://www.amazon.com.br/dp/B0DY3G3MJW",
+      "link": "https://www.amazon.com.br/dp/B0DY3G3MJW?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: air fryer",
+      "foto": "assets/air-fryer-philco-4l-revestimento-redstone-1500.jpg",
+      "visto_em": "2027-01-02",
+      "destaque": false,
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 02/01/2027."
     },
     {
       "id": "philips-fone-de-ouvido-sem-fio-tws-taq2000bk-0",
@@ -767,25 +767,9 @@
       "loja": "Amazon",
       "origem": "busca: kit de chaves e ferramentas",
       "foto": "assets/eda-chave-de-fenda-jogo-com-5-pecas-excellent.jpg",
-      "visto_em": "2027-01-01",
+      "visto_em": "2027-01-02",
       "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 01/01/2027."
-    },
-    {
-      "id": "fone-de-ouvido-sem-fio-jbl-bluetooth-wave-beam",
-      "titulo": "Fone de Ouvido Sem Fio, JBL, Bluetooth, Wave Beam 2, Intra Auricular, Sem Fio, Resistente À Água e Poeira - Preto",
-      "categoria": "eletronicos",
-      "preco": 275.49,
-      "preco_antigo": 369.0,
-      "desconto": 25,
-      "produto_url": "https://www.amazon.com.br/dp/B0DHL93XCN",
-      "link": "https://www.amazon.com.br/dp/B0DHL93XCN?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: fone de ouvido bluetooth",
-      "foto": "assets/fone-de-ouvido-sem-fio-jbl-bluetooth-wave-beam.jpg",
-      "visto_em": "2027-01-01",
-      "destaque": false,
-      "observacao": "Link de afiliado do Achadelo. Preço conferido em 01/01/2027."
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 02/01/2027."
     },
     {
       "id": "bettdow-smartwatch-gps-fb041-relogio-smartwatc",
@@ -818,6 +802,22 @@
       "visto_em": "2027-01-01",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 01/01/2027."
+    },
+    {
+      "id": "fone-de-ouvido-sem-fio-jbl-bluetooth-wave-beam",
+      "titulo": "Fone de Ouvido Sem Fio, JBL, Bluetooth, Wave Beam 2, Intra Auricular, Sem Fio, Resistente À Água e Poeira - Preto",
+      "categoria": "eletronicos",
+      "preco": 299.0,
+      "preco_antigo": 369.0,
+      "desconto": 19,
+      "produto_url": "https://www.amazon.com.br/dp/B0DHL93XCN",
+      "link": "https://www.amazon.com.br/dp/B0DHL93XCN?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: fone de ouvido bluetooth",
+      "foto": "assets/fone-de-ouvido-sem-fio-jbl-bluetooth-wave-beam.jpg",
+      "visto_em": "2027-01-02",
+      "destaque": false,
+      "observacao": "Link de afiliado do Achadelo. Preço conferido em 02/01/2027."
     }
   ]
 }
