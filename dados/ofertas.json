@@ -596,6 +596,22 @@
       "observacao": "Link de associado do Achadelo. Preço conferido em 02/01/2027."
     },
     {
+      "id": "oikos-jogo-7-panelas-antiaderente-ceramico-em-",
+      "titulo": "Oikos - Jogo 7 Panelas Antiaderente Cerâmico em Alumínio Bege Terrara",
+      "categoria": "cozinha",
+      "preco": 356.39,
+      "preco_antigo": 559.0,
+      "desconto": 36,
+      "produto_url": "https://www.amazon.com.br/dp/B0GHPF6M7Z",
+      "link": "https://www.amazon.com.br/dp/B0GHPF6M7Z?tag=achadelo-20",
+      "loja": "Amazon",
+      "origem": "busca: jogo de panelas antiaderente",
+      "foto": "assets/oikos-jogo-7-panelas-antiaderente-ceramico-em-.jpg",
+      "visto_em": "2027-01-02",
+      "destaque": false,
+      "observacao": "Link de associado do Achadelo. Preço conferido em 02/01/2027."
+    },
+    {
       "id": "tramontina-jogo-de-panelas-sicilia-em-aluminio",
       "titulo": "Tramontina Jogo de Panelas Sicília em Alumínio com Revestimento Interno e Externo Antiaderente Starflon Excellent Avelã ",
       "categoria": "cozinha",
@@ -802,22 +818,6 @@
       "visto_em": "2027-01-01",
       "destaque": false,
       "observacao": "Link de associado do Achadelo. Preço conferido em 01/01/2027."
-    },
-    {
-      "id": "smartwatch-relogio-inteligente-gps-3atm-grau-m",
-      "titulo": "Smartwatch Relógio Inteligente GPS 3ATM Grau Militar Água Lanterna 540mAh",
-      "categoria": "eletronicos",
-      "preco": 166.96,
-      "preco_antigo": 209.89,
-      "desconto": 20,
-      "produto_url": "https://www.amazon.com.br/dp/B0GKNST4D1",
-      "link": "https://www.amazon.com.br/dp/B0GKNST4D1?tag=achadelo-20",
-      "loja": "Amazon",
-      "origem": "busca: smartwatch",
-      "foto": "assets/smartwatch-relogio-inteligente-gps-3atm-grau-m.jpg",
-      "visto_em": "2027-01-02",
-      "destaque": false,
-      "observacao": "Link de associado do Achadelo. Preço conferido em 02/01/2027."
     }
   ]
 }
